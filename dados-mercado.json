@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-30T11:53:04.950357",
+  "atualizado": "2026-11-30T17:23:35.845354",
   "semana": "30/11 – 06/12/2026",
   "nacional": {
     "paridade": 70.9,
@@ -9,8 +9,8 @@
     "municipios_pesquisados": 26
   },
   "brent": {
-    "valor": 88.7,
-    "variacao": -7.06,
+    "valor": 88.95,
+    "variacao": -6.8,
     "data": "30/11/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
@@ -74,7 +74,7 @@
     },
     {
       "data": "30/11",
-      "valor": 88.7
+      "valor": 88.95
     }
   ],
   "estados": [
@@ -294,73 +294,15 @@
     "lido_em": "2026-11-30T17:19:24.926830"
   },
   "diagnostico_anp": {
-    "ed48_arquivo": "sintese-precos-48.pdf",
-    "periodo": "22/11/2026 a 28/11/2026",
-    "linhas_São Paulo": [
-      "São Paulo 6,34",
-      "São Paulo 4,19",
-      "São Paulo",
-      "São Paulo 7,20"
-    ],
-    "linhas_Belo Horizonte": [
-      "Belo Horizonte 6,49",
-      "Belo Horizonte 4,53",
-      "Belo Horizonte | R$ 4,53",
-      "Belo Horizonte 6,89"
-    ],
-    "linhas_Rio de Janeiro": [
-      "Rio de Janeiro 6,50",
-      "Rio de Janeiro 4,85",
-      "Rio de Janeiro 7,13",
-      "Rio de Janeiro 99,63"
-    ],
-    "linhas_Curitiba": [
-      "Curitiba 6,82",
-      "Curitiba | R$ 6,82",
-      "Curitiba 4,76",
-      "Curitiba | R$ 4,76"
-    ],
-    "linhas_Porto Alegre": [
-      "Porto Alegre 5,84",
-      "Porto Alegre 4,60",
-      "Porto Alegre",
-      "Porto Alegre 6,92"
-    ],
-    "linhas_Salvador": [
-      "Salvador 6,40",
-      "Salvador 4,60",
-      "Salvador 7,61",
-      "Salvador | R$ 7,61"
-    ],
-    "linhas_Goiânia": [
-      "Goiânia 6,73",
-      "Goiânia 4,46",
-      "Goiânia 7,04",
-      "Goiânia 113,42"
-    ],
-    "linhas_Brasília": [
-      "Brasília 6,49",
-      "Brasília 4,44",
-      "Brasília 7,29",
-      "Brasília 107,13"
-    ],
-    "linhas_Florianópolis": [
-      "Florianópolis 6,33",
-      "Florianópolis 4,71",
-      "Florianópolis 7,09",
-      "Florianópolis | R$ 7,09"
-    ],
-    "linhas_Recife": [
-      "Recife 6,75",
-      "Recife 4,64",
-      "Recife 7,00",
-      "Recife 102,99"
-    ],
-    "ed48": "ok, 18478 chars; sem preço: []; trecho Macapá: Macapá 6,30 | Macapá | R$ 6,30 | Macapá - | Macapá 7,26 | Macapá 131,50 | Macapá | R$ 131,50",
+    "ed48": "download falhou (sintese-precos-n48.pdf): <urlopen error [Errno 104] Connection reset by peer>",
+    "ed47": "download falhou (sintese-precos-n47.pdf): <urlopen error [Errno 104] Connection reset by peer>",
+    "ed46": "download falhou (sintese-precos-n46.pdf): <urlopen error [Errno 104] Connection reset by peer>",
+    "ed45": "download falhou (sintese-precos-n45.pdf): <urlopen error [Errno 104] Connection reset by peer>",
+    "aviso": "nenhuma das edições 48..45 pôde ser lida",
+    "plano_b": "reaproveitado resultado da edição 48 (22/11/2026 a 28/11/2026)",
     "coleta_capitais": {
       "AC": "n/d",
       "AL": "n/d",
-      "AP": "n/d",
       "AM": "n/d",
       "BA": "n/d",
       "CE": "n/d",
@@ -424,6 +366,14 @@
       "titulo_en": "Grupo planeja implantar usina ‘quadriflex’ em Roraima"
     },
     {
+      "titulo": "ANP divulga vencedores do Prêmio de Inovação Tecnológica 2026 em 3 de dezembro",
+      "fonte": "Canal Rural",
+      "url": "https://www.canalrural.com.br/diversos/anp-divulga-vencedores-do-premio-de-inovacao-tecnologica-2026-em-3-de-dezembro/",
+      "tag": "ANP",
+      "data": "30/11/2026",
+      "titulo_en": "ANP to announce winners of the 2026 Technological Innovation Award on December 3"
+    },
+    {
       "titulo": "Governo do Iraque trava disputa com o Curdistão por petróleo",
       "fonte": "NovaCana",
       "url": "https://www.novacana.com/noticias/governo-do-iraque-trava-disputa-com-o-curdistao-por-petroleo",
@@ -446,14 +396,6 @@
       "tag": "Etanol",
       "data": "30/11/2026",
       "titulo_en": "Fogão a etanol: pesquisa da UFJF quer substituir o gás de petróleo da cozinha"
-    },
-    {
-      "titulo": "Preços da indústria sobem 0,98% em outubro com pressão de alimentos e combustíveis",
-      "fonte": "Canal Rural",
-      "url": "https://www.canalrural.com.br/economia/precos-da-industria-sobem-098-em-outubro-com-pressao-de-alimentos-e-combustiveis/",
-      "tag": "Etanol",
-      "data": "27/11/2026",
-      "titulo_en": "Industry prices rise 0.98% in October due to pressure from food and fuel prices"
     },
     {
       "titulo": "Anp Abre Consulta Pública Sobre Transferência de Excedentes de Conteúdo Local Entre Plataformas",
