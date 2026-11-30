@@ -1,31 +1,27 @@
 {
-  "atualizado": "2026-11-27T11:51:05.484107",
-  "semana": "23/11 – 29/11/2026",
+  "atualizado": "2026-11-30T11:53:04.950357",
+  "semana": "30/11 – 06/12/2026",
   "nacional": {
-    "paridade": 70.7,
-    "etanol_medio": 4.68,
-    "gasolina_media": 6.62,
+    "paridade": 70.9,
+    "etanol_medio": 4.7,
+    "gasolina_media": 6.63,
     "municipios_vantajosos": 11,
     "municipios_pesquisados": 26
   },
   "brent": {
-    "valor": 92.11,
-    "variacao": -2.64,
-    "data": "27/11/2026",
+    "valor": 88.7,
+    "variacao": -7.06,
+    "data": "30/11/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
-    "hidratado": 2.9806,
-    "hidratado_anterior": 2.9269,
-    "anidro": 3.5412,
-    "anidro_anterior": 3.4624,
-    "semana_fim": "19/11/2026"
+    "hidratado": 2.9742,
+    "hidratado_anterior": 2.9806,
+    "anidro": 3.5757,
+    "anidro_anterior": 3.5412,
+    "semana_fim": "27/11/2026"
   },
   "historico_hidratado": [
-    {
-      "data": "23/10",
-      "valor": 2.74
-    },
     {
       "data": "30/10",
       "valor": 2.8135
@@ -41,119 +37,123 @@
     {
       "data": "19/11",
       "valor": 2.9806
+    },
+    {
+      "data": "27/11",
+      "valor": 2.9742
     }
   ],
   "historico_brent": [
     {
-      "data": "07/10",
-      "valor": 104.28
+      "data": "08/10",
+      "valor": 104.72
     },
     {
-      "data": "14/10",
-      "valor": 105.92
+      "data": "15/10",
+      "valor": 109.86
     },
     {
-      "data": "21/10",
-      "valor": 113.17
+      "data": "22/10",
+      "valor": 116.72
     },
     {
-      "data": "28/10",
-      "valor": 114.88
+      "data": "29/10",
+      "valor": 117.64
     },
     {
-      "data": "05/11",
-      "valor": 98.29
+      "data": "06/11",
+      "valor": 98.32
     },
     {
-      "data": "12/11",
-      "valor": 95.82
+      "data": "13/11",
+      "valor": 95.84
     },
     {
-      "data": "19/11",
-      "valor": 91.98
+      "data": "20/11",
+      "valor": 92.57
     },
     {
-      "data": "27/11",
-      "valor": 92.11
+      "data": "30/11",
+      "valor": 88.7
     }
   ],
   "estados": [
     {
       "uf": "AC",
       "nome": "Acre",
-      "etanol": 4.8,
-      "gasolina": 7.23
+      "etanol": 4.81,
+      "gasolina": 7.18
     },
     {
       "uf": "AL",
       "nome": "Alagoas",
-      "etanol": 4.9,
-      "gasolina": 6.61
+      "etanol": 4.89,
+      "gasolina": 6.54
     },
     {
       "uf": "AM",
       "nome": "Amazonas",
-      "etanol": 4.82,
-      "gasolina": 6.52
+      "etanol": 4.96,
+      "gasolina": 6.94
     },
     {
       "uf": "BA",
       "nome": "Bahia",
-      "etanol": 4.58,
-      "gasolina": 6.42
+      "etanol": 4.6,
+      "gasolina": 6.4
     },
     {
       "uf": "CE",
       "nome": "Ceará",
-      "etanol": 4.92,
-      "gasolina": 6.96
+      "etanol": 4.91,
+      "gasolina": 6.97
     },
     {
       "uf": "DF",
       "nome": "Distrito Federal",
-      "etanol": 4.48,
-      "gasolina": 6.54
+      "etanol": 4.44,
+      "gasolina": 6.49
     },
     {
       "uf": "ES",
       "nome": "Espírito Santo",
-      "etanol": 4.83,
-      "gasolina": 6.22
+      "etanol": 4.78,
+      "gasolina": 6.24
     },
     {
       "uf": "GO",
       "nome": "Goiás",
-      "etanol": 4.47,
-      "gasolina": 6.74
+      "etanol": 4.46,
+      "gasolina": 6.73
     },
     {
       "uf": "MA",
       "nome": "Maranhão",
-      "etanol": 4.72,
-      "gasolina": 6.19
+      "etanol": 4.82,
+      "gasolina": 6.22
     },
     {
       "uf": "MT",
       "nome": "Mato Grosso",
-      "etanol": 4.23,
-      "gasolina": 6.89
+      "etanol": 4.25,
+      "gasolina": 6.92
     },
     {
       "uf": "MS",
       "nome": "Mato Grosso do Sul",
-      "etanol": 3.96,
-      "gasolina": 6.25
+      "etanol": 4.04,
+      "gasolina": 6.26
     },
     {
       "uf": "MG",
       "nome": "Minas Gerais",
-      "etanol": 4.65,
+      "etanol": 4.53,
       "gasolina": 6.49
     },
     {
       "uf": "PA",
       "nome": "Pará",
-      "etanol": 4.36,
+      "etanol": 4.5,
       "gasolina": 6.37
     },
     {
@@ -165,44 +165,44 @@
     {
       "uf": "PR",
       "nome": "Paraná",
-      "etanol": 4.63,
-      "gasolina": 6.74
+      "etanol": 4.76,
+      "gasolina": 6.82
     },
     {
       "uf": "PE",
       "nome": "Pernambuco",
-      "etanol": 4.68,
-      "gasolina": 6.77
+      "etanol": 4.64,
+      "gasolina": 6.75
     },
     {
       "uf": "PI",
       "nome": "Piauí",
-      "etanol": 4.76,
-      "gasolina": 6.65
+      "etanol": 4.83,
+      "gasolina": 6.68
     },
     {
       "uf": "RJ",
       "nome": "Rio de Janeiro",
-      "etanol": 4.82,
+      "etanol": 4.85,
       "gasolina": 6.5
     },
     {
       "uf": "RN",
       "nome": "Rio Grande do Norte",
-      "etanol": 4.73,
-      "gasolina": 6.23
+      "etanol": 4.71,
+      "gasolina": 6.21
     },
     {
       "uf": "RS",
       "nome": "Rio Grande do Sul",
-      "etanol": 4.62,
-      "gasolina": 5.87
+      "etanol": 4.6,
+      "gasolina": 5.84
     },
     {
       "uf": "RO",
       "nome": "Rondônia",
-      "etanol": 5.05,
-      "gasolina": 7.47
+      "etanol": 5.06,
+      "gasolina": 7.51
     },
     {
       "uf": "RR",
@@ -213,39 +213,35 @@
     {
       "uf": "SC",
       "nome": "Santa Catarina",
-      "etanol": 4.64,
-      "gasolina": 6.38
+      "etanol": 4.71,
+      "gasolina": 6.33
     },
     {
       "uf": "SP",
       "nome": "São Paulo",
-      "etanol": 4.14,
-      "gasolina": 6.35
+      "etanol": 4.19,
+      "gasolina": 6.34
     },
     {
       "uf": "SE",
       "nome": "Sergipe",
-      "etanol": 5.17,
-      "gasolina": 6.94
+      "etanol": 5.11,
+      "gasolina": 6.85
     },
     {
       "uf": "TO",
       "nome": "Tocantins",
-      "etanol": 5.04,
-      "gasolina": 7.02
+      "etanol": 5.05,
+      "gasolina": 7.04
     }
   ],
   "pln_diario": {
-    "data": "26/11/2026",
-    "valor_m3": 3091.0,
-    "valor_litro": 3.091,
-    "anterior_litro": 3.0835,
-    "variacao_dia": 0.24,
+    "data": "27/11/2026",
+    "valor_m3": 3082.5,
+    "valor_litro": 3.0825,
+    "anterior_litro": 3.091,
+    "variacao_dia": -0.27,
     "historico": [
-      {
-        "data": "12/11/2026",
-        "valor_litro": 3.019
-      },
       {
         "data": "13/11/2026",
         "valor_litro": 3.0435
@@ -281,28 +277,88 @@
       {
         "data": "26/11/2026",
         "valor_litro": 3.091
+      },
+      {
+        "data": "27/11/2026",
+        "valor_litro": 3.0825
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
   },
   "anp_ultima": {
-    "edicao": 45,
-    "periodo": "01/11/2026 a 07/11/2026",
-    "sem_preco": [
-      "AP"
-    ],
-    "lido_em": "2026-11-12T12:00:00"
+    "edicao": 48,
+    "periodo": "22/11/2026 a 28/11/2026",
+    "sem_preco": [],
+    "lido_em": "2026-11-30T11:51:38.232379"
   },
   "diagnostico_anp": {
-    "ed47": "download falhou (sintese-precos-n47.pdf): <urlopen error [Errno 104] Connection reset by peer>",
-    "ed46": "download falhou (sintese-precos-n46.pdf): <urlopen error [Errno 104] Connection reset by peer>",
-    "ed45": "download falhou (sintese-precos-n45.pdf): <urlopen error [Errno 104] Connection reset by peer>",
-    "ed44": "download falhou (sintese-precos-n44.pdf): <urlopen error [Errno 104] Connection reset by peer>",
-    "aviso": "nenhuma das edições 47..44 pôde ser lida",
-    "plano_b": "reaproveitado resultado da edição 45 (01/11/2026 a 07/11/2026)",
+    "ed48_arquivo": "sintese-precos-48.pdf",
+    "periodo": "22/11/2026 a 28/11/2026",
+    "linhas_São Paulo": [
+      "São Paulo 6,34",
+      "São Paulo 4,19",
+      "São Paulo",
+      "São Paulo 7,20"
+    ],
+    "linhas_Belo Horizonte": [
+      "Belo Horizonte 6,49",
+      "Belo Horizonte 4,53",
+      "Belo Horizonte | R$ 4,53",
+      "Belo Horizonte 6,89"
+    ],
+    "linhas_Rio de Janeiro": [
+      "Rio de Janeiro 6,50",
+      "Rio de Janeiro 4,85",
+      "Rio de Janeiro 7,13",
+      "Rio de Janeiro 99,63"
+    ],
+    "linhas_Curitiba": [
+      "Curitiba 6,82",
+      "Curitiba | R$ 6,82",
+      "Curitiba 4,76",
+      "Curitiba | R$ 4,76"
+    ],
+    "linhas_Porto Alegre": [
+      "Porto Alegre 5,84",
+      "Porto Alegre 4,60",
+      "Porto Alegre",
+      "Porto Alegre 6,92"
+    ],
+    "linhas_Salvador": [
+      "Salvador 6,40",
+      "Salvador 4,60",
+      "Salvador 7,61",
+      "Salvador | R$ 7,61"
+    ],
+    "linhas_Goiânia": [
+      "Goiânia 6,73",
+      "Goiânia 4,46",
+      "Goiânia 7,04",
+      "Goiânia 113,42"
+    ],
+    "linhas_Brasília": [
+      "Brasília 6,49",
+      "Brasília 4,44",
+      "Brasília 7,29",
+      "Brasília 107,13"
+    ],
+    "linhas_Florianópolis": [
+      "Florianópolis 6,33",
+      "Florianópolis 4,71",
+      "Florianópolis 7,09",
+      "Florianópolis | R$ 7,09"
+    ],
+    "linhas_Recife": [
+      "Recife 6,75",
+      "Recife 4,64",
+      "Recife 7,00",
+      "Recife 102,99"
+    ],
+    "ed48": "ok, 18478 chars; sem preço: []; trecho Macapá: Macapá 6,30 | Macapá | R$ 6,30 | Macapá - | Macapá 7,26 | Macapá 131,50 | Macapá | R$ 131,50",
     "coleta_capitais": {
       "AC": "n/d",
       "AL": "n/d",
+      "AP": "n/d",
       "AM": "n/d",
       "BA": "n/d",
       "CE": "n/d",
@@ -334,28 +390,60 @@
   },
   "noticias": [
     {
-      "titulo": "Governo prorroga subsídio de R$ 2,12 ao diesel por mais 30 dias",
+      "titulo": "Itaú BBA reduz moagem de cana no Centro-Sul e vê menor estoque de etanol em dez anos",
       "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/governo-prorroga-subsidio-de-r-2-12-ao-diesel-por-mais-30-dias",
+      "url": "https://www.novacana.com/noticias/itau-bba-reduz-moagem-de-cana-no-centro-sul-e-ve-menor-estoque-de-etanol-em-dez-anos",
       "tag": "Etanol",
-      "data": "27/11/2026",
-      "titulo_en": "Government extends R$2.12 diesel subsidy for another 30 days"
+      "data": "30/11/2026",
+      "titulo_en": "Itaú BBA reduz moagem de cana no Centro-Sul e vê menor estoque de etanol em dez anos"
     },
     {
-      "titulo": "Governo prorroga subsídio de R$ 2,12 ao diesel por mais 30 dias",
+      "titulo": "Governo do Iraque trava disputa com o Curdistão por petróleo",
       "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/regulacao/politica/governo-prorroga-subsidio-de-r-2-12-ao-diesel-por-mais-30-dias",
-      "tag": "Biocombustíveis",
-      "data": "27/11/2026",
-      "titulo_en": "Government extends R$2.12 diesel subsidy for another 30 days"
+      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/governo-do-iraque-trava-disputa-com-o-curdistao-por-petroleo",
+      "tag": "Brent",
+      "data": "30/11/2026",
+      "titulo_en": "Governo do Iraque trava disputa com o Curdistão por petróleo"
     },
     {
-      "titulo": "MME reforça que não há risco de desabastecimento de etanol anidro durante a entressafra",
+      "titulo": "Opep+ adia decisões sobre produção de petróleo para junho de 2027 em meio a incertezas",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/newsletters/comece-seu-dia/opep-adia-decisoes-sobre-producao-de-petroleo-para-junho-de-2027-em-meio-a-incertezas/",
+      "tag": "Brent",
+      "data": "30/11/2026",
+      "titulo_en": "Opep+ adia decisões sobre produção de petróleo para junho de 2027 em meio a incertezas"
+    },
+    {
+      "titulo": "Grupo planeja implantar usina ‘quadriflex’ em Roraima",
       "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/mercado/mme-reforca-que-nao-ha-risco-de-desabastecimento-de-etanol-anidro-durante-a-entressafra/",
+      "url": "https://jornalcana.com.br/mercado/grupo-planeja-implantar-usina-quadriflex-em-roraima/",
+      "tag": "Produção",
+      "data": "30/11/2026",
+      "titulo_en": "Grupo planeja implantar usina ‘quadriflex’ em Roraima"
+    },
+    {
+      "titulo": "Governo do Iraque trava disputa com o Curdistão por petróleo",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/governo-do-iraque-trava-disputa-com-o-curdistao-por-petroleo",
+      "tag": "Brent",
+      "data": "30/11/2026",
+      "titulo_en": "Governo do Iraque trava disputa com o Curdistão por petróleo"
+    },
+    {
+      "titulo": "Raízen avalia venda de sua divisão de distribuição de combustíveis, diz Ometto",
+      "fonte": "BiodieselBR",
+      "url": "https://www.biodieselbr.com/noticias/regulacao/dist/raizen-avalia-venda-de-sua-divisao-de-distribuicao-de-combustiveis-diz-ometto",
+      "tag": "Biocombustíveis",
+      "data": "30/11/2026",
+      "titulo_en": "Raízen avalia venda de sua divisão de distribuição de combustíveis, diz Ometto"
+    },
+    {
+      "titulo": "Fogão a etanol: pesquisa da UFJF quer substituir o gás de petróleo da cozinha",
+      "fonte": "JornalCana",
+      "url": "https://jornalcana.com.br/mercado/fogao-a-etanol-pesquisa-da-ufjf-quer-substituir-o-gas-de-petroleo-da-cozinha/",
       "tag": "Etanol",
-      "data": "27/11/2026",
-      "titulo_en": "MME emphasizes that there is no risk of a shortage of anhydrous ethanol during the off-season"
+      "data": "30/11/2026",
+      "titulo_en": "Fogão a etanol: pesquisa da UFJF quer substituir o gás de petróleo da cozinha"
     },
     {
       "titulo": "Preços da indústria sobem 0,98% em outubro com pressão de alimentos e combustíveis",
@@ -366,52 +454,20 @@
       "titulo_en": "Industry prices rise 0.98% in October due to pressure from food and fuel prices"
     },
     {
-      "titulo": "Ambientalistas pedem auditoria em subsídios a combustíveis fósseis no Brasil",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/ambientalistas-pedem-auditoria-em-subsidios-a-combustiveis-fosseis-no-brasil",
-      "tag": "Etanol",
-      "data": "27/11/2026",
-      "titulo_en": "Environmentalists call for an audit of fossil fuel subsidies in Brazil"
-    },
-    {
-      "titulo": "Ambientalistas pedem auditoria em subsídios a combustíveis fósseis no Brasil",
-      "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/regulacao/politica/ambientalistas-pedem-auditoria-em-subsidios-a-combustiveis-fosseis-no-brasil",
-      "tag": "Biocombustíveis",
-      "data": "27/11/2026",
-      "titulo_en": "Environmentalists call for an audit of fossil fuel subsidies in Brazil"
-    },
-    {
-      "titulo": "No canavial de encosta do Nordeste, quem colhe a cana é a Bell",
-      "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/mercado/no-canavial-de-encosta-do-nordeste-quem-colhe-a-cana-e-a-bell/",
-      "tag": "Produção",
-      "data": "27/11/2026",
-      "titulo_en": "In the hillside sugarcane fields of the Northeast, Bell is the one who harvests the cane."
-    },
-    {
-      "titulo": "BNDES libera R$ 2,7 bilhões para Latam aliviar impacto da alta do combustível",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/combustiveis-e-bioenergia/bndes-libera-r-27-bilhoes-para-latam-aliviar-impacto-da-alta-do-combustivel/",
-      "tag": "Energia",
-      "data": "26/11/2026",
-      "titulo_en": "BNDES releases R$ 2.7 billion to LATAM to mitigate the impact of rising fuel prices"
-    },
-    {
-      "titulo": "A Expansão das Vendas do Etanol de Milho Abre Uma Nova Frente Logística para Rumo Transportar o Produto do Mato Grosso a",
+      "titulo": "Anp Abre Consulta Pública Sobre Transferência de Excedentes de Conteúdo Local Entre Plataformas",
       "fonte": "Petronotícias",
-      "url": "https://petronoticias.com.br/a-expansao-das-vendas-do-etanol-de-milho-abre-uma-nova-frente-logistica-para-rumo-transportar-o-produto-do-mato-grosso-ao-porto-de-santos/",
-      "tag": "Etanol",
-      "data": "26/11/2026",
-      "titulo_en": "The Expansion of Corn Ethanol Sales Opens a New Logistics Front for Rumo to Transport the Product from Mato Grosso to"
+      "url": "https://petronoticias.com.br/anp-abre-consulta-publica-sobre-transferencia-de-excedentes-de-conteudo-local-entre-plataformas/",
+      "tag": "ANP",
+      "data": "27/11/2026",
+      "titulo_en": "Anp Abre Consulta Pública Sobre Transferência de Excedentes de Conteúdo Local Entre Plataformas"
     },
     {
-      "titulo": "Petróleo fecha em alta em meio a temor com oferta diante de escalada de tensão no Oriente Médio",
+      "titulo": "Bomba branca: ANP tenta fechar brecha em fim da tutela de bandeira",
       "fonte": "Eixos",
-      "url": "https://eixos.com.br/petroleo-e-gas/petroleo-fecha-em-alta-em-meio-a-temor-com-oferta-diante-de-escalada-de-tensao-no-oriente-medio/",
-      "tag": "Brent",
-      "data": "26/11/2026",
-      "titulo_en": "Oil closes higher amid supply concerns due to escalating tensions in the Middle East"
+      "url": "https://eixos.com.br/combustiveis-e-bioenergia/bomba-branca-anp-tenta-fechar-brecha-em-fim-da-tutela-de-bandeira/",
+      "tag": "ANP",
+      "data": "27/11/2026",
+      "titulo_en": "Bomba branca: ANP tenta fechar brecha em fim da tutela de bandeira"
     }
   ]
 }
