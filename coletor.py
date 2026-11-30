@@ -148,11 +148,14 @@ ANP_CAPITAL = {'AC':'Rio Branco','AL':'Maceió','AP':'Macapá','AM':'Manaus','BA
     'SC':'Florianópolis','SP':'São Paulo','SE':'Aracaju','TO':'Palmas'}
 
 def _capitais_sem_preco_anp(texto):
-    """Dado o texto da Síntese Semanal da ANP, devolve as UFs cuja capital aparece sem preço ('-')."""
+    """Dado o texto da Síntese Semanal da ANP, devolve as UFs cuja capital aparece sem preço ('-')
+    em gasolina comum ou etanol (as colunas que entram na paridade). O pdf extrai as linhas fora de
+    ordem (valores repetidos em formato 'R$'), então olhamos as 3 primeiras ocorrências da capital."""
     sem = set()
     norm = _normalizar(texto).splitlines()
     for uf, cap in ANP_CAPITAL.items():
         alvo = _normalizar(cap)
+        vistas = 0
         for i, linha in enumerate(norm):
             l = linha.strip()
             if l.startswith(alvo):
@@ -162,7 +165,10 @@ def _capitais_sem_preco_anp(texto):
                     resto = prox.split()
                 if resto and resto[0] in ('-', '–', '—'):
                     sem.add(uf)
-                break
+                    break
+                vistas += 1
+                if vistas >= 3:
+                    break
     return sem
 
 DIAG_PLN = {}
