@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-30T17:23:35.845354",
+  "atualizado": "2026-12-01T13:06:33.745717",
   "semana": "30/11 – 06/12/2026",
   "nacional": {
     "paridade": 70.9,
@@ -9,9 +9,9 @@
     "municipios_pesquisados": 26
   },
   "brent": {
-    "valor": 88.95,
-    "variacao": -6.8,
-    "data": "30/11/2026",
+    "valor": 90.12,
+    "variacao": -5.79,
+    "data": "01/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -45,36 +45,36 @@
   ],
   "historico_brent": [
     {
-      "data": "08/10",
-      "valor": 104.72
+      "data": "11/10",
+      "valor": 106.65
     },
     {
-      "data": "15/10",
-      "valor": 109.86
+      "data": "18/10",
+      "valor": 109.55
     },
     {
-      "data": "22/10",
-      "valor": 116.72
+      "data": "25/10",
+      "valor": 115.81
     },
     {
-      "data": "29/10",
-      "valor": 117.64
+      "data": "02/11",
+      "valor": 104.77
     },
     {
-      "data": "06/11",
-      "valor": 98.32
-    },
-    {
-      "data": "13/11",
-      "valor": 95.84
-    },
-    {
-      "data": "20/11",
+      "data": "09/11",
       "valor": 92.57
     },
     {
-      "data": "30/11",
-      "valor": 88.95
+      "data": "16/11",
+      "valor": 92.44
+    },
+    {
+      "data": "23/11",
+      "valor": 89.37
+    },
+    {
+      "data": "01/12",
+      "valor": 90.12
     }
   ],
   "estados": [
@@ -236,16 +236,12 @@
     }
   ],
   "pln_diario": {
-    "data": "27/11/2026",
-    "valor_m3": 3082.5,
-    "valor_litro": 3.0825,
-    "anterior_litro": 3.091,
-    "variacao_dia": -0.27,
+    "data": "30/11/2026",
+    "valor_m3": 3072.5,
+    "valor_litro": 3.0725,
+    "anterior_litro": 3.0825,
+    "variacao_dia": -0.32,
     "historico": [
-      {
-        "data": "13/11/2026",
-        "valor_litro": 3.0435
-      },
       {
         "data": "16/11/2026",
         "valor_litro": 3.058
@@ -281,6 +277,10 @@
       {
         "data": "27/11/2026",
         "valor_litro": 3.0825
+      },
+      {
+        "data": "30/11/2026",
+        "valor_litro": 3.0725
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -334,36 +334,68 @@
   },
   "noticias": [
     {
-      "titulo": "Itaú BBA reduz moagem de cana no Centro-Sul e vê menor estoque de etanol em dez anos",
+      "titulo": "[Cepea] Oferta limitada pelas chuvas sustenta preços do açúcar cristal no mercado paulista",
       "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/itau-bba-reduz-moagem-de-cana-no-centro-sul-e-ve-menor-estoque-de-etanol-em-dez-anos",
+      "url": "https://www.novacana.com/noticias/cepea-oferta-limitada-pelas-chuvas-sustenta-precos-do-acucar-cristal-no-mercado-paulista",
       "tag": "Etanol",
-      "data": "30/11/2026",
-      "titulo_en": "Itaú BBA reduz moagem de cana no Centro-Sul e vê menor estoque de etanol em dez anos"
+      "data": "01/12/2026",
+      "titulo_en": "[Cepea] Limited supply due to rainfall sustains prices of granulated sugar in the São Paulo market"
     },
     {
-      "titulo": "Governo do Iraque trava disputa com o Curdistão por petróleo",
+      "titulo": "MP que subsidia diesel é prorrogada; medida anterior perde a validade",
       "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/governo-do-iraque-trava-disputa-com-o-curdistao-por-petroleo",
-      "tag": "Brent",
-      "data": "30/11/2026",
-      "titulo_en": "Governo do Iraque trava disputa com o Curdistão por petróleo"
+      "url": "https://www.biodieselbr.com/noticias/regulacao/politica/mp-que-subsidia-diesel-e-prorrogada-medida-anterior-perde-a-validade",
+      "tag": "Biocombustíveis",
+      "data": "01/12/2026",
+      "titulo_en": "Provisional Presidential Decree subsidizing diesel is extended; previous measure expires"
     },
     {
-      "titulo": "Opep+ adia decisões sobre produção de petróleo para junho de 2027 em meio a incertezas",
+      "titulo": "O que o Suriname pode nos ensinar sobre petróleo?",
       "fonte": "Eixos",
-      "url": "https://eixos.com.br/newsletters/comece-seu-dia/opep-adia-decisoes-sobre-producao-de-petroleo-para-junho-de-2027-em-meio-a-incertezas/",
+      "url": "https://eixos.com.br/petroleo-e-gas/o-que-o-suriname-pode-nos-ensinar-sobre-petroleo/",
       "tag": "Brent",
-      "data": "30/11/2026",
-      "titulo_en": "Opep+ adia decisões sobre produção de petróleo para junho de 2027 em meio a incertezas"
+      "data": "01/12/2026",
+      "titulo_en": "What can Suriname teach us about oil?"
     },
     {
-      "titulo": "Grupo planeja implantar usina ‘quadriflex’ em Roraima",
+      "titulo": "Brasil pode precisar importar etanol anidro na entressafra, prevê consultoria",
       "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/mercado/grupo-planeja-implantar-usina-quadriflex-em-roraima/",
+      "url": "https://jornalcana.com.br/mercado/brasil-pode-precisar-importar-etanol-anidro-na-entressafra-preve-consultoria/",
+      "tag": "Etanol",
+      "data": "01/12/2026",
+      "titulo_en": "Brazil may need to import anhydrous ethanol during the off-season, according to a consultancy firm"
+    },
+    {
+      "titulo": "[Cepea] Com oferta limitada, preços de anidro e hidratado avançam em novembro",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/etanol-hidratado-cai-0-21-e-anidro-sobe-0-97-na-semana-nas-usinas-paulistas",
+      "tag": "Etanol",
+      "data": "01/12/2026",
+      "titulo_en": "[Cepea] With limited supply, prices of anhydrous and hydrated ethanol rise in November"
+    },
+    {
+      "titulo": "IBP organiza fórum sobre a certificação de biocombustíveis no RJ",
+      "fonte": "BiodieselBR",
+      "url": "https://www.biodieselbr.com/noticias/eventos/ibp-organiza-forum-sobre-a-certificacao-de-biocombustiveis-no-rj",
+      "tag": "Biocombustíveis",
+      "data": "01/12/2026",
+      "titulo_en": "IBP holds forum on biofuel certification in Rio de Janeiro"
+    },
+    {
+      "titulo": "Petrobras poderá usar conteúdo local de Tupi para cobrir déficit de R$ 1,5 bilhão, prevê minuta da ANP",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/petroleo-e-gas/petrobras-podera-usar-conteudo-local-de-tupi-para-cobrir-deficit-de-r-15-bilhao-preve-minuta-da-anp/",
+      "tag": "ANP",
+      "data": "01/12/2026",
+      "titulo_en": "Petrobras may use Tupi local content to cover a R$1.5 billion shortfall, according to an ANP draft"
+    },
+    {
+      "titulo": "Dá para tirar o diesel do canavial?",
+      "fonte": "JornalCana",
+      "url": "https://jornalcana.com.br/artigo/da-para-tirar-o-diesel-do-canavial/",
       "tag": "Produção",
-      "data": "30/11/2026",
-      "titulo_en": "Grupo planeja implantar usina ‘quadriflex’ em Roraima"
+      "data": "01/12/2026",
+      "titulo_en": "Is it possible to remove the diesel from the sugarcane field?"
     },
     {
       "titulo": "ANP divulga vencedores do Prêmio de Inovação Tecnológica 2026 em 3 de dezembro",
@@ -374,44 +406,12 @@
       "titulo_en": "ANP to announce winners of the 2026 Technological Innovation Award on December 3"
     },
     {
-      "titulo": "Governo do Iraque trava disputa com o Curdistão por petróleo",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/governo-do-iraque-trava-disputa-com-o-curdistao-por-petroleo",
-      "tag": "Brent",
-      "data": "30/11/2026",
-      "titulo_en": "Governo do Iraque trava disputa com o Curdistão por petróleo"
-    },
-    {
-      "titulo": "Raízen avalia venda de sua divisão de distribuição de combustíveis, diz Ometto",
-      "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/regulacao/dist/raizen-avalia-venda-de-sua-divisao-de-distribuicao-de-combustiveis-diz-ometto",
-      "tag": "Biocombustíveis",
-      "data": "30/11/2026",
-      "titulo_en": "Raízen avalia venda de sua divisão de distribuição de combustíveis, diz Ometto"
-    },
-    {
-      "titulo": "Fogão a etanol: pesquisa da UFJF quer substituir o gás de petróleo da cozinha",
-      "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/mercado/fogao-a-etanol-pesquisa-da-ufjf-quer-substituir-o-gas-de-petroleo-da-cozinha/",
-      "tag": "Etanol",
-      "data": "30/11/2026",
-      "titulo_en": "Fogão a etanol: pesquisa da UFJF quer substituir o gás de petróleo da cozinha"
-    },
-    {
       "titulo": "Anp Abre Consulta Pública Sobre Transferência de Excedentes de Conteúdo Local Entre Plataformas",
       "fonte": "Petronotícias",
       "url": "https://petronoticias.com.br/anp-abre-consulta-publica-sobre-transferencia-de-excedentes-de-conteudo-local-entre-plataformas/",
       "tag": "ANP",
       "data": "27/11/2026",
       "titulo_en": "Anp Abre Consulta Pública Sobre Transferência de Excedentes de Conteúdo Local Entre Plataformas"
-    },
-    {
-      "titulo": "Bomba branca: ANP tenta fechar brecha em fim da tutela de bandeira",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/combustiveis-e-bioenergia/bomba-branca-anp-tenta-fechar-brecha-em-fim-da-tutela-de-bandeira/",
-      "tag": "ANP",
-      "data": "27/11/2026",
-      "titulo_en": "Bomba branca: ANP tenta fechar brecha em fim da tutela de bandeira"
     }
   ]
 }
