@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-01T13:06:33.745717",
+  "atualizado": "2026-12-02T12:57:22.852633",
   "semana": "30/11 – 06/12/2026",
   "nacional": {
     "paridade": 70.9,
@@ -9,9 +9,9 @@
     "municipios_pesquisados": 26
   },
   "brent": {
-    "valor": 90.12,
-    "variacao": -5.79,
-    "data": "01/12/2026",
+    "valor": 96.25,
+    "variacao": 1.54,
+    "data": "02/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -45,36 +45,36 @@
   ],
   "historico_brent": [
     {
-      "data": "11/10",
-      "valor": 106.65
+      "data": "12/10",
+      "valor": 105.69
     },
     {
-      "data": "18/10",
-      "valor": 109.55
+      "data": "19/10",
+      "valor": 108.79
     },
     {
-      "data": "25/10",
-      "valor": 115.81
+      "data": "26/10",
+      "valor": 113.88
     },
     {
-      "data": "02/11",
-      "valor": 104.77
+      "data": "03/11",
+      "valor": 103.6
     },
     {
-      "data": "09/11",
-      "valor": 92.57
+      "data": "10/11",
+      "valor": 91.49
     },
     {
-      "data": "16/11",
-      "valor": 92.44
+      "data": "17/11",
+      "valor": 93.14
     },
     {
-      "data": "23/11",
-      "valor": 89.37
+      "data": "24/11",
+      "valor": 91.4
     },
     {
-      "data": "01/12",
-      "valor": 90.12
+      "data": "02/12",
+      "valor": 96.25
     }
   ],
   "estados": [
@@ -236,16 +236,12 @@
     }
   ],
   "pln_diario": {
-    "data": "30/11/2026",
-    "valor_m3": 3072.5,
-    "valor_litro": 3.0725,
-    "anterior_litro": 3.0825,
-    "variacao_dia": -0.32,
+    "data": "01/12/2026",
+    "valor_m3": 3081.5,
+    "valor_litro": 3.0815,
+    "anterior_litro": 3.0725,
+    "variacao_dia": 0.29,
     "historico": [
-      {
-        "data": "16/11/2026",
-        "valor_litro": 3.058
-      },
       {
         "data": "17/11/2026",
         "valor_litro": 3.075
@@ -281,6 +277,10 @@
       {
         "data": "30/11/2026",
         "valor_litro": 3.0725
+      },
+      {
+        "data": "01/12/2026",
+        "valor_litro": 3.0815
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -294,10 +294,10 @@
     "lido_em": "2026-11-30T17:19:24.926830"
   },
   "diagnostico_anp": {
-    "ed48": "download falhou (sintese-precos-n48.pdf): <urlopen error [Errno 104] Connection reset by peer>",
-    "ed47": "download falhou (sintese-precos-n47.pdf): <urlopen error [Errno 104] Connection reset by peer>",
-    "ed46": "download falhou (sintese-precos-n46.pdf): <urlopen error [Errno 104] Connection reset by peer>",
-    "ed45": "download falhou (sintese-precos-n45.pdf): <urlopen error [Errno 104] Connection reset by peer>",
+    "ed48": "download falhou (sintese-precos-n48.pdf): HTTP Error 404: Not Found",
+    "ed47": "download falhou (sintese-precos-n47.pdf): HTTP Error 404: Not Found",
+    "ed46": "download falhou (sintese-precos-n46.pdf): HTTP Error 404: Not Found",
+    "ed45": "download falhou (sintese-precos-n45.pdf): HTTP Error 404: Not Found",
     "aviso": "nenhuma das edições 48..45 pôde ser lida",
     "plano_b": "reaproveitado resultado da edição 48 (22/11/2026 a 28/11/2026)",
     "coleta_capitais": {
@@ -334,20 +334,52 @@
   },
   "noticias": [
     {
-      "titulo": "[Cepea] Oferta limitada pelas chuvas sustenta preços do açúcar cristal no mercado paulista",
+      "titulo": "3tentos adia construção de usina de etanol de milho no Pará para 2028",
       "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/cepea-oferta-limitada-pelas-chuvas-sustenta-precos-do-acucar-cristal-no-mercado-paulista",
+      "url": "https://www.novacana.com/noticias/3tentos-adia-construcao-de-usina-de-etanol-de-milho-no-para-para-2028",
       "tag": "Etanol",
-      "data": "01/12/2026",
-      "titulo_en": "[Cepea] Limited supply due to rainfall sustains prices of granulated sugar in the São Paulo market"
+      "data": "02/12/2026",
+      "titulo_en": "3tentos postpones construction of corn ethanol plant in Pará to 2028"
     },
     {
-      "titulo": "MP que subsidia diesel é prorrogada; medida anterior perde a validade",
+      "titulo": "Com plano de US$ 3 bi, Acelen ampliará produção de diesel em 150% na Bahia",
       "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/regulacao/politica/mp-que-subsidia-diesel-e-prorrogada-medida-anterior-perde-a-validade",
-      "tag": "Biocombustíveis",
-      "data": "01/12/2026",
-      "titulo_en": "Provisional Presidential Decree subsidizing diesel is extended; previous measure expires"
+      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/com-plano-de-us-3-bi-acelen-ampliara-producao-de-diesel-em-150-na-bahia",
+      "tag": "Produção",
+      "data": "02/12/2026",
+      "titulo_en": "With a US$ 3 billion plan, Acelen will increase diesel production by 150% in Bahia"
+    },
+    {
+      "titulo": "Etanol de soja emite 47,05% menos CO₂ do que a gasolina, destaca usina",
+      "fonte": "JornalCana",
+      "url": "https://jornalcana.com.br/mercado/etanol-de-soja-emite-4705-menos-co%e2%82%82-do-que-a-gasolina-destaca-usina/",
+      "tag": "Etanol",
+      "data": "02/12/2026",
+      "titulo_en": "Soybean ethanol emits 47.05% less CO₂ than gasoline, mill points out"
+    },
+    {
+      "titulo": "Medida Provisória abre crédito de R$ 11 bilhões para subsidiar diesel e etanol",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/medida-provisoria-abre-credito-de-r-11-bilhoes-para-subsidiar-diesel-e-etanol",
+      "tag": "Etanol",
+      "data": "02/12/2026",
+      "titulo_en": "Provisional Measure allocates R$11 billion to subsidize diesel and ethanol"
+    },
+    {
+      "titulo": "Medida Provisória abre crédito de R$ 11 bilhões para subsidiar diesel e etanol",
+      "fonte": "BiodieselBR",
+      "url": "https://www.biodieselbr.com/noticias/regulacao/politica/medida-provisoria-abre-credito-de-r-11-bilhoes-para-subsidiar-diesel-e-etanol",
+      "tag": "Etanol",
+      "data": "02/12/2026",
+      "titulo_en": "Provisional Measure allocates R$11 billion to subsidize diesel and ethanol"
+    },
+    {
+      "titulo": "El Niño brando pode favorecer safra de cana-de-açúcar em Alagoas",
+      "fonte": "JornalCana",
+      "url": "https://jornalcana.com.br/agricultura/cana-de-acucar/el-nino-brando-pode-favorecer-safra-de-cana-de-acucar-em-alagoas/",
+      "tag": "Produção",
+      "data": "02/12/2026",
+      "titulo_en": "Mild El Niño could benefit sugarcane harvest in Alagoas"
     },
     {
       "titulo": "O que o Suriname pode nos ensinar sobre petróleo?",
@@ -358,28 +390,12 @@
       "titulo_en": "What can Suriname teach us about oil?"
     },
     {
-      "titulo": "Brasil pode precisar importar etanol anidro na entressafra, prevê consultoria",
-      "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/mercado/brasil-pode-precisar-importar-etanol-anidro-na-entressafra-preve-consultoria/",
-      "tag": "Etanol",
+      "titulo": "Produção de Petróleo no Brasil Teve Queda de 4,7% em Outubro",
+      "fonte": "Petronotícias",
+      "url": "https://petronoticias.com.br/producao-de-petroleo-no-brasil-teve-queda-de-47-em-outubro/",
+      "tag": "Brent",
       "data": "01/12/2026",
-      "titulo_en": "Brazil may need to import anhydrous ethanol during the off-season, according to a consultancy firm"
-    },
-    {
-      "titulo": "[Cepea] Com oferta limitada, preços de anidro e hidratado avançam em novembro",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/etanol-hidratado-cai-0-21-e-anidro-sobe-0-97-na-semana-nas-usinas-paulistas",
-      "tag": "Etanol",
-      "data": "01/12/2026",
-      "titulo_en": "[Cepea] With limited supply, prices of anhydrous and hydrated ethanol rise in November"
-    },
-    {
-      "titulo": "IBP organiza fórum sobre a certificação de biocombustíveis no RJ",
-      "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/eventos/ibp-organiza-forum-sobre-a-certificacao-de-biocombustiveis-no-rj",
-      "tag": "Biocombustíveis",
-      "data": "01/12/2026",
-      "titulo_en": "IBP holds forum on biofuel certification in Rio de Janeiro"
+      "titulo_en": "Oil Production in Brazil Fell by 4.7% in October"
     },
     {
       "titulo": "Petrobras poderá usar conteúdo local de Tupi para cobrir déficit de R$ 1,5 bilhão, prevê minuta da ANP",
@@ -390,28 +406,12 @@
       "titulo_en": "Petrobras may use Tupi local content to cover a R$1.5 billion shortfall, according to an ANP draft"
     },
     {
-      "titulo": "Dá para tirar o diesel do canavial?",
-      "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/artigo/da-para-tirar-o-diesel-do-canavial/",
-      "tag": "Produção",
-      "data": "01/12/2026",
-      "titulo_en": "Is it possible to remove the diesel from the sugarcane field?"
-    },
-    {
       "titulo": "ANP divulga vencedores do Prêmio de Inovação Tecnológica 2026 em 3 de dezembro",
       "fonte": "Canal Rural",
       "url": "https://www.canalrural.com.br/diversos/anp-divulga-vencedores-do-premio-de-inovacao-tecnologica-2026-em-3-de-dezembro/",
       "tag": "ANP",
       "data": "30/11/2026",
       "titulo_en": "ANP to announce winners of the 2026 Technological Innovation Award on December 3"
-    },
-    {
-      "titulo": "Anp Abre Consulta Pública Sobre Transferência de Excedentes de Conteúdo Local Entre Plataformas",
-      "fonte": "Petronotícias",
-      "url": "https://petronoticias.com.br/anp-abre-consulta-publica-sobre-transferencia-de-excedentes-de-conteudo-local-entre-plataformas/",
-      "tag": "ANP",
-      "data": "27/11/2026",
-      "titulo_en": "Anp Abre Consulta Pública Sobre Transferência de Excedentes de Conteúdo Local Entre Plataformas"
     }
   ]
 }
