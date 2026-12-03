@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02T12:57:22.852633",
+  "atualizado": "2026-12-03T13:13:14.558072",
   "semana": "30/11 – 06/12/2026",
   "nacional": {
     "paridade": 70.9,
@@ -9,9 +9,9 @@
     "municipios_pesquisados": 26
   },
   "brent": {
-    "valor": 96.25,
-    "variacao": 1.54,
-    "data": "02/12/2026",
+    "valor": 90.98,
+    "variacao": -4.56,
+    "data": "03/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -45,36 +45,36 @@
   ],
   "historico_brent": [
     {
-      "data": "12/10",
-      "valor": 105.69
+      "data": "13/10",
+      "valor": 106.06
     },
     {
-      "data": "19/10",
-      "valor": 108.79
+      "data": "20/10",
+      "valor": 108.82
     },
     {
-      "data": "26/10",
-      "valor": 113.88
+      "data": "27/10",
+      "valor": 115.32
     },
     {
-      "data": "03/11",
-      "valor": 103.6
+      "data": "04/11",
+      "valor": 94.62
     },
     {
-      "data": "10/11",
-      "valor": 91.49
+      "data": "11/11",
+      "valor": 92.76
     },
     {
-      "data": "17/11",
-      "valor": 93.14
+      "data": "18/11",
+      "valor": 91.95
     },
     {
-      "data": "24/11",
-      "valor": 91.4
+      "data": "25/11",
+      "valor": 94.61
     },
     {
-      "data": "02/12",
-      "valor": 96.25
+      "data": "03/12",
+      "valor": 90.98
     }
   ],
   "estados": [
@@ -236,16 +236,12 @@
     }
   ],
   "pln_diario": {
-    "data": "01/12/2026",
-    "valor_m3": 3081.5,
-    "valor_litro": 3.0815,
-    "anterior_litro": 3.0725,
-    "variacao_dia": 0.29,
+    "data": "02/12/2026",
+    "valor_m3": 3066.0,
+    "valor_litro": 3.066,
+    "anterior_litro": 3.0815,
+    "variacao_dia": -0.5,
     "historico": [
-      {
-        "data": "17/11/2026",
-        "valor_litro": 3.075
-      },
       {
         "data": "18/11/2026",
         "valor_litro": 3.0565
@@ -281,6 +277,10 @@
       {
         "data": "01/12/2026",
         "valor_litro": 3.0815
+      },
+      {
+        "data": "02/12/2026",
+        "valor_litro": 3.066
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -334,12 +334,36 @@
   },
   "noticias": [
     {
-      "titulo": "3tentos adia construção de usina de etanol de milho no Pará para 2028",
+      "titulo": "Estoques de etanol do Centro-Sul voltam a subir na primeira quinzena de novembro",
       "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/3tentos-adia-construcao-de-usina-de-etanol-de-milho-no-para-para-2028",
+      "url": "https://www.novacana.com/noticias/estoques-de-etanol-do-centro-sul-voltam-a-subir-na-primeira-quinzena-de-novembro",
       "tag": "Etanol",
-      "data": "02/12/2026",
-      "titulo_en": "3tentos postpones construction of corn ethanol plant in Pará to 2028"
+      "data": "03/12/2026",
+      "titulo_en": "Ethanol stocks in the Center-South region rise again in the first half of November"
+    },
+    {
+      "titulo": "A próxima margem do etanol de milho pode estar no óleo — e não só no etanol",
+      "fonte": "JornalCana",
+      "url": "https://jornalcana.com.br/agricultura/biomilho/a-proxima-margem-do-etanol-de-milho-pode-estar-no-oleo-e-nao-so-no-etanol/",
+      "tag": "Etanol",
+      "data": "03/12/2026",
+      "titulo_en": "The next profit margin for corn ethanol may lie in oil — and not just in ethanol"
+    },
+    {
+      "titulo": "O Crescimento do Uso de Biodiesel no Brasil em 2027 Depende Mais de Sua Regulação do que da Capacidade Instalada no País",
+      "fonte": "Petronotícias",
+      "url": "https://petronoticias.com.br/291074-2/",
+      "tag": "Brent",
+      "data": "03/12/2026",
+      "titulo_en": "The Growth in Biodiesel Use in Brazil in 2027 Depends More on Its Regulation Than on the Country's Installed Capacity"
+    },
+    {
+      "titulo": "Be8 pretende iniciar produção de etanol em Passo Fundo (RS) até março de 2027",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/be8-pretende-iniciar-producao-de-etanol-em-passo-fundo-rs-ate-marco-de-2027",
+      "tag": "Etanol",
+      "data": "03/12/2026",
+      "titulo_en": "Be8 plans to start ethanol production in Passo Fundo (RS) by March 2027"
     },
     {
       "titulo": "Com plano de US$ 3 bi, Acelen ampliará produção de diesel em 150% na Bahia",
@@ -350,6 +374,14 @@
       "titulo_en": "With a US$ 3 billion plan, Acelen will increase diesel production by 150% in Bahia"
     },
     {
+      "titulo": "Petróleo fecha em alta com ataques a embarcações em Ormuz e novas ameaças do Irã",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/petroleo-e-gas/petroleo-fecha-em-alta-com-ataques-a-embarcacoes-em-ormuz-e-novas-ameacas-do-ira/",
+      "tag": "Brent",
+      "data": "02/12/2026",
+      "titulo_en": "Oil closes higher amid attacks on vessels in the Strait of Hormuz and new threats from Iran"
+    },
+    {
       "titulo": "Etanol de soja emite 47,05% menos CO₂ do que a gasolina, destaca usina",
       "fonte": "JornalCana",
       "url": "https://jornalcana.com.br/mercado/etanol-de-soja-emite-4705-menos-co%e2%82%82-do-que-a-gasolina-destaca-usina/",
@@ -358,12 +390,12 @@
       "titulo_en": "Soybean ethanol emits 47.05% less CO₂ than gasoline, mill points out"
     },
     {
-      "titulo": "Medida Provisória abre crédito de R$ 11 bilhões para subsidiar diesel e etanol",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/medida-provisoria-abre-credito-de-r-11-bilhoes-para-subsidiar-diesel-e-etanol",
-      "tag": "Etanol",
+      "titulo": "Bp Recebe Licença para Exploração e Produção de Petróleo e Gás Offshore na Venezuela",
+      "fonte": "Petronotícias",
+      "url": "https://petronoticias.com.br/bp-recebe-licenca-para-exploracao-e-producao-de-petroleo-e-gas-offshore-na-venezuela/",
+      "tag": "Brent",
       "data": "02/12/2026",
-      "titulo_en": "Provisional Measure allocates R$11 billion to subsidize diesel and ethanol"
+      "titulo_en": "BP Receives License for Offshore Oil and Gas Exploration and Production in Venezuela"
     },
     {
       "titulo": "Medida Provisória abre crédito de R$ 11 bilhões para subsidiar diesel e etanol",
@@ -372,38 +404,6 @@
       "tag": "Etanol",
       "data": "02/12/2026",
       "titulo_en": "Provisional Measure allocates R$11 billion to subsidize diesel and ethanol"
-    },
-    {
-      "titulo": "El Niño brando pode favorecer safra de cana-de-açúcar em Alagoas",
-      "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/agricultura/cana-de-acucar/el-nino-brando-pode-favorecer-safra-de-cana-de-acucar-em-alagoas/",
-      "tag": "Produção",
-      "data": "02/12/2026",
-      "titulo_en": "Mild El Niño could benefit sugarcane harvest in Alagoas"
-    },
-    {
-      "titulo": "O que o Suriname pode nos ensinar sobre petróleo?",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/petroleo-e-gas/o-que-o-suriname-pode-nos-ensinar-sobre-petroleo/",
-      "tag": "Brent",
-      "data": "01/12/2026",
-      "titulo_en": "What can Suriname teach us about oil?"
-    },
-    {
-      "titulo": "Produção de Petróleo no Brasil Teve Queda de 4,7% em Outubro",
-      "fonte": "Petronotícias",
-      "url": "https://petronoticias.com.br/producao-de-petroleo-no-brasil-teve-queda-de-47-em-outubro/",
-      "tag": "Brent",
-      "data": "01/12/2026",
-      "titulo_en": "Oil Production in Brazil Fell by 4.7% in October"
-    },
-    {
-      "titulo": "Petrobras poderá usar conteúdo local de Tupi para cobrir déficit de R$ 1,5 bilhão, prevê minuta da ANP",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/petroleo-e-gas/petrobras-podera-usar-conteudo-local-de-tupi-para-cobrir-deficit-de-r-15-bilhao-preve-minuta-da-anp/",
-      "tag": "ANP",
-      "data": "01/12/2026",
-      "titulo_en": "Petrobras may use Tupi local content to cover a R$1.5 billion shortfall, according to an ANP draft"
     },
     {
       "titulo": "ANP divulga vencedores do Prêmio de Inovação Tecnológica 2026 em 3 de dezembro",
