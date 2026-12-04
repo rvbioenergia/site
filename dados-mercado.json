@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-03T13:13:14.558072",
+  "atualizado": "2026-12-04T11:55:51.542655",
   "semana": "30/11 – 06/12/2026",
   "nacional": {
     "paridade": 70.9,
@@ -9,9 +9,9 @@
     "municipios_pesquisados": 26
   },
   "brent": {
-    "valor": 90.98,
-    "variacao": -4.56,
-    "data": "03/12/2026",
+    "valor": 90.59,
+    "variacao": -2.53,
+    "data": "04/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -45,36 +45,36 @@
   ],
   "historico_brent": [
     {
-      "data": "13/10",
-      "valor": 106.06
+      "data": "14/10",
+      "valor": 105.92
     },
     {
-      "data": "20/10",
-      "valor": 108.82
+      "data": "21/10",
+      "valor": 113.17
     },
     {
-      "data": "27/10",
-      "valor": 115.32
+      "data": "28/10",
+      "valor": 114.88
     },
     {
-      "data": "04/11",
-      "valor": 94.62
+      "data": "05/11",
+      "valor": 98.29
     },
     {
-      "data": "11/11",
-      "valor": 92.76
+      "data": "12/11",
+      "valor": 95.82
     },
     {
-      "data": "18/11",
-      "valor": 91.95
+      "data": "19/11",
+      "valor": 91.98
     },
     {
-      "data": "25/11",
-      "valor": 94.61
+      "data": "27/11",
+      "valor": 95.44
     },
     {
-      "data": "03/12",
-      "valor": 90.98
+      "data": "04/12",
+      "valor": 90.59
     }
   ],
   "estados": [
@@ -236,16 +236,12 @@
     }
   ],
   "pln_diario": {
-    "data": "02/12/2026",
-    "valor_m3": 3066.0,
-    "valor_litro": 3.066,
-    "anterior_litro": 3.0815,
-    "variacao_dia": -0.5,
+    "data": "03/12/2026",
+    "valor_m3": 3071.0,
+    "valor_litro": 3.071,
+    "anterior_litro": 3.066,
+    "variacao_dia": 0.16,
     "historico": [
-      {
-        "data": "18/11/2026",
-        "valor_litro": 3.0565
-      },
       {
         "data": "19/11/2026",
         "valor_litro": 3.083
@@ -281,6 +277,10 @@
       {
         "data": "02/12/2026",
         "valor_litro": 3.066
+      },
+      {
+        "data": "03/12/2026",
+        "valor_litro": 3.071
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -334,12 +334,36 @@
   },
   "noticias": [
     {
-      "titulo": "Estoques de etanol do Centro-Sul voltam a subir na primeira quinzena de novembro",
+      "titulo": "El Niño pode causar quebra de 17,5% na safra de cana pernambucana, diz AFCP",
       "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/estoques-de-etanol-do-centro-sul-voltam-a-subir-na-primeira-quinzena-de-novembro",
+      "url": "https://www.novacana.com/noticias/el-nino-pode-causar-quebra-de-17-5-na-safra-de-cana-pernambucana-diz-afcp",
+      "tag": "Produção",
+      "data": "04/12/2026",
+      "titulo_en": "El Niño could cause a 17.5% drop in Pernambuco's sugarcane harvest, says AFCP"
+    },
+    {
+      "titulo": "Turquia e Brasil aparecem como principais importadores de diesel russo em novembro",
+      "fonte": "BiodieselBR",
+      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/turquia-e-brasil-aparecem-como-principais-importadores-de-diesel-russo-em-novembro",
+      "tag": "Biocombustíveis",
+      "data": "04/12/2026",
+      "titulo_en": "Turkey and Brazil emerge as top importers of Russian diesel in November"
+    },
+    {
+      "titulo": "Gasolina cara, transição energética para quem?",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/transicao-energetica/gasolina-cara-transicao-energetica-para-quem/",
+      "tag": "Energia",
+      "data": "04/12/2026",
+      "titulo_en": "Expensive gasoline, energy transition for whom?"
+    },
+    {
+      "titulo": "Turquia e Brasil aparecem como principais importadores de diesel russo em novembro",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/turquia-e-brasil-aparecem-como-principais-importadores-de-diesel-russo-em-novembro",
       "tag": "Etanol",
-      "data": "03/12/2026",
-      "titulo_en": "Ethanol stocks in the Center-South region rise again in the first half of November"
+      "data": "04/12/2026",
+      "titulo_en": "Turkey and Brazil emerge as top importers of Russian diesel in November"
     },
     {
       "titulo": "A próxima margem do etanol de milho pode estar no óleo — e não só no etanol",
@@ -358,52 +382,28 @@
       "titulo_en": "The Growth in Biodiesel Use in Brazil in 2027 Depends More on Its Regulation Than on the Country's Installed Capacity"
     },
     {
-      "titulo": "Be8 pretende iniciar produção de etanol em Passo Fundo (RS) até março de 2027",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/be8-pretende-iniciar-producao-de-etanol-em-passo-fundo-rs-ate-marco-de-2027",
-      "tag": "Etanol",
-      "data": "03/12/2026",
-      "titulo_en": "Be8 plans to start ethanol production in Passo Fundo (RS) by March 2027"
-    },
-    {
-      "titulo": "Com plano de US$ 3 bi, Acelen ampliará produção de diesel em 150% na Bahia",
+      "titulo": "ST Bio planeja usina de biodiesel em Enéas Marques (PR)",
       "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/com-plano-de-us-3-bi-acelen-ampliara-producao-de-diesel-em-150-na-bahia",
+      "url": "https://www.biodieselbr.com/noticias/usinas/info/st-bio-planeja-usina-de-biodiesel-em-eneas-marques-pr",
       "tag": "Produção",
-      "data": "02/12/2026",
-      "titulo_en": "With a US$ 3 billion plan, Acelen will increase diesel production by 150% in Bahia"
+      "data": "03/12/2026",
+      "titulo_en": "ST Bio plans biodiesel plant in Enéas Marques (PR)"
     },
     {
-      "titulo": "Petróleo fecha em alta com ataques a embarcações em Ormuz e novas ameaças do Irã",
+      "titulo": "Petróleo fecha em queda com expectativa de oferta maior com aumento do fluxo no Oriente Médio",
       "fonte": "Eixos",
-      "url": "https://eixos.com.br/petroleo-e-gas/petroleo-fecha-em-alta-com-ataques-a-embarcacoes-em-ormuz-e-novas-ameacas-do-ira/",
+      "url": "https://eixos.com.br/petroleo-e-gas/petroleo-fecha-em-queda-com-expectativa-de-oferta-maior-com-aumento-do-fluxo-no-oriente-medio/",
       "tag": "Brent",
-      "data": "02/12/2026",
-      "titulo_en": "Oil closes higher amid attacks on vessels in the Strait of Hormuz and new threats from Iran"
+      "data": "03/12/2026",
+      "titulo_en": "Oil closes down amid expectations of increased supply due to rising flows from the Middle East"
     },
     {
-      "titulo": "Etanol de soja emite 47,05% menos CO₂ do que a gasolina, destaca usina",
+      "titulo": "Matsuoka defende nova genética para elevar produtividade da cana",
       "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/mercado/etanol-de-soja-emite-4705-menos-co%e2%82%82-do-que-a-gasolina-destaca-usina/",
-      "tag": "Etanol",
-      "data": "02/12/2026",
-      "titulo_en": "Soybean ethanol emits 47.05% less CO₂ than gasoline, mill points out"
-    },
-    {
-      "titulo": "Bp Recebe Licença para Exploração e Produção de Petróleo e Gás Offshore na Venezuela",
-      "fonte": "Petronotícias",
-      "url": "https://petronoticias.com.br/bp-recebe-licenca-para-exploracao-e-producao-de-petroleo-e-gas-offshore-na-venezuela/",
-      "tag": "Brent",
-      "data": "02/12/2026",
-      "titulo_en": "BP Receives License for Offshore Oil and Gas Exploration and Production in Venezuela"
-    },
-    {
-      "titulo": "Medida Provisória abre crédito de R$ 11 bilhões para subsidiar diesel e etanol",
-      "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/regulacao/politica/medida-provisoria-abre-credito-de-r-11-bilhoes-para-subsidiar-diesel-e-etanol",
-      "tag": "Etanol",
-      "data": "02/12/2026",
-      "titulo_en": "Provisional Measure allocates R$11 billion to subsidize diesel and ethanol"
+      "url": "https://jornalcana.com.br/eventos/mastercana/matsuoka-defende-nova-genetica-para-elevar-produtividade-da-cana/",
+      "tag": "Produção",
+      "data": "03/12/2026",
+      "titulo_en": "Matsuoka advocates new genetics to boost sugarcane productivity"
     },
     {
       "titulo": "ANP divulga vencedores do Prêmio de Inovação Tecnológica 2026 em 3 de dezembro",
