@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-04T11:55:51.542655",
-  "semana": "30/11 – 06/12/2026",
+  "atualizado": "2026-12-07T11:50:56.285155",
+  "semana": "07/12 – 13/12/2026",
   "nacional": {
     "paridade": 70.9,
     "etanol_medio": 4.7,
@@ -9,23 +9,19 @@
     "municipios_pesquisados": 26
   },
   "brent": {
-    "valor": 90.59,
-    "variacao": -2.53,
-    "data": "04/12/2026",
+    "valor": 91.93,
+    "variacao": 0.33,
+    "data": "07/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
-    "hidratado": 2.9742,
-    "hidratado_anterior": 2.9806,
-    "anidro": 3.5757,
-    "anidro_anterior": 3.5412,
-    "semana_fim": "27/11/2026"
+    "hidratado": 2.9703,
+    "hidratado_anterior": 2.9742,
+    "anidro": 3.5127,
+    "anidro_anterior": 3.5757,
+    "semana_fim": "04/12/2026"
   },
   "historico_hidratado": [
-    {
-      "data": "30/10",
-      "valor": 2.8135
-    },
     {
       "data": "06/11",
       "valor": 2.8799
@@ -41,40 +37,44 @@
     {
       "data": "27/11",
       "valor": 2.9742
+    },
+    {
+      "data": "04/12",
+      "valor": 2.9703
     }
   ],
   "historico_brent": [
     {
-      "data": "14/10",
-      "valor": 105.92
+      "data": "15/10",
+      "valor": 109.86
     },
     {
-      "data": "21/10",
-      "valor": 113.17
+      "data": "22/10",
+      "valor": 116.72
     },
     {
-      "data": "28/10",
-      "valor": 114.88
+      "data": "29/10",
+      "valor": 117.64
     },
     {
-      "data": "05/11",
-      "valor": 98.29
+      "data": "06/11",
+      "valor": 98.32
     },
     {
-      "data": "12/11",
-      "valor": 95.82
+      "data": "13/11",
+      "valor": 95.84
     },
     {
-      "data": "19/11",
-      "valor": 91.98
+      "data": "20/11",
+      "valor": 92.57
     },
     {
-      "data": "27/11",
-      "valor": 95.44
+      "data": "30/11",
+      "valor": 95.66
     },
     {
-      "data": "04/12",
-      "valor": 90.59
+      "data": "07/12",
+      "valor": 91.93
     }
   ],
   "estados": [
@@ -236,16 +236,12 @@
     }
   ],
   "pln_diario": {
-    "data": "03/12/2026",
-    "valor_m3": 3071.0,
-    "valor_litro": 3.071,
-    "anterior_litro": 3.066,
-    "variacao_dia": 0.16,
+    "data": "04/12/2026",
+    "valor_m3": 3080.0,
+    "valor_litro": 3.08,
+    "anterior_litro": 3.071,
+    "variacao_dia": 0.29,
     "historico": [
-      {
-        "data": "19/11/2026",
-        "valor_litro": 3.083
-      },
       {
         "data": "23/11/2026",
         "valor_litro": 3.0875
@@ -281,6 +277,10 @@
       {
         "data": "03/12/2026",
         "valor_litro": 3.071
+      },
+      {
+        "data": "04/12/2026",
+        "valor_litro": 3.08
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -294,11 +294,11 @@
     "lido_em": "2026-11-30T17:19:24.926830"
   },
   "diagnostico_anp": {
+    "ed49": "download falhou (sintese-precos-n49.pdf): HTTP Error 404: Not Found",
     "ed48": "download falhou (sintese-precos-n48.pdf): HTTP Error 404: Not Found",
     "ed47": "download falhou (sintese-precos-n47.pdf): HTTP Error 404: Not Found",
     "ed46": "download falhou (sintese-precos-n46.pdf): HTTP Error 404: Not Found",
-    "ed45": "download falhou (sintese-precos-n45.pdf): HTTP Error 404: Not Found",
-    "aviso": "nenhuma das edições 48..45 pôde ser lida",
+    "aviso": "nenhuma das edições 49..46 pôde ser lida",
     "plano_b": "reaproveitado resultado da edição 48 (22/11/2026 a 28/11/2026)",
     "coleta_capitais": {
       "AC": "n/d",
@@ -334,12 +334,60 @@
   },
   "noticias": [
     {
-      "titulo": "El Niño pode causar quebra de 17,5% na safra de cana pernambucana, diz AFCP",
+      "titulo": "Brasil recebe primeira carga de etanol importado para lidar com estoques baixos, diz Argus",
       "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/el-nino-pode-causar-quebra-de-17-5-na-safra-de-cana-pernambucana-diz-afcp",
+      "url": "https://www.novacana.com/noticias/brasil-recebe-primeira-carga-de-etanol-importado-para-lidar-com-estoques-baixos-diz-argus",
+      "tag": "Etanol",
+      "data": "07/12/2026",
+      "titulo_en": "Brazil receives first shipment of imported ethanol to address low stocks, says Argus"
+    },
+    {
+      "titulo": "Petróleo cai após queda no número de empregos e aumento nos estoques nos EUA",
+      "fonte": "BiodieselBR",
+      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/petroleo-cai-apos-queda-no-numero-de-empregos-e-aumento-nos-estoques-nos-eua",
+      "tag": "Brent",
+      "data": "07/12/2026",
+      "titulo_en": "Oil prices fall following a decline in jobs and an increase in U.S. inventories"
+    },
+    {
+      "titulo": "Subsídios aos combustíveis chegam a 2027 com pagamentos pendentes e sem calendário de retirada",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/newsletters/comece-seu-dia/subsidios-aos-combustiveis-chegam-a-2027-com-pagamentos-pendentes-e-sem-calendario-de-retirada/",
+      "tag": "Energia",
+      "data": "07/12/2026",
+      "titulo_en": "Fuel subsidies will continue until 2027 with outstanding payments and no phase-out schedule"
+    },
+    {
+      "titulo": "Moagem de cana 47,3% maior marca o 1º semestre da Cocal na safra 2026/27",
+      "fonte": "JornalCana",
+      "url": "https://jornalcana.com.br/mercado/usinas/mais-cana-processada-marca-o-1o-semestre-da-cocal-na-safra-2026-27/",
       "tag": "Produção",
+      "data": "07/12/2026",
+      "titulo_en": "Sugarcane crushing up 47.3% in Cocal's 1st half of the 2026/27 harvest"
+    },
+    {
+      "titulo": "Petróleo cai após queda no número de empregos e aumento nos estoques nos EUA",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/petroleo-cai-apos-queda-no-numero-de-empregos-e-aumento-nos-estoques-nos-eua",
+      "tag": "Brent",
+      "data": "07/12/2026",
+      "titulo_en": "Oil prices drop following a decline in jobs and an increase in U.S. inventories"
+    },
+    {
+      "titulo": "Subsídio pago aos combustíveis ultrapassa R$ 20 bilhões até novembro",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/combustiveis-e-bioenergia/subsidio-pago-aos-combustiveis-ultrapassa-r-20-bilhoes-ate-novembro/",
+      "tag": "Energia",
+      "data": "05/12/2026",
+      "titulo_en": "Fuel subsidy exceeds R$20 billion by November"
+    },
+    {
+      "titulo": "Petronas Anuncia Nova Descoberta de Petróleo no Bloco 52 Offshore do Suriname",
+      "fonte": "Petronotícias",
+      "url": "https://petronoticias.com.br/petronas-anuncia-nova-descoberta-de-petroleo-no-bloco-52-offshore-do-suriname/",
+      "tag": "Brent",
       "data": "04/12/2026",
-      "titulo_en": "El Niño could cause a 17.5% drop in Pernambuco's sugarcane harvest, says AFCP"
+      "titulo_en": "Petronas Announces New Oil Discovery in Block 52 Offshore Suriname"
     },
     {
       "titulo": "Turquia e Brasil aparecem como principais importadores de diesel russo em novembro",
@@ -350,28 +398,12 @@
       "titulo_en": "Turkey and Brazil emerge as top importers of Russian diesel in November"
     },
     {
-      "titulo": "Gasolina cara, transição energética para quem?",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/transicao-energetica/gasolina-cara-transicao-energetica-para-quem/",
-      "tag": "Energia",
-      "data": "04/12/2026",
-      "titulo_en": "Expensive gasoline, energy transition for whom?"
-    },
-    {
-      "titulo": "Turquia e Brasil aparecem como principais importadores de diesel russo em novembro",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/turquia-e-brasil-aparecem-como-principais-importadores-de-diesel-russo-em-novembro",
-      "tag": "Etanol",
-      "data": "04/12/2026",
-      "titulo_en": "Turkey and Brazil emerge as top importers of Russian diesel in November"
-    },
-    {
-      "titulo": "A próxima margem do etanol de milho pode estar no óleo — e não só no etanol",
+      "titulo": "Organização Marítima Internacional (IMO) aprova fator de emissão para etanol de cana",
       "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/agricultura/biomilho/a-proxima-margem-do-etanol-de-milho-pode-estar-no-oleo-e-nao-so-no-etanol/",
+      "url": "https://jornalcana.com.br/mercado/organizacao-maritima-internacional-imo-aprova-fator-de-emissao-para-etanol-de-cana/",
       "tag": "Etanol",
-      "data": "03/12/2026",
-      "titulo_en": "The next profit margin for corn ethanol may lie in oil — and not just in ethanol"
+      "data": "04/12/2026",
+      "titulo_en": "International Maritime Organization (IMO) approves emission factor for sugarcane ethanol"
     },
     {
       "titulo": "O Crescimento do Uso de Biodiesel no Brasil em 2027 Depende Mais de Sua Regulação do que da Capacidade Instalada no País",
@@ -380,38 +412,6 @@
       "tag": "Brent",
       "data": "03/12/2026",
       "titulo_en": "The Growth in Biodiesel Use in Brazil in 2027 Depends More on Its Regulation Than on the Country's Installed Capacity"
-    },
-    {
-      "titulo": "ST Bio planeja usina de biodiesel em Enéas Marques (PR)",
-      "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/usinas/info/st-bio-planeja-usina-de-biodiesel-em-eneas-marques-pr",
-      "tag": "Produção",
-      "data": "03/12/2026",
-      "titulo_en": "ST Bio plans biodiesel plant in Enéas Marques (PR)"
-    },
-    {
-      "titulo": "Petróleo fecha em queda com expectativa de oferta maior com aumento do fluxo no Oriente Médio",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/petroleo-e-gas/petroleo-fecha-em-queda-com-expectativa-de-oferta-maior-com-aumento-do-fluxo-no-oriente-medio/",
-      "tag": "Brent",
-      "data": "03/12/2026",
-      "titulo_en": "Oil closes down amid expectations of increased supply due to rising flows from the Middle East"
-    },
-    {
-      "titulo": "Matsuoka defende nova genética para elevar produtividade da cana",
-      "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/eventos/mastercana/matsuoka-defende-nova-genetica-para-elevar-produtividade-da-cana/",
-      "tag": "Produção",
-      "data": "03/12/2026",
-      "titulo_en": "Matsuoka advocates new genetics to boost sugarcane productivity"
-    },
-    {
-      "titulo": "ANP divulga vencedores do Prêmio de Inovação Tecnológica 2026 em 3 de dezembro",
-      "fonte": "Canal Rural",
-      "url": "https://www.canalrural.com.br/diversos/anp-divulga-vencedores-do-premio-de-inovacao-tecnologica-2026-em-3-de-dezembro/",
-      "tag": "ANP",
-      "data": "30/11/2026",
-      "titulo_en": "ANP to announce winners of the 2026 Technological Innovation Award on December 3"
     }
   ]
 }
