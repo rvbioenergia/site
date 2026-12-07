@@ -1,16 +1,16 @@
 {
-  "atualizado": "2026-12-07T11:50:56.285155",
+  "atualizado": "2026-12-07T17:28:22.752113",
   "semana": "07/12 – 13/12/2026",
   "nacional": {
-    "paridade": 70.9,
-    "etanol_medio": 4.7,
-    "gasolina_media": 6.63,
-    "municipios_vantajosos": 11,
-    "municipios_pesquisados": 26
+    "paridade": 71.3,
+    "etanol_medio": 4.72,
+    "gasolina_media": 6.62,
+    "municipios_vantajosos": 10,
+    "municipios_pesquisados": 25
   },
   "brent": {
-    "valor": 91.93,
-    "variacao": 0.33,
+    "valor": 90.7,
+    "variacao": -1.01,
     "data": "07/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
@@ -74,7 +74,7 @@
     },
     {
       "data": "07/12",
-      "valor": 91.93
+      "valor": 90.7
     }
   ],
   "estados": [
@@ -131,12 +131,6 @@
       "nome": "Maranhão",
       "etanol": 4.82,
       "gasolina": 6.22
-    },
-    {
-      "uf": "MT",
-      "nome": "Mato Grosso",
-      "etanol": 4.25,
-      "gasolina": 6.92
     },
     {
       "uf": "MS",
@@ -289,18 +283,76 @@
     "edicao": 49,
     "periodo": "29/11/2026 a 05/12/2026",
     "sem_preco": [],
-    "lido_em": "2026-12-07T14:23:58.459294"
+    "lido_em": "2026-12-07T17:24:19.386166"
   },
   "diagnostico_anp": {
-    "ed49": "download falhou (sintese-precos-n49.pdf): HTTP Error 404: Not Found",
-    "ed48": "download falhou (sintese-precos-n48.pdf): HTTP Error 404: Not Found",
-    "ed47": "download falhou (sintese-precos-n47.pdf): HTTP Error 404: Not Found",
-    "ed46": "download falhou (sintese-precos-n46.pdf): HTTP Error 404: Not Found",
-    "aviso": "nenhuma das edições 49..46 pôde ser lida",
-    "plano_b": "reaproveitado resultado da edição 48 (22/11/2026 a 28/11/2026)",
+    "ed49_arquivo": "sintese-precos-49.pdf",
+    "periodo": "29/11/2026 a 05/12/2026",
+    "linhas_São Paulo": [
+      "São Paulo 6,38",
+      "São Paulo 4,25",
+      "São Paulo 7,22",
+      "São Paulo 121,56"
+    ],
+    "linhas_Belo Horizonte": [
+      "Belo Horizonte 6,51",
+      "Belo Horizonte 4,55",
+      "Belo Horizonte 6,91",
+      "Belo Horizonte | R$ 6,91"
+    ],
+    "linhas_Rio de Janeiro": [
+      "Rio de Janeiro 6,49",
+      "Rio de Janeiro 4,89",
+      "Rio de Janeiro 7,04",
+      "Rio de Janeiro 99,08"
+    ],
+    "linhas_Curitiba": [
+      "Curitiba 6,93",
+      "Curitiba | R$ 6,93",
+      "Curitiba 4,93",
+      "Curitiba | R$ 4,93"
+    ],
+    "linhas_Porto Alegre": [
+      "Porto Alegre 6,14",
+      "Porto Alegre | R$ 6,14",
+      "Porto Alegre 4,68",
+      "Porto Alegre"
+    ],
+    "linhas_Salvador": [
+      "Salvador 6,32",
+      "Salvador 4,60",
+      "Salvador 7,47",
+      "Salvador 126,11"
+    ],
+    "linhas_Goiânia": [
+      "Goiânia 6,68",
+      "Goiânia 4,42",
+      "Goiânia",
+      "Goiânia 6,92"
+    ],
+    "linhas_Brasília": [
+      "Brasília 6,40",
+      "Brasília 4,34",
+      "Brasília | R$ 4,34",
+      "Brasília 7,27"
+    ],
+    "linhas_Florianópolis": [
+      "Florianópolis 6,43",
+      "Florianópolis | R$ 6,43",
+      "Florianópolis 4,72",
+      "Florianópolis 7,39"
+    ],
+    "linhas_Recife": [
+      "Recife 6,70",
+      "Recife 4,60",
+      "Recife 6,87",
+      "Recife | R$ 6,87"
+    ],
+    "ed49": "ok, 18473 chars; sem preço: []; trecho Macapá: Macapá 6,29 | Macapá 5,67 | Macapá | Macapá 7,25 | Macapá 126,45 | Macapá | R$ 126,45",
     "coleta_capitais": {
       "AC": "n/d",
       "AL": "n/d",
+      "AP": "n/d",
       "AM": "n/d",
       "BA": "n/d",
       "CE": "n/d",
@@ -364,12 +416,36 @@
       "titulo_en": "Sugarcane crushing up 47.3% in Cocal's 1st half of the 2026/27 harvest"
     },
     {
+      "titulo": "Canal Rural e DNews firmam parceria para ampliar cobertura do agro na América Latina",
+      "fonte": "Canal Rural",
+      "url": "https://www.canalrural.com.br/agricultura/canal-rural-e-dnews-firmam-parceria-para-ampliar-cobertura-do-agro-na-america-latina/",
+      "tag": "Etanol",
+      "data": "07/12/2026",
+      "titulo_en": "Canal Rural and DNews partner to expand agricultural coverage in Latin America"
+    },
+    {
       "titulo": "Petróleo cai após queda no número de empregos e aumento nos estoques nos EUA",
       "fonte": "NovaCana",
       "url": "https://www.novacana.com/noticias/petroleo-cai-apos-queda-no-numero-de-empregos-e-aumento-nos-estoques-nos-eua",
       "tag": "Brent",
       "data": "07/12/2026",
       "titulo_en": "Oil prices drop following a decline in jobs and an increase in U.S. inventories"
+    },
+    {
+      "titulo": "Pedro Lupion defende subsídios à cadeia produtiva de biodiesel",
+      "fonte": "BiodieselBR",
+      "url": "https://www.biodieselbr.com/noticias/regulacao/politica/pedro-lupion-defende-subsidios-a-cadeia-produtiva-de-biodiesel",
+      "tag": "Biocombustíveis",
+      "data": "07/12/2026",
+      "titulo_en": "Pedro Lupion advocates subsidies for the biodiesel production chain"
+    },
+    {
+      "titulo": "Ericson Marino marca trajetória com aumento de eficiência nas usinas",
+      "fonte": "JornalCana",
+      "url": "https://jornalcana.com.br/eventos/mastercana/ericson-marino-marca-trajetoria-com-aumento-de-eficiencia-nas-usinas/",
+      "tag": "Produção",
+      "data": "07/12/2026",
+      "titulo_en": "Ericson Marino makes his mark by boosting efficiency at power plants"
     },
     {
       "titulo": "Subsídio pago aos combustíveis ultrapassa R$ 20 bilhões até novembro",
@@ -386,30 +462,6 @@
       "tag": "Brent",
       "data": "04/12/2026",
       "titulo_en": "Petronas Announces New Oil Discovery in Block 52 Offshore Suriname"
-    },
-    {
-      "titulo": "Turquia e Brasil aparecem como principais importadores de diesel russo em novembro",
-      "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/turquia-e-brasil-aparecem-como-principais-importadores-de-diesel-russo-em-novembro",
-      "tag": "Biocombustíveis",
-      "data": "04/12/2026",
-      "titulo_en": "Turkey and Brazil emerge as top importers of Russian diesel in November"
-    },
-    {
-      "titulo": "Organização Marítima Internacional (IMO) aprova fator de emissão para etanol de cana",
-      "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/mercado/organizacao-maritima-internacional-imo-aprova-fator-de-emissao-para-etanol-de-cana/",
-      "tag": "Etanol",
-      "data": "04/12/2026",
-      "titulo_en": "International Maritime Organization (IMO) approves emission factor for sugarcane ethanol"
-    },
-    {
-      "titulo": "O Crescimento do Uso de Biodiesel no Brasil em 2027 Depende Mais de Sua Regulação do que da Capacidade Instalada no País",
-      "fonte": "Petronotícias",
-      "url": "https://petronoticias.com.br/291074-2/",
-      "tag": "Brent",
-      "data": "03/12/2026",
-      "titulo_en": "The Growth in Biodiesel Use in Brazil in 2027 Depends More on Its Regulation Than on the Country's Installed Capacity"
     }
   ]
 }
