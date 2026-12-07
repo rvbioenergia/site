@@ -175,7 +175,11 @@ DIAG_PLN = {}
 DIAG_ANP = {}
 ANP_INFO = {}   # edição lida, período e capitais sem preço (persistido no JSON como anp_ultima)
 
-ANP_BASE = "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/arq-sintese-semanal/2026/"
+ANP_BASES = [
+    # Desde a ed. 49 (dez/2026) o gov.br publica em "arquivos-precos/"; a pasta antiga "precos/" fica como reserva.
+    "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/arquivos-precos/arq-sintese-semanal/2026/",
+    "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/arq-sintese-semanal/2026/",
+]
 
 def _anp_nomes(ed):
     """A ANP não é consistente no nome do arquivo (sintese-precos-45.pdf, sinteseprecos20.pdf,
@@ -196,13 +200,13 @@ def get_capitais_sem_preco_anp(existing=None):
         ed_max = 41 + (datetime.now().date() - datetime(2026, 10, 10).date()).days // 7
         for ed in range(ed_max, ed_max - 4, -1):
             dados = None
-            for nome in _anp_nomes(ed):
+            for base, nome in [(b, n) for b in ANP_BASES for n in _anp_nomes(ed)]:
                 try:
-                    req = urllib.request.Request(ANP_BASE + nome, headers={'User-Agent': 'Mozilla/5.0 (compatible; RVBioenergia/1.0)'})
+                    req = urllib.request.Request(base + nome, headers={'User-Agent': 'Mozilla/5.0 (compatible; RVBioenergia/1.0)'})
                     cand = urllib.request.urlopen(req, timeout=30).read()
                 except Exception as e:
                     DIAG_ANP[f'ed{ed}'] = f'download falhou ({nome}): {str(e)[:60]}'
-                    import time; time.sleep(2)
+                    import time; time.sleep(1)
                     continue
                 if cand.startswith(b'%PDF'):
                     dados = cand
