@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-08T11:54:51.348873",
+  "atualizado": "2026-12-09T12:26:08.922858",
   "semana": "07/12 – 13/12/2026",
   "nacional": {
     "paridade": 71.7,
@@ -9,9 +9,9 @@
     "municipios_pesquisados": 27
   },
   "brent": {
-    "valor": 90.72,
-    "variacao": 0.92,
-    "data": "08/12/2026",
+    "valor": 88.35,
+    "variacao": -2.64,
+    "data": "09/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -45,36 +45,36 @@
   ],
   "historico_brent": [
     {
-      "data": "18/10",
-      "valor": 109.55
+      "data": "19/10",
+      "valor": 108.79
     },
     {
-      "data": "25/10",
-      "valor": 115.81
+      "data": "26/10",
+      "valor": 113.88
     },
     {
-      "data": "02/11",
-      "valor": 104.77
+      "data": "03/11",
+      "valor": 103.6
     },
     {
-      "data": "09/11",
-      "valor": 92.57
+      "data": "10/11",
+      "valor": 91.49
     },
     {
-      "data": "16/11",
-      "valor": 92.44
+      "data": "17/11",
+      "valor": 93.14
     },
     {
-      "data": "23/11",
-      "valor": 89.37
+      "data": "24/11",
+      "valor": 91.4
     },
     {
-      "data": "01/12",
-      "valor": 94.79
+      "data": "02/12",
+      "valor": 95.33
     },
     {
-      "data": "08/12",
-      "valor": 90.72
+      "data": "09/12",
+      "valor": 88.35
     }
   ],
   "estados": [
@@ -242,16 +242,12 @@
     }
   ],
   "pln_diario": {
-    "data": "07/12/2026",
-    "valor_m3": 3070.5,
-    "valor_litro": 3.0705,
-    "anterior_litro": 3.08,
-    "variacao_dia": -0.31,
+    "data": "08/12/2026",
+    "valor_m3": 3073.0,
+    "valor_litro": 3.073,
+    "anterior_litro": 3.0705,
+    "variacao_dia": 0.08,
     "historico": [
-      {
-        "data": "24/11/2026",
-        "valor_litro": 3.0845
-      },
       {
         "data": "25/11/2026",
         "valor_litro": 3.0835
@@ -287,6 +283,10 @@
       {
         "data": "07/12/2026",
         "valor_litro": 3.0705
+      },
+      {
+        "data": "08/12/2026",
+        "valor_litro": 3.073
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -295,7 +295,7 @@
     "edicao": 49,
     "periodo": "29/11/2026 a 05/12/2026",
     "sem_preco": [],
-    "lido_em": "2026-12-08T11:53:27.233614"
+    "lido_em": "2026-12-09T12:25:22.992128"
   },
   "diagnostico_anp": {
     "ed49": "ok, 18473 chars; sem preço: []; trecho Macapá: Macapá 6,29 | Macapá 5,67 | Macapá | Macapá 7,25 | Macapá 126,45 | Macapá | R$ 126,45",
@@ -396,6 +396,54 @@
   },
   "noticias": [
     {
+      "titulo": "Petróleo sobe em meio a preocupações com oferta no Oriente Médio",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/petroleo-sobe-em-meio-a-preocupacoes-com-oferta-no-oriente-medio",
+      "tag": "Brent",
+      "data": "09/12/2026",
+      "titulo_en": "Petróleo sobe em meio a preocupações com oferta no Oriente Médio"
+    },
+    {
+      "titulo": "Petróleo sobe em meio a preocupações com oferta no Oriente Médio",
+      "fonte": "BiodieselBR",
+      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/petroleo-sobe-em-meio-a-preocupacoes-com-oferta-no-oriente-medio",
+      "tag": "Brent",
+      "data": "09/12/2026",
+      "titulo_en": "Petróleo sobe em meio a preocupações com oferta no Oriente Médio"
+    },
+    {
+      "titulo": "Confaz autoriza redução de ICMS para linhas de transmissão em Minas Gerais, Paraná e Piauí",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/politica/confaz-autoriza-reducao-de-icms-para-linhas-de-transmissao-em-minas-gerais-parana-e-piaui/",
+      "tag": "Energia",
+      "data": "09/12/2026",
+      "titulo_en": "Confaz autoriza redução de ICMS para linhas de transmissão em Minas Gerais, Paraná e Piauí"
+    },
+    {
+      "titulo": "Saiba detalhes de usina de etanol recém-inaugurada na Índia",
+      "fonte": "JornalCana",
+      "url": "https://jornalcana.com.br/industria/etanol/saiba-detalhes-de-usina-de-etanol-recem-inaugurada-na-india/",
+      "tag": "Etanol",
+      "data": "09/12/2026",
+      "titulo_en": "Saiba detalhes de usina de etanol recém-inaugurada na Índia"
+    },
+    {
+      "titulo": "Importação de diesel da Rússia mais que dobra em novembro e volta ao nível de 2025",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/newsletters/comece-seu-dia/importacao-de-diesel-da-russia-mais-que-dobra-em-novembro-e-volta-ao-nivel-de-2025/",
+      "tag": "Energia",
+      "data": "09/12/2026",
+      "titulo_en": "Importação de diesel da Rússia mais que dobra em novembro e volta ao nível de 2025"
+    },
+    {
+      "titulo": "Conselho Nuclear Francês Decide Modernizar Algumas Usinas Nucleares e Construir Mais Seis Reatores a Partir do Ano que V",
+      "fonte": "Petronotícias",
+      "url": "https://petronoticias.com.br/conselho-nuclear-frances-decide-modernizar-suas-usinas-nucleares-e-construir-mais-seis-reatores-a-partir-do-ano-que-vem/",
+      "tag": "Produção",
+      "data": "08/12/2026",
+      "titulo_en": "Conselho Nuclear Francês Decide Modernizar Algumas Usinas Nucleares e Construir Mais Seis Reatores a Partir do Ano que V"
+    },
+    {
       "titulo": "Justiça aprova repasse de R$ 50,84 milhões em falência da usina São Fernando",
       "fonte": "NovaCana",
       "url": "https://www.novacana.com/noticias/justica-aprova-repasse-de-r-50-84-milhoes-em-falencia-da-usina-sao-fernando",
@@ -412,14 +460,6 @@
       "titulo_en": "Oil prices fall slightly despite attacks in the Middle East"
     },
     {
-      "titulo": "Acesso a notas fiscais muda capacidade de fiscalização da ANP",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/newsletters/comece-seu-dia/acesso-a-notas-fiscais-muda-capacidade-de-fiscalizacao-da-anp/",
-      "tag": "ANP",
-      "data": "08/12/2026",
-      "titulo_en": "Access to invoices changes ANP's oversight capacity"
-    },
-    {
       "titulo": "Etanol nos navios abre mercado bilionário para usinas do NE com decisão da IMO",
       "fonte": "JornalCana",
       "url": "https://jornalcana.com.br/mercado/etanol-nos-navios-abre-mercado-bilionario-para-usinas-do-ne-com-decisao-da-imo/",
@@ -428,52 +468,12 @@
       "titulo_en": "IMO decision opens up a billion-dollar market for ethanol from northeastern mills for use in ships"
     },
     {
-      "titulo": "Avanço do etanol de milho e clima desafiam liderança da cana brasileira",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/avanco-do-etanol-de-milho-e-clima-desafiam-lideranca-da-cana-brasileira",
-      "tag": "Etanol",
-      "data": "08/12/2026",
-      "titulo_en": "The rise of corn-based ethanol and climate change challenge Brazil's leading position in sugarcane production"
-    },
-    {
-      "titulo": "Governo sanciona sem vetos lei que permite acesso da ANP a notas fiscais de agentes regulados",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/combustiveis-e-bioenergia/governo-sanciona-sem-vetos-lei-que-permite-acesso-da-anp-a-notas-fiscais-de-agentes-regulados/",
-      "tag": "ANP",
-      "data": "08/12/2026",
-      "titulo_en": "Government enacts law without vetoes allowing ANP access to invoices of regulated entities"
-    },
-    {
-      "titulo": "Dezembro começa com baixa liquidez no mercado de etanol, destaca o Cepea",
-      "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/mercado/dezembro-comeca-com-baixa-liquidez-no-mercado-de-etanol-destaca-o-cepea/",
-      "tag": "Etanol",
-      "data": "08/12/2026",
-      "titulo_en": "December starts with low liquidity in the ethanol market, Cepea reports"
-    },
-    {
       "titulo": "Canal Rural e DNews firmam parceria para ampliar cobertura do agro na América Latina",
       "fonte": "Canal Rural",
       "url": "https://www.canalrural.com.br/agricultura/canal-rural-e-dnews-firmam-parceria-para-ampliar-cobertura-do-agro-na-america-latina/",
       "tag": "Etanol",
       "data": "07/12/2026",
       "titulo_en": "Canal Rural and DNews partner to expand agricultural coverage in Latin America"
-    },
-    {
-      "titulo": "Piloto Canadense que Ridicularizou a Ditadura Cubana Panfletando Havana Está a Salvo na Flórida Depois de Um Pouso Força",
-      "fonte": "Petronotícias",
-      "url": "https://petronoticias.com.br/piloto-canadense-que-ridicularizou-a-ditadura-cubana-esta-a-salvo-na-florida-depois-de-um-pouso-forcado-em-everglades/",
-      "tag": "Brent",
-      "data": "07/12/2026",
-      "titulo_en": "Canadian Pilot Who Ridiculed the Cuban Dictatorship by Leafleting Havana Is Safe in Florida After a Forced Landing"
-    },
-    {
-      "titulo": "Petróleo cai após queda no número de empregos e aumento nos estoques nos EUA",
-      "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/petroleo-cai-apos-queda-no-numero-de-empregos-e-aumento-nos-estoques-nos-eua",
-      "tag": "Brent",
-      "data": "07/12/2026",
-      "titulo_en": "Oil prices fall following a decline in jobs and an increase in U.S. inventories"
     }
   ]
 }
