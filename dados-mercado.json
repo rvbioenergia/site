@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-09T12:26:08.922858",
+  "atualizado": "2026-12-10T12:28:02.420168",
   "semana": "07/12 – 13/12/2026",
   "nacional": {
     "paridade": 71.7,
@@ -9,9 +9,9 @@
     "municipios_pesquisados": 27
   },
   "brent": {
-    "valor": 88.35,
-    "variacao": -2.64,
-    "data": "09/12/2026",
+    "valor": 90.18,
+    "variacao": 0.54,
+    "data": "10/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -45,36 +45,36 @@
   ],
   "historico_brent": [
     {
-      "data": "19/10",
-      "valor": 108.79
+      "data": "20/10",
+      "valor": 108.82
     },
     {
-      "data": "26/10",
-      "valor": 113.88
+      "data": "27/10",
+      "valor": 115.32
     },
     {
-      "data": "03/11",
-      "valor": 103.6
+      "data": "04/11",
+      "valor": 94.62
     },
     {
-      "data": "10/11",
-      "valor": 91.49
+      "data": "11/11",
+      "valor": 92.76
     },
     {
-      "data": "17/11",
-      "valor": 93.14
+      "data": "18/11",
+      "valor": 91.95
     },
     {
-      "data": "24/11",
-      "valor": 91.4
+      "data": "25/11",
+      "valor": 94.61
     },
     {
-      "data": "02/12",
-      "valor": 95.33
+      "data": "03/12",
+      "valor": 92.94
     },
     {
-      "data": "09/12",
-      "valor": 88.35
+      "data": "10/12",
+      "valor": 90.18
     }
   ],
   "estados": [
@@ -242,16 +242,12 @@
     }
   ],
   "pln_diario": {
-    "data": "08/12/2026",
-    "valor_m3": 3073.0,
-    "valor_litro": 3.073,
-    "anterior_litro": 3.0705,
-    "variacao_dia": 0.08,
+    "data": "09/12/2026",
+    "valor_m3": 3070.5,
+    "valor_litro": 3.0705,
+    "anterior_litro": 3.073,
+    "variacao_dia": -0.08,
     "historico": [
-      {
-        "data": "25/11/2026",
-        "valor_litro": 3.0835
-      },
       {
         "data": "26/11/2026",
         "valor_litro": 3.091
@@ -287,6 +283,10 @@
       {
         "data": "08/12/2026",
         "valor_litro": 3.073
+      },
+      {
+        "data": "09/12/2026",
+        "valor_litro": 3.0705
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -295,7 +295,7 @@
     "edicao": 49,
     "periodo": "29/11/2026 a 05/12/2026",
     "sem_preco": [],
-    "lido_em": "2026-12-09T12:25:22.992128"
+    "lido_em": "2026-12-10T12:26:44.660848"
   },
   "diagnostico_anp": {
     "ed49": "ok, 18473 chars; sem preço: []; trecho Macapá: Macapá 6,29 | Macapá 5,67 | Macapá | Macapá 7,25 | Macapá 126,45 | Macapá | R$ 126,45",
@@ -396,12 +396,76 @@
   },
   "noticias": [
     {
-      "titulo": "Petróleo sobe em meio a preocupações com oferta no Oriente Médio",
+      "titulo": "Petróleo fecha com queda de US$ 1 após forte aumento nos estoques dos EUA",
       "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/petroleo-sobe-em-meio-a-preocupacoes-com-oferta-no-oriente-medio",
+      "url": "https://www.novacana.com/noticias/petroleo-fecha-com-queda-de-us-1-apos-forte-aumento-nos-estoques-dos-eua",
       "tag": "Brent",
-      "data": "09/12/2026",
-      "titulo_en": "Petróleo sobe em meio a preocupações com oferta no Oriente Médio"
+      "data": "10/12/2026",
+      "titulo_en": "Oil closes down $1 after sharp rise in U.S. inventories"
+    },
+    {
+      "titulo": "Petróleo fecha com queda de US$ 1 após forte aumento nos estoques dos EUA",
+      "fonte": "BiodieselBR",
+      "url": "https://www.biodieselbr.com/noticias/inter/eua/petroleo-fecha-com-queda-de-us-1-apos-forte-aumento-nos-estoques-dos-eua",
+      "tag": "Brent",
+      "data": "10/12/2026",
+      "titulo_en": "Oil closes down $1 after sharp rise in U.S. inventories"
+    },
+    {
+      "titulo": "Governo prorroga desoneração de gasolina e etanol e abre crédito de R$ 15,4 bilhões para diesel",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/newsletters/comece-seu-dia/governo-prorroga-desoneracao-de-gasolina-e-etanol-e-abre-credito-de-r-154-bilhoes-para-diesel/",
+      "tag": "Etanol",
+      "data": "10/12/2026",
+      "titulo_en": "Government extends tax relief on gasoline and ethanol and allocates R$15.4 billion in credit for diesel"
+    },
+    {
+      "titulo": "Governo prorroga desoneração da gasolina até o fim de dezembro",
+      "fonte": "JornalCana",
+      "url": "https://jornalcana.com.br/mercado/governo-prorroga-desoneracao-da-gasolina-ate-o-fim-de-dezembro/",
+      "tag": "Produção",
+      "data": "10/12/2026",
+      "titulo_en": "Government extends gasoline tax exemption until the end of December"
+    },
+    {
+      "titulo": "Porto Sudeste Entra em 2027 com Foco em Expansão de Capacidade e Maior Presença no Mercado de Petróleo",
+      "fonte": "Petronotícias",
+      "url": "https://petronoticias.com.br/porto-sudeste-entra-em-2027-com-foco-em-expansao-de-capacidade-e-maior-presenca-no-mercado-de-petroleo/",
+      "tag": "Brent",
+      "data": "10/12/2026",
+      "titulo_en": "Porto Sudeste Enters 2027 with a Focus on Expanding Capacity and Increasing Its Presence in the Oil Market"
+    },
+    {
+      "titulo": "Governo prorroga desoneração da gasolina e do etanol até 31 de dezembro",
+      "fonte": "Canal Rural",
+      "url": "https://www.canalrural.com.br/economia/fazenda-estima-em-r-1844-bilhao-impacto-da-prorrogacao-da-desoneracao-de-gasolina-e-etanol/",
+      "tag": "Etanol",
+      "data": "10/12/2026",
+      "titulo_en": "Government extends tax exemption on gasoline and ethanol until December 31"
+    },
+    {
+      "titulo": "Governo prorroga até 31 de dezembro desoneração da gasolina e do etanol",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/governo-prorroga-ate-31-de-dezembro-desoneracao-da-gasolina-e-do-etanol",
+      "tag": "Etanol",
+      "data": "10/12/2026",
+      "titulo_en": "Government extends tax relief on gasoline and ethanol until December 31"
+    },
+    {
+      "titulo": "IA na fiscalização da ANP precisa de devido processo tecnológico",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/combustiveis-e-bioenergia/ia-na-fiscalizacao-da-anp-precisa-de-devido-processo-tecnologico/",
+      "tag": "ANP",
+      "data": "10/12/2026",
+      "titulo_en": "AI in ANP oversight requires due technological process"
+    },
+    {
+      "titulo": "Por que o Brasil precisa importar etanol, mesmo com produção acima de 40 bilhões de litros?",
+      "fonte": "JornalCana",
+      "url": "https://jornalcana.com.br/mercado/por-que-o-brasil-precisa-importar-etanol-mesmo-com-producao-acima-de-40-bilhoes-de-litros/",
+      "tag": "Etanol",
+      "data": "10/12/2026",
+      "titulo_en": "Why does Brazil need to import ethanol, even though it produces over 40 billion liters?"
     },
     {
       "titulo": "Petróleo sobe em meio a preocupações com oferta no Oriente Médio",
@@ -410,70 +474,6 @@
       "tag": "Brent",
       "data": "09/12/2026",
       "titulo_en": "Petróleo sobe em meio a preocupações com oferta no Oriente Médio"
-    },
-    {
-      "titulo": "Confaz autoriza redução de ICMS para linhas de transmissão em Minas Gerais, Paraná e Piauí",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/politica/confaz-autoriza-reducao-de-icms-para-linhas-de-transmissao-em-minas-gerais-parana-e-piaui/",
-      "tag": "Energia",
-      "data": "09/12/2026",
-      "titulo_en": "Confaz autoriza redução de ICMS para linhas de transmissão em Minas Gerais, Paraná e Piauí"
-    },
-    {
-      "titulo": "Saiba detalhes de usina de etanol recém-inaugurada na Índia",
-      "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/industria/etanol/saiba-detalhes-de-usina-de-etanol-recem-inaugurada-na-india/",
-      "tag": "Etanol",
-      "data": "09/12/2026",
-      "titulo_en": "Saiba detalhes de usina de etanol recém-inaugurada na Índia"
-    },
-    {
-      "titulo": "Importação de diesel da Rússia mais que dobra em novembro e volta ao nível de 2025",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/newsletters/comece-seu-dia/importacao-de-diesel-da-russia-mais-que-dobra-em-novembro-e-volta-ao-nivel-de-2025/",
-      "tag": "Energia",
-      "data": "09/12/2026",
-      "titulo_en": "Importação de diesel da Rússia mais que dobra em novembro e volta ao nível de 2025"
-    },
-    {
-      "titulo": "Conselho Nuclear Francês Decide Modernizar Algumas Usinas Nucleares e Construir Mais Seis Reatores a Partir do Ano que V",
-      "fonte": "Petronotícias",
-      "url": "https://petronoticias.com.br/conselho-nuclear-frances-decide-modernizar-suas-usinas-nucleares-e-construir-mais-seis-reatores-a-partir-do-ano-que-vem/",
-      "tag": "Produção",
-      "data": "08/12/2026",
-      "titulo_en": "Conselho Nuclear Francês Decide Modernizar Algumas Usinas Nucleares e Construir Mais Seis Reatores a Partir do Ano que V"
-    },
-    {
-      "titulo": "Justiça aprova repasse de R$ 50,84 milhões em falência da usina São Fernando",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/justica-aprova-repasse-de-r-50-84-milhoes-em-falencia-da-usina-sao-fernando",
-      "tag": "Produção",
-      "data": "08/12/2026",
-      "titulo_en": "Court approves transfer of R$50.84 million in the bankruptcy of the São Fernando mill"
-    },
-    {
-      "titulo": "Preço do petróleo cai levemente apesar de ataques no Oriente Médio",
-      "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/preco-do-petroleo-cai-levemente-apesar-de-ataques-no-oriente-medio",
-      "tag": "Brent",
-      "data": "08/12/2026",
-      "titulo_en": "Oil prices fall slightly despite attacks in the Middle East"
-    },
-    {
-      "titulo": "Etanol nos navios abre mercado bilionário para usinas do NE com decisão da IMO",
-      "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/mercado/etanol-nos-navios-abre-mercado-bilionario-para-usinas-do-ne-com-decisao-da-imo/",
-      "tag": "Etanol",
-      "data": "08/12/2026",
-      "titulo_en": "IMO decision opens up a billion-dollar market for ethanol from northeastern mills for use in ships"
-    },
-    {
-      "titulo": "Canal Rural e DNews firmam parceria para ampliar cobertura do agro na América Latina",
-      "fonte": "Canal Rural",
-      "url": "https://www.canalrural.com.br/agricultura/canal-rural-e-dnews-firmam-parceria-para-ampliar-cobertura-do-agro-na-america-latina/",
-      "tag": "Etanol",
-      "data": "07/12/2026",
-      "titulo_en": "Canal Rural and DNews partner to expand agricultural coverage in Latin America"
     }
   ]
 }
