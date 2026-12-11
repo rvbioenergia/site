@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-10T12:28:02.420168",
+  "atualizado": "2026-12-11T12:16:53.378483",
   "semana": "07/12 – 13/12/2026",
   "nacional": {
     "paridade": 71.7,
@@ -9,9 +9,9 @@
     "municipios_pesquisados": 27
   },
   "brent": {
-    "valor": 90.18,
-    "variacao": 0.54,
-    "data": "10/12/2026",
+    "valor": 83.21,
+    "variacao": -7.73,
+    "data": "11/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -45,36 +45,36 @@
   ],
   "historico_brent": [
     {
-      "data": "20/10",
-      "valor": 108.82
+      "data": "21/10",
+      "valor": 113.17
     },
     {
-      "data": "27/10",
-      "valor": 115.32
+      "data": "28/10",
+      "valor": 114.88
     },
     {
-      "data": "04/11",
-      "valor": 94.62
+      "data": "05/11",
+      "valor": 98.29
     },
     {
-      "data": "11/11",
-      "valor": 92.76
+      "data": "12/11",
+      "valor": 95.82
     },
     {
-      "data": "18/11",
-      "valor": 91.95
+      "data": "19/11",
+      "valor": 91.98
     },
     {
-      "data": "25/11",
-      "valor": 94.61
+      "data": "27/11",
+      "valor": 95.44
     },
     {
-      "data": "03/12",
-      "valor": 92.94
+      "data": "04/12",
+      "valor": 91.63
     },
     {
-      "data": "10/12",
-      "valor": 90.18
+      "data": "11/12",
+      "valor": 83.21
     }
   ],
   "estados": [
@@ -242,16 +242,12 @@
     }
   ],
   "pln_diario": {
-    "data": "09/12/2026",
-    "valor_m3": 3070.5,
-    "valor_litro": 3.0705,
-    "anterior_litro": 3.073,
-    "variacao_dia": -0.08,
+    "data": "10/12/2026",
+    "valor_m3": 3107.0,
+    "valor_litro": 3.107,
+    "anterior_litro": 3.0705,
+    "variacao_dia": 1.19,
     "historico": [
-      {
-        "data": "26/11/2026",
-        "valor_litro": 3.091
-      },
       {
         "data": "27/11/2026",
         "valor_litro": 3.0825
@@ -287,6 +283,10 @@
       {
         "data": "09/12/2026",
         "valor_litro": 3.0705
+      },
+      {
+        "data": "10/12/2026",
+        "valor_litro": 3.107
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -295,7 +295,7 @@
     "edicao": 49,
     "periodo": "29/11/2026 a 05/12/2026",
     "sem_preco": [],
-    "lido_em": "2026-12-10T12:26:44.660848"
+    "lido_em": "2026-12-11T12:15:25.539432"
   },
   "diagnostico_anp": {
     "ed49": "ok, 18473 chars; sem preço: []; trecho Macapá: Macapá 6,29 | Macapá 5,67 | Macapá | Macapá 7,25 | Macapá 126,45 | Macapá | R$ 126,45",
@@ -396,36 +396,52 @@
   },
   "noticias": [
     {
-      "titulo": "Petróleo fecha com queda de US$ 1 após forte aumento nos estoques dos EUA",
+      "titulo": "Fazenda estima que impacto da prorrogação da desoneração combustíveis é de R$ 1,844 bilhão",
       "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/petroleo-fecha-com-queda-de-us-1-apos-forte-aumento-nos-estoques-dos-eua",
-      "tag": "Brent",
-      "data": "10/12/2026",
-      "titulo_en": "Oil closes down $1 after sharp rise in U.S. inventories"
-    },
-    {
-      "titulo": "Petróleo fecha com queda de US$ 1 após forte aumento nos estoques dos EUA",
-      "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/inter/eua/petroleo-fecha-com-queda-de-us-1-apos-forte-aumento-nos-estoques-dos-eua",
-      "tag": "Brent",
-      "data": "10/12/2026",
-      "titulo_en": "Oil closes down $1 after sharp rise in U.S. inventories"
-    },
-    {
-      "titulo": "Governo prorroga desoneração de gasolina e etanol e abre crédito de R$ 15,4 bilhões para diesel",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/newsletters/comece-seu-dia/governo-prorroga-desoneracao-de-gasolina-e-etanol-e-abre-credito-de-r-154-bilhoes-para-diesel/",
+      "url": "https://www.novacana.com/noticias/fazenda-estima-que-impacto-da-prorrogacao-da-desoneracao-combustiveis-e-de-r-1-844-bilhao",
       "tag": "Etanol",
-      "data": "10/12/2026",
-      "titulo_en": "Government extends tax relief on gasoline and ethanol and allocates R$15.4 billion in credit for diesel"
+      "data": "11/12/2026",
+      "titulo_en": "Ministry of Finance estimates that the impact of extending the fuel tax exemption will be R$1.844 billion"
     },
     {
-      "titulo": "Governo prorroga desoneração da gasolina até o fim de dezembro",
+      "titulo": "Petróleo Brent fecha em alta diante de preocupações com ataques a petroleiros",
+      "fonte": "BiodieselBR",
+      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/petroleo-brent-fecha-em-alta-diante-de-preocupacoes-com-ataques-a-petroleiros",
+      "tag": "Brent",
+      "data": "11/12/2026",
+      "titulo_en": "Brent crude oil closes higher amid concerns over attacks on oil tankers"
+    },
+    {
+      "titulo": "Congresso debate privatização da partilha, contratação obrigatória de térmicas e formulação de combustíveis",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/newsletters/comece-seu-dia/congresso-debate-privatizacao-da-partilha-contratacao-obrigatoria-de-termicas-e-formulacao-de-combustiveis/",
+      "tag": "Energia",
+      "data": "11/12/2026",
+      "titulo_en": "Congress debates privatization of the grid, mandatory contracting of thermal power plants, and fuel formulation"
+    },
+    {
+      "titulo": "Copersucar adota biometano no transporte de etanol marítimo",
       "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/mercado/governo-prorroga-desoneracao-da-gasolina-ate-o-fim-de-dezembro/",
-      "tag": "Produção",
-      "data": "10/12/2026",
-      "titulo_en": "Government extends gasoline tax exemption until the end of December"
+      "url": "https://jornalcana.com.br/industria/etanol/copersucar-adota-biometano-no-transporte-de-etanol-maritimo/",
+      "tag": "Etanol",
+      "data": "11/12/2026",
+      "titulo_en": "Copersucar adopts biomethane for maritime ethanol transport"
+    },
+    {
+      "titulo": "Potencial recebe autorização da ANP para construir dutos entre Lapa e Araucária",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/potencial-recebe-autorizacao-da-anp-para-construir-dutos-entre-lapa-e-araucaria",
+      "tag": "ANP",
+      "data": "11/12/2026",
+      "titulo_en": "Potencial receives ANP authorization to build pipelines between Lapa and Araucária"
+    },
+    {
+      "titulo": "Plantas de biometano da Cocal e da São Martinho são certificadas pela ANP",
+      "fonte": "JornalCana",
+      "url": "https://jornalcana.com.br/energia/plantas-de-biometano-da-cocal-e-da-sao-martinho-sao-certificadas-pela-anp/",
+      "tag": "ANP",
+      "data": "11/12/2026",
+      "titulo_en": "Cocal and São Martinho's biomethane plants are certified by the ANP"
     },
     {
       "titulo": "Porto Sudeste Entra em 2027 com Foco em Expansão de Capacidade e Maior Presença no Mercado de Petróleo",
@@ -444,36 +460,20 @@
       "titulo_en": "Government extends tax exemption on gasoline and ethanol until December 31"
     },
     {
-      "titulo": "Governo prorroga até 31 de dezembro desoneração da gasolina e do etanol",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/governo-prorroga-ate-31-de-dezembro-desoneracao-da-gasolina-e-do-etanol",
-      "tag": "Etanol",
-      "data": "10/12/2026",
-      "titulo_en": "Government extends tax relief on gasoline and ethanol until December 31"
-    },
-    {
-      "titulo": "IA na fiscalização da ANP precisa de devido processo tecnológico",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/combustiveis-e-bioenergia/ia-na-fiscalizacao-da-anp-precisa-de-devido-processo-tecnologico/",
-      "tag": "ANP",
-      "data": "10/12/2026",
-      "titulo_en": "AI in ANP oversight requires due technological process"
-    },
-    {
-      "titulo": "Por que o Brasil precisa importar etanol, mesmo com produção acima de 40 bilhões de litros?",
-      "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/mercado/por-que-o-brasil-precisa-importar-etanol-mesmo-com-producao-acima-de-40-bilhoes-de-litros/",
-      "tag": "Etanol",
-      "data": "10/12/2026",
-      "titulo_en": "Why does Brazil need to import ethanol, even though it produces over 40 billion liters?"
-    },
-    {
-      "titulo": "Petróleo sobe em meio a preocupações com oferta no Oriente Médio",
+      "titulo": "Petróleo fecha com queda de US$ 1 após forte aumento nos estoques dos EUA",
       "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/petroleo-sobe-em-meio-a-preocupacoes-com-oferta-no-oriente-medio",
+      "url": "https://www.biodieselbr.com/noticias/inter/eua/petroleo-fecha-com-queda-de-us-1-apos-forte-aumento-nos-estoques-dos-eua",
       "tag": "Brent",
-      "data": "09/12/2026",
-      "titulo_en": "Petróleo sobe em meio a preocupações com oferta no Oriente Médio"
+      "data": "10/12/2026",
+      "titulo_en": "Oil closes down $1 after sharp rise in U.S. inventories"
+    },
+    {
+      "titulo": "Governo prorroga desoneração de gasolina e etanol e abre crédito de R$ 15,4 bilhões para diesel",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/newsletters/comece-seu-dia/governo-prorroga-desoneracao-de-gasolina-e-etanol-e-abre-credito-de-r-154-bilhoes-para-diesel/",
+      "tag": "Etanol",
+      "data": "10/12/2026",
+      "titulo_en": "Government extends tax relief on gasoline and ethanol and allocates R$15.4 billion in credit for diesel"
     }
   ]
 }
