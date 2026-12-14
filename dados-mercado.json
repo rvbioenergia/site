@@ -1,31 +1,27 @@
 {
-  "atualizado": "2026-12-11T12:16:53.378483",
-  "semana": "07/12 – 13/12/2026",
+  "atualizado": "2026-12-14T12:30:37.399666",
+  "semana": "14/12 – 20/12/2026",
   "nacional": {
-    "paridade": 71.7,
-    "etanol_medio": 4.74,
+    "paridade": 71.9,
+    "etanol_medio": 4.75,
     "gasolina_media": 6.61,
     "municipios_vantajosos": 10,
     "municipios_pesquisados": 27
   },
   "brent": {
-    "valor": 83.21,
-    "variacao": -7.73,
-    "data": "11/12/2026",
+    "valor": 85.53,
+    "variacao": 0.9,
+    "data": "14/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
-    "hidratado": 2.9703,
-    "hidratado_anterior": 2.9742,
-    "anidro": 3.5127,
-    "anidro_anterior": 3.5757,
-    "semana_fim": "04/12/2026"
+    "hidratado": 2.9873,
+    "hidratado_anterior": 2.9703,
+    "anidro": 3.5068,
+    "anidro_anterior": 3.5127,
+    "semana_fim": "11/12/2026"
   },
   "historico_hidratado": [
-    {
-      "data": "06/11",
-      "valor": 2.8799
-    },
     {
       "data": "13/11",
       "valor": 2.9269
@@ -41,174 +37,178 @@
     {
       "data": "04/12",
       "valor": 2.9703
+    },
+    {
+      "data": "11/12",
+      "valor": 2.9873
     }
   ],
   "historico_brent": [
     {
-      "data": "21/10",
-      "valor": 113.17
+      "data": "22/10",
+      "valor": 116.72
     },
     {
-      "data": "28/10",
-      "valor": 114.88
+      "data": "29/10",
+      "valor": 117.64
     },
     {
-      "data": "05/11",
-      "valor": 98.29
+      "data": "06/11",
+      "valor": 98.32
     },
     {
-      "data": "12/11",
-      "valor": 95.82
+      "data": "13/11",
+      "valor": 95.84
     },
     {
-      "data": "19/11",
-      "valor": 91.98
+      "data": "20/11",
+      "valor": 92.57
     },
     {
-      "data": "27/11",
-      "valor": 95.44
+      "data": "30/11",
+      "valor": 95.66
     },
     {
-      "data": "04/12",
-      "valor": 91.63
+      "data": "07/12",
+      "valor": 89.89
     },
     {
-      "data": "11/12",
-      "valor": 83.21
+      "data": "14/12",
+      "valor": 85.53
     }
   ],
   "estados": [
     {
       "uf": "AC",
       "nome": "Acre",
-      "etanol": 4.8,
-      "gasolina": 7.17
+      "etanol": 4.78,
+      "gasolina": 7.18
     },
     {
       "uf": "AL",
       "nome": "Alagoas",
-      "etanol": 4.89,
-      "gasolina": 6.52
+      "etanol": 4.85,
+      "gasolina": 6.46
     },
     {
       "uf": "AP",
       "nome": "Amapá",
-      "etanol": 5.67,
-      "gasolina": 6.29
+      "etanol": 5.76,
+      "gasolina": 6.34
     },
     {
       "uf": "AM",
       "nome": "Amazonas",
-      "etanol": 4.88,
-      "gasolina": 6.86
+      "etanol": 4.95,
+      "gasolina": 6.96
     },
     {
       "uf": "BA",
       "nome": "Bahia",
-      "etanol": 4.6,
-      "gasolina": 6.32
+      "etanol": 4.82,
+      "gasolina": 6.4
     },
     {
       "uf": "CE",
       "nome": "Ceará",
-      "etanol": 4.85,
-      "gasolina": 6.91
+      "etanol": 4.83,
+      "gasolina": 6.86
     },
     {
       "uf": "DF",
       "nome": "Distrito Federal",
-      "etanol": 4.34,
-      "gasolina": 6.4
+      "etanol": 4.29,
+      "gasolina": 6.22
     },
     {
       "uf": "ES",
       "nome": "Espírito Santo",
-      "etanol": 4.75,
-      "gasolina": 6.27
+      "etanol": 4.85,
+      "gasolina": 6.36
     },
     {
       "uf": "GO",
       "nome": "Goiás",
-      "etanol": 4.42,
-      "gasolina": 6.68
+      "etanol": 4.51,
+      "gasolina": 6.65
     },
     {
       "uf": "MA",
       "nome": "Maranhão",
-      "etanol": 4.8,
-      "gasolina": 6.07
+      "etanol": 4.73,
+      "gasolina": 6.06
     },
     {
       "uf": "MT",
       "nome": "Mato Grosso",
-      "etanol": 4.3,
-      "gasolina": 6.88
+      "etanol": 4.37,
+      "gasolina": 6.97
     },
     {
       "uf": "MS",
       "nome": "Mato Grosso do Sul",
-      "etanol": 4.09,
-      "gasolina": 6.29
+      "etanol": 4.13,
+      "gasolina": 6.3
     },
     {
       "uf": "MG",
       "nome": "Minas Gerais",
-      "etanol": 4.55,
-      "gasolina": 6.51
+      "etanol": 4.49,
+      "gasolina": 6.48
     },
     {
       "uf": "PA",
       "nome": "Pará",
       "etanol": 4.44,
-      "gasolina": 6.31
+      "gasolina": 6.25
     },
     {
       "uf": "PB",
       "nome": "Paraíba",
-      "etanol": 4.3,
+      "etanol": 4.32,
       "gasolina": 6.2
     },
     {
       "uf": "PR",
       "nome": "Paraná",
-      "etanol": 4.93,
+      "etanol": 4.92,
       "gasolina": 6.93
     },
     {
       "uf": "PE",
       "nome": "Pernambuco",
-      "etanol": 4.6,
-      "gasolina": 6.7
+      "etanol": 4.55,
+      "gasolina": 6.64
     },
     {
       "uf": "PI",
       "nome": "Piauí",
-      "etanol": 4.69,
-      "gasolina": 6.53
+      "etanol": 4.68,
+      "gasolina": 6.55
     },
     {
       "uf": "RJ",
       "nome": "Rio de Janeiro",
-      "etanol": 4.89,
-      "gasolina": 6.49
+      "etanol": 4.95,
+      "gasolina": 6.52
     },
     {
       "uf": "RN",
       "nome": "Rio Grande do Norte",
-      "etanol": 4.66,
-      "gasolina": 6.12
+      "etanol": 4.63,
+      "gasolina": 6.02
     },
     {
       "uf": "RS",
       "nome": "Rio Grande do Sul",
-      "etanol": 4.68,
-      "gasolina": 6.14
+      "etanol": 4.79,
+      "gasolina": 6.23
     },
     {
       "uf": "RO",
       "nome": "Rondônia",
-      "etanol": 5.12,
-      "gasolina": 7.49
+      "etanol": 5.09,
+      "gasolina": 7.47
     },
     {
       "uf": "RR",
@@ -219,14 +219,14 @@
     {
       "uf": "SC",
       "nome": "Santa Catarina",
-      "etanol": 4.72,
-      "gasolina": 6.43
+      "etanol": 4.78,
+      "gasolina": 6.5
     },
     {
       "uf": "SP",
       "nome": "São Paulo",
-      "etanol": 4.25,
-      "gasolina": 6.38
+      "etanol": 4.28,
+      "gasolina": 6.37
     },
     {
       "uf": "SE",
@@ -237,21 +237,17 @@
     {
       "uf": "TO",
       "nome": "Tocantins",
-      "etanol": 5.16,
-      "gasolina": 7.07
+      "etanol": 5.1,
+      "gasolina": 7.05
     }
   ],
   "pln_diario": {
-    "data": "10/12/2026",
-    "valor_m3": 3107.0,
-    "valor_litro": 3.107,
-    "anterior_litro": 3.0705,
-    "variacao_dia": 1.19,
+    "data": "11/12/2026",
+    "valor_m3": 3135.0,
+    "valor_litro": 3.135,
+    "anterior_litro": 3.107,
+    "variacao_dia": 0.9,
     "historico": [
-      {
-        "data": "27/11/2026",
-        "valor_litro": 3.0825
-      },
       {
         "data": "30/11/2026",
         "valor_litro": 3.0725
@@ -287,6 +283,10 @@
       {
         "data": "10/12/2026",
         "valor_litro": 3.107
+      },
+      {
+        "data": "11/12/2026",
+        "valor_litro": 3.135
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -295,9 +295,10 @@
     "edicao": 49,
     "periodo": "29/11/2026 a 05/12/2026",
     "sem_preco": [],
-    "lido_em": "2026-12-11T12:15:25.539432"
+    "lido_em": "2026-12-14T12:29:27.702906"
   },
   "diagnostico_anp": {
+    "ed50": "download falhou (sintese-precos-n50.pdf): HTTP Error 404: Not Found",
     "ed49": "ok, 18473 chars; sem preço: []; trecho Macapá: Macapá 6,29 | Macapá 5,67 | Macapá | Macapá 7,25 | Macapá 126,45 | Macapá | R$ 126,45",
     "ed49_arquivo": "sintese-precos-49.pdf",
     "periodo": "29/11/2026 a 05/12/2026",
@@ -396,12 +397,60 @@
   },
   "noticias": [
     {
-      "titulo": "Fazenda estima que impacto da prorrogação da desoneração combustíveis é de R$ 1,844 bilhão",
+      "titulo": "Câmara dos Deputados dos EUA aprova lei agrícola com item favorável ao etanol",
       "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/fazenda-estima-que-impacto-da-prorrogacao-da-desoneracao-combustiveis-e-de-r-1-844-bilhao",
+      "url": "https://www.novacana.com/noticias/camara-dos-deputados-dos-eua-aprova-lei-agricola-com-item-favoravel-ao-etanol",
       "tag": "Etanol",
-      "data": "11/12/2026",
-      "titulo_en": "Ministry of Finance estimates that the impact of extending the fuel tax exemption will be R$1.844 billion"
+      "data": "14/12/2026",
+      "titulo_en": "U.S. House of Representatives passes farm bill with ethanol-friendly provision"
+    },
+    {
+      "titulo": "Petróleo se recupera de mínimas em meio ao temor de ataques dos Houthis",
+      "fonte": "BiodieselBR",
+      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/petroleo-se-recupera-de-minimas-em-meio-ao-temor-de-ataques-dos-houthis",
+      "tag": "Brent",
+      "data": "14/12/2026",
+      "titulo_en": "Oil rebounds from lows amid fears of Houthi attacks"
+    },
+    {
+      "titulo": "ANP fixa tarifa de uso da plataforma do certificado de biometano",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/combustiveis-e-bioenergia/anp-fixa-tarifa-de-uso-da-plataforma-do-certificado-de-biometano/",
+      "tag": "ANP",
+      "data": "14/12/2026",
+      "titulo_en": "ANP sets fee for use of the biomethane certificate platform"
+    },
+    {
+      "titulo": "Estiagem prolongada pode provocar quebra de até 20% na safra de cana do Nordeste",
+      "fonte": "JornalCana",
+      "url": "https://jornalcana.com.br/mercado/estiagem-prolongada-pode-provocar-quebra-de-ate-20-na-safra-de-cana-do-nordeste/",
+      "tag": "Produção",
+      "data": "14/12/2026",
+      "titulo_en": "Prolonged drought could cause a drop of up to 20% in the Northeast sugarcane harvest"
+    },
+    {
+      "titulo": "Petróleo se recupera de mínimas em meio ao temor de ataques dos Houthis",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/petroleo-se-recupera-de-minimas-em-meio-ao-temor-de-ataques-dos-houthis",
+      "tag": "Brent",
+      "data": "14/12/2026",
+      "titulo_en": "Oil rebounds from lows amid fears of Houthi attacks"
+    },
+    {
+      "titulo": "Biocombustíveis devem sustentar demanda por milho e soja em 2027, aponta CoBank",
+      "fonte": "JornalCana",
+      "url": "https://jornalcana.com.br/mercado/biocombustiveis-devem-sustentar-demanda-por-milho-e-soja-em-2027-aponta-cobank/",
+      "tag": "Produção",
+      "data": "14/12/2026",
+      "titulo_en": "Biofuels are expected to sustain demand for corn and soybeans in 2027, according to CoBank"
+    },
+    {
+      "titulo": "Anp Lança Plataforma para Emissão de Certificados de Origem do Biometano",
+      "fonte": "Petronotícias",
+      "url": "https://petronoticias.com.br/anp-lanca-plataforma-para-emissao-de-certificados-de-origem-do-biometano/",
+      "tag": "ANP",
+      "data": "13/12/2026",
+      "titulo_en": "ANP Launches Platform for Issuing Biomethane Certificates of Origin"
     },
     {
       "titulo": "Petróleo Brent fecha em alta diante de preocupações com ataques a petroleiros",
@@ -420,60 +469,12 @@
       "titulo_en": "Congress debates privatization of the grid, mandatory contracting of thermal power plants, and fuel formulation"
     },
     {
-      "titulo": "Copersucar adota biometano no transporte de etanol marítimo",
-      "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/industria/etanol/copersucar-adota-biometano-no-transporte-de-etanol-maritimo/",
-      "tag": "Etanol",
-      "data": "11/12/2026",
-      "titulo_en": "Copersucar adopts biomethane for maritime ethanol transport"
-    },
-    {
-      "titulo": "Potencial recebe autorização da ANP para construir dutos entre Lapa e Araucária",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/potencial-recebe-autorizacao-da-anp-para-construir-dutos-entre-lapa-e-araucaria",
-      "tag": "ANP",
-      "data": "11/12/2026",
-      "titulo_en": "Potencial receives ANP authorization to build pipelines between Lapa and Araucária"
-    },
-    {
-      "titulo": "Plantas de biometano da Cocal e da São Martinho são certificadas pela ANP",
-      "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/energia/plantas-de-biometano-da-cocal-e-da-sao-martinho-sao-certificadas-pela-anp/",
-      "tag": "ANP",
-      "data": "11/12/2026",
-      "titulo_en": "Cocal and São Martinho's biomethane plants are certified by the ANP"
-    },
-    {
-      "titulo": "Porto Sudeste Entra em 2027 com Foco em Expansão de Capacidade e Maior Presença no Mercado de Petróleo",
-      "fonte": "Petronotícias",
-      "url": "https://petronoticias.com.br/porto-sudeste-entra-em-2027-com-foco-em-expansao-de-capacidade-e-maior-presenca-no-mercado-de-petroleo/",
-      "tag": "Brent",
-      "data": "10/12/2026",
-      "titulo_en": "Porto Sudeste Enters 2027 with a Focus on Expanding Capacity and Increasing Its Presence in the Oil Market"
-    },
-    {
       "titulo": "Governo prorroga desoneração da gasolina e do etanol até 31 de dezembro",
       "fonte": "Canal Rural",
       "url": "https://www.canalrural.com.br/economia/fazenda-estima-em-r-1844-bilhao-impacto-da-prorrogacao-da-desoneracao-de-gasolina-e-etanol/",
       "tag": "Etanol",
       "data": "10/12/2026",
       "titulo_en": "Government extends tax exemption on gasoline and ethanol until December 31"
-    },
-    {
-      "titulo": "Petróleo fecha com queda de US$ 1 após forte aumento nos estoques dos EUA",
-      "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/inter/eua/petroleo-fecha-com-queda-de-us-1-apos-forte-aumento-nos-estoques-dos-eua",
-      "tag": "Brent",
-      "data": "10/12/2026",
-      "titulo_en": "Oil closes down $1 after sharp rise in U.S. inventories"
-    },
-    {
-      "titulo": "Governo prorroga desoneração de gasolina e etanol e abre crédito de R$ 15,4 bilhões para diesel",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/newsletters/comece-seu-dia/governo-prorroga-desoneracao-de-gasolina-e-etanol-e-abre-credito-de-r-154-bilhoes-para-diesel/",
-      "tag": "Etanol",
-      "data": "10/12/2026",
-      "titulo_en": "Government extends tax relief on gasoline and ethanol and allocates R$15.4 billion in credit for diesel"
     }
   ]
 }
