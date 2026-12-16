@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-14T12:30:37.399666",
+  "atualizado": "2026-12-16T04:56:41.859771",
   "semana": "14/12 – 20/12/2026",
   "nacional": {
     "paridade": 71.9,
@@ -9,9 +9,9 @@
     "municipios_pesquisados": 27
   },
   "brent": {
-    "valor": 85.53,
-    "variacao": 0.9,
-    "data": "14/12/2026",
+    "valor": 82.43,
+    "variacao": -0.89,
+    "data": "15/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -45,36 +45,36 @@
   ],
   "historico_brent": [
     {
-      "data": "22/10",
-      "valor": 116.72
+      "data": "26/10",
+      "valor": 113.88
     },
     {
-      "data": "29/10",
-      "valor": 117.64
+      "data": "03/11",
+      "valor": 103.6
     },
     {
-      "data": "06/11",
-      "valor": 98.32
+      "data": "10/11",
+      "valor": 91.49
     },
     {
-      "data": "13/11",
-      "valor": 95.84
+      "data": "17/11",
+      "valor": 93.14
     },
     {
-      "data": "20/11",
-      "valor": 92.57
+      "data": "24/11",
+      "valor": 91.4
     },
     {
-      "data": "30/11",
-      "valor": 95.66
+      "data": "02/12",
+      "valor": 95.33
     },
     {
-      "data": "07/12",
-      "valor": 89.89
+      "data": "09/12",
+      "valor": 89.7
     },
     {
-      "data": "14/12",
-      "valor": 85.53
+      "data": "15/12",
+      "valor": 82.43
     }
   ],
   "estados": [
@@ -242,20 +242,12 @@
     }
   ],
   "pln_diario": {
-    "data": "11/12/2026",
-    "valor_m3": 3135.0,
-    "valor_litro": 3.135,
-    "anterior_litro": 3.107,
-    "variacao_dia": 0.9,
+    "data": "15/12/2026",
+    "valor_m3": 3180.5,
+    "valor_litro": 3.1805,
+    "anterior_litro": 3.1475,
+    "variacao_dia": 1.05,
     "historico": [
-      {
-        "data": "30/11/2026",
-        "valor_litro": 3.0725
-      },
-      {
-        "data": "01/12/2026",
-        "valor_litro": 3.0815
-      },
       {
         "data": "02/12/2026",
         "valor_litro": 3.066
@@ -287,6 +279,14 @@
       {
         "data": "11/12/2026",
         "valor_litro": 3.135
+      },
+      {
+        "data": "14/12/2026",
+        "valor_litro": 3.1475
+      },
+      {
+        "data": "15/12/2026",
+        "valor_litro": 3.1805
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -295,7 +295,7 @@
     "edicao": 49,
     "periodo": "29/11/2026 a 05/12/2026",
     "sem_preco": [],
-    "lido_em": "2026-12-14T12:29:27.702906"
+    "lido_em": "2026-12-16T04:55:22.494491"
   },
   "diagnostico_anp": {
     "ed50": "download falhou (sintese-precos-n50.pdf): HTTP Error 404: Not Found",
@@ -397,76 +397,76 @@
   },
   "noticias": [
     {
-      "titulo": "Câmara dos Deputados dos EUA aprova lei agrícola com item favorável ao etanol",
+      "titulo": "Declaração do G20 defende petróleo e omite renováveis; Brasil não assina",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/internacional/declaracao-do-g20-defende-petroleo-e-omite-renovaveis-brasil-nao-assina/",
+      "tag": "Brent",
+      "data": "16/12/2026",
+      "titulo_en": "G20 statement supports oil and omits renewables; Brazil does not sign"
+    },
+    {
+      "titulo": "Estoques de etanol do Centro-Sul eram de 7,76 bi L em 1º de dezembro, com quedas anual e quinzenal",
       "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/camara-dos-deputados-dos-eua-aprova-lei-agricola-com-item-favoravel-ao-etanol",
+      "url": "https://www.novacana.com/noticias/estoques-de-etanol-do-centro-sul-somam-7-76-bi-l-em-1-de-dezembro-com-quedas-anual-e-quinzenal",
       "tag": "Etanol",
-      "data": "14/12/2026",
-      "titulo_en": "U.S. House of Representatives passes farm bill with ethanol-friendly provision"
+      "data": "15/12/2026",
+      "titulo_en": "Ethanol stocks in the Center-South region stood at 7.76 billion liters on December 1, with year-on-year and biweekly declines"
     },
     {
-      "titulo": "Petróleo se recupera de mínimas em meio ao temor de ataques dos Houthis",
+      "titulo": "Projeto de e-metanol no Maranhão avança para fase de licenciamento ambiental",
       "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/petroleo-se-recupera-de-minimas-em-meio-ao-temor-de-ataques-dos-houthis",
-      "tag": "Brent",
-      "data": "14/12/2026",
-      "titulo_en": "Oil rebounds from lows amid fears of Houthi attacks"
+      "url": "https://www.biodieselbr.com/noticias/usinas/insumo/projeto-de-e-metanol-no-maranhao-avanca-para-fase-de-licenciamento-ambiental",
+      "tag": "Etanol",
+      "data": "15/12/2026",
+      "titulo_en": "E-methanol project in Maranhão moves to environmental licensing phase"
     },
     {
-      "titulo": "ANP fixa tarifa de uso da plataforma do certificado de biometano",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/combustiveis-e-bioenergia/anp-fixa-tarifa-de-uso-da-plataforma-do-certificado-de-biometano/",
-      "tag": "ANP",
-      "data": "14/12/2026",
-      "titulo_en": "ANP sets fee for use of the biomethane certificate platform"
-    },
-    {
-      "titulo": "Estiagem prolongada pode provocar quebra de até 20% na safra de cana do Nordeste",
+      "titulo": "O potencial invisível dos canaviais: o que a Gênica está descobrindo por meio da ciência",
       "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/mercado/estiagem-prolongada-pode-provocar-quebra-de-ate-20-na-safra-de-cana-do-nordeste/",
+      "url": "https://jornalcana.com.br/conteudo-de-marca/o-potencial-invisivel-dos-canaviais-o-que-a-genica-esta-descobrindo-por-meio-da-ciencia/",
       "tag": "Produção",
-      "data": "14/12/2026",
-      "titulo_en": "Prolonged drought could cause a drop of up to 20% in the Northeast sugarcane harvest"
+      "data": "15/12/2026",
+      "titulo_en": "The invisible potential of sugarcane fields: What Gênica is discovering through science"
     },
     {
-      "titulo": "Petróleo se recupera de mínimas em meio ao temor de ataques dos Houthis",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/petroleo-se-recupera-de-minimas-em-meio-ao-temor-de-ataques-dos-houthis",
-      "tag": "Brent",
-      "data": "14/12/2026",
-      "titulo_en": "Oil rebounds from lows amid fears of Houthi attacks"
-    },
-    {
-      "titulo": "Biocombustíveis devem sustentar demanda por milho e soja em 2027, aponta CoBank",
-      "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/mercado/biocombustiveis-devem-sustentar-demanda-por-milho-e-soja-em-2027-aponta-cobank/",
-      "tag": "Produção",
-      "data": "14/12/2026",
-      "titulo_en": "Biofuels are expected to sustain demand for corn and soybeans in 2027, according to CoBank"
-    },
-    {
-      "titulo": "Anp Lança Plataforma para Emissão de Certificados de Origem do Biometano",
+      "titulo": "Campo de Búzios Supera Produção Média Diária de 1,3 Milhão de Barris de Petróleo",
       "fonte": "Petronotícias",
-      "url": "https://petronoticias.com.br/anp-lanca-plataforma-para-emissao-de-certificados-de-origem-do-biometano/",
-      "tag": "ANP",
-      "data": "13/12/2026",
-      "titulo_en": "ANP Launches Platform for Issuing Biomethane Certificates of Origin"
-    },
-    {
-      "titulo": "Petróleo Brent fecha em alta diante de preocupações com ataques a petroleiros",
-      "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/petroleo-brent-fecha-em-alta-diante-de-preocupacoes-com-ataques-a-petroleiros",
+      "url": "https://petronoticias.com.br/campo-de-buzios-supera-producao-media-diaria-de-13-milhao-de-barris-de-petroleo/",
       "tag": "Brent",
-      "data": "11/12/2026",
-      "titulo_en": "Brent crude oil closes higher amid concerns over attacks on oil tankers"
+      "data": "15/12/2026",
+      "titulo_en": "Búzios Field Exceeds Average Daily Production of 1.3 Million Barrels of Oil"
     },
     {
-      "titulo": "Congresso debate privatização da partilha, contratação obrigatória de térmicas e formulação de combustíveis",
+      "titulo": "Etanol brasileiro pode abastecer mercado de SAF — falta ganhar escala",
       "fonte": "Eixos",
-      "url": "https://eixos.com.br/newsletters/comece-seu-dia/congresso-debate-privatizacao-da-partilha-contratacao-obrigatoria-de-termicas-e-formulacao-de-combustiveis/",
-      "tag": "Energia",
-      "data": "11/12/2026",
-      "titulo_en": "Congress debates privatization of the grid, mandatory contracting of thermal power plants, and fuel formulation"
+      "url": "https://eixos.com.br/newsletters/dialogos-da-transicao/etanol-brasileiro-pode-abastecer-mercado-de-saf-falta-ganhar-escala/",
+      "tag": "Etanol",
+      "data": "15/12/2026",
+      "titulo_en": "Brazilian ethanol could supply the SAF market — but it needs to scale up"
+    },
+    {
+      "titulo": "Das dez cidades que mais produziram cana em 2025, quatro são paulistas",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/das-dez-cidades-que-mais-produziram-cana-em-2025-quatro-sao-paulistas",
+      "tag": "Etanol",
+      "data": "15/12/2026",
+      "titulo_en": "Four of the ten cities that produced the most sugarcane in 2025 are in São Paulo"
+    },
+    {
+      "titulo": "Iniciativa vai trazer metilato da Argentina usando 100% biocombustível",
+      "fonte": "BiodieselBR",
+      "url": "https://www.biodieselbr.com/noticias/qualidade/motor/iniciativa-vai-trazer-metilato-da-argentina-usando-100-biocombustivel",
+      "tag": "Biocombustíveis",
+      "data": "15/12/2026",
+      "titulo_en": "Initiative will bring methanol from Argentina using 100% biofuel"
+    },
+    {
+      "titulo": "Plataforma vai indicar potencial das usinas para produzir biocombustíveis",
+      "fonte": "JornalCana",
+      "url": "https://jornalcana.com.br/mercado/usinas/plataforma-vai-indicar-potencial-das-usinas-para-produzir-biocombustiveis/",
+      "tag": "Produção",
+      "data": "15/12/2026",
+      "titulo_en": "Platform to indicate mills' potential to produce biofuels"
     },
     {
       "titulo": "Governo prorroga desoneração da gasolina e do etanol até 31 de dezembro",
