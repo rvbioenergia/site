@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-16T13:16:25.397401",
+  "atualizado": "2026-12-16T20:08:14.718898",
   "semana": "14/12 – 20/12/2026",
   "nacional": {
     "paridade": 67.6,
@@ -13,8 +13,8 @@
     "semana_ref": "06/12 a 12/12/2026"
   },
   "brent": {
-    "valor": 83.69,
-    "variacao": 0.63,
+    "valor": 84.84,
+    "variacao": 2.01,
     "data": "16/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
@@ -78,7 +78,7 @@
     },
     {
       "data": "16/12",
-      "valor": 83.69
+      "valor": 84.84
     }
   ],
   "estados": [
@@ -326,7 +326,7 @@
     "edicao": 49,
     "periodo": "29/11/2026 a 05/12/2026",
     "sem_preco": [],
-    "lido_em": "2026-12-16T13:15:52.392133"
+    "lido_em": "2026-12-16T20:07:41.158753"
   },
   "diagnostico_anp": {
     "ed50": "download falhou (sintese-precos-n50.pdf): HTTP Error 404: Not Found",
@@ -455,28 +455,28 @@
       "titulo_en": "Corn ethanol expected to grow by 16% in Mato Grosso, despite forecast of a decline in the corn harvest"
     },
     {
+      "titulo": "A Anp Aprovou Hoje as Regras para a Certificação do Combustível Sustentável de Aviação (saf) no Brasil",
+      "fonte": "Petronotícias",
+      "url": "https://petronoticias.com.br/a-anp-aprovou-hoje-as-regras-para-a-certificacao-do-combustivel-sustentavel-de-aviacao-saf-no-brasil/",
+      "tag": "ANP",
+      "data": "16/12/2026",
+      "titulo_en": "The ANP Approved the Rules for the Certification of Sustainable Aviation Fuel (SAF) in Brazil Today"
+    },
+    {
+      "titulo": "ANP aprova regras para certificação do combustível sustentável de aviação",
+      "fonte": "Canal Rural",
+      "url": "https://www.canalrural.com.br/politica/anp-aprova-regras-para-certificacao-do-combustivel-sustentavel-de-aviacao/",
+      "tag": "ANP",
+      "data": "16/12/2026",
+      "titulo_en": "ANP approves rules for certifying sustainable aviation fuel"
+    },
+    {
       "titulo": "Reunião Extraordinária de diretoria da ANP – nº 73",
       "fonte": "Eixos",
       "url": "https://eixos.com.br/petroleo-e-gas/reuniao-extraordinaria-de-diretoria-da-anp-no-73/",
       "tag": "ANP",
       "data": "16/12/2026",
       "titulo_en": "ANP Extraordinary Board Meeting – No. 73"
-    },
-    {
-      "titulo": "Campo de Búzios Supera Produção Média Diária de 1,3 Milhão de Barris de Petróleo",
-      "fonte": "Petronotícias",
-      "url": "https://petronoticias.com.br/campo-de-buzios-supera-producao-media-diaria-de-13-milhao-de-barris-de-petroleo/",
-      "tag": "Brent",
-      "data": "15/12/2026",
-      "titulo_en": "Búzios Field Exceeds Average Daily Production of 1.3 Million Barrels of Oil"
-    },
-    {
-      "titulo": "Governo prorroga desoneração da gasolina e do etanol até 31 de dezembro",
-      "fonte": "Canal Rural",
-      "url": "https://www.canalrural.com.br/economia/fazenda-estima-em-r-1844-bilhao-impacto-da-prorrogacao-da-desoneracao-de-gasolina-e-etanol/",
-      "tag": "Etanol",
-      "data": "10/12/2026",
-      "titulo_en": "Government extends tax exemption on gasoline and ethanol until December 31"
     }
   ]
 }
