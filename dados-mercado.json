@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-16T13:13:47.097279",
+  "atualizado": "2026-12-16T13:16:25.397401",
   "semana": "14/12 – 20/12/2026",
   "nacional": {
     "paridade": 67.6,
@@ -13,8 +13,8 @@
     "semana_ref": "06/12 a 12/12/2026"
   },
   "brent": {
-    "valor": 83.71,
-    "variacao": 0.65,
+    "valor": 83.69,
+    "variacao": 0.63,
     "data": "16/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
@@ -78,7 +78,7 @@
     },
     {
       "data": "16/12",
-      "valor": 83.71
+      "valor": 83.69
     }
   ],
   "estados": [
@@ -326,7 +326,7 @@
     "edicao": 49,
     "periodo": "29/11/2026 a 05/12/2026",
     "sem_preco": [],
-    "lido_em": "2026-12-16T13:13:13.159519"
+    "lido_em": "2026-12-16T13:15:52.392133"
   },
   "diagnostico_anp": {
     "ed50": "download falhou (sintese-precos-n50.pdf): HTTP Error 404: Not Found",
@@ -399,6 +399,30 @@
   },
   "noticias": [
     {
+      "titulo": "Etanol brasileiro obtém reconhecimento da IMO para abastecer navios",
+      "fonte": "UNICA",
+      "url": "https://unica.com.br/noticias/etanol-brasileiro-obtem-reconhecimento-da-imo-para-abastecer-navios/",
+      "tag": "Etanol",
+      "data": "04/12/2026",
+      "titulo_en": "Brazilian ethanol gains IMO recognition for fueling ships"
+    },
+    {
+      "titulo": "Renata Camargo recebe Prêmio CanaSauro 2026",
+      "fonte": "UNICA",
+      "url": "https://unica.com.br/noticias/renata-camargo-recebe-premio-canasauro-2026/",
+      "tag": "Produção",
+      "data": "03/12/2026",
+      "titulo_en": "Renata Camargo Receives the 2026 CanaSauro Award"
+    },
+    {
+      "titulo": "E32 deu certo. É hora de renovar.",
+      "fonte": "UNICA",
+      "url": "https://unica.com.br/noticias/e32-deu-certo-e-hora-de-renovar/",
+      "tag": "Produção",
+      "data": "27/11/2026",
+      "titulo_en": "E32 worked. It's time to renew."
+    },
+    {
       "titulo": "Declaração do G20 defende petróleo e omite renováveis; Brasil não assina",
       "fonte": "Eixos",
       "url": "https://eixos.com.br/internacional/declaracao-do-g20-defende-petroleo-e-omite-renovaveis-brasil-nao-assina/",
@@ -437,30 +461,6 @@
       "tag": "ANP",
       "data": "16/12/2026",
       "titulo_en": "ANP Extraordinary Board Meeting – No. 73"
-    },
-    {
-      "titulo": "Mato Grosso deve produzir 16% mais etanol mesmo com safra menor de milho, prevê setor",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/mato-grosso-deve-produzir-16-mais-etanol-mesmo-com-safra-menor-de-milho-preve-setor",
-      "tag": "Etanol",
-      "data": "16/12/2026",
-      "titulo_en": "Mato Grosso expected to produce 16% more ethanol despite smaller corn crop, according to industry forecasts"
-    },
-    {
-      "titulo": "Petróleo cai ao menor nível em quatro meses com temor sobre demanda superando ameaças ao transporte",
-      "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/petroleo-cai-ao-menor-nivel-em-quatro-meses-com-temor-sobre-demanda-superando-ameacas-ao-transporte",
-      "tag": "Brent",
-      "data": "16/12/2026",
-      "titulo_en": "Oil drops to lowest level in four months as fears about demand outweigh threats to transportation"
-    },
-    {
-      "titulo": "Uisa registra recorde com moagem de 8 milhões de toneladas",
-      "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/mercado/uisa-registra-recorde-com-moagem-de-8-milhoes-de-toneladas/",
-      "tag": "Produção",
-      "data": "16/12/2026",
-      "titulo_en": "UISA sets a record with 8 million tons milled"
     },
     {
       "titulo": "Campo de Búzios Supera Produção Média Diária de 1,3 Milhão de Barris de Petróleo",
