@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-16T13:07:01.169142",
+  "atualizado": "2026-12-16T13:13:47.097279",
   "semana": "14/12 – 20/12/2026",
   "nacional": {
     "paridade": 67.6,
@@ -13,8 +13,8 @@
     "semana_ref": "06/12 a 12/12/2026"
   },
   "brent": {
-    "valor": 83.34,
-    "variacao": 0.2,
+    "valor": 83.71,
+    "variacao": 0.65,
     "data": "16/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
@@ -78,7 +78,7 @@
     },
     {
       "data": "16/12",
-      "valor": 83.34
+      "valor": 83.71
     }
   ],
   "estados": [
@@ -326,7 +326,7 @@
     "edicao": 49,
     "periodo": "29/11/2026 a 05/12/2026",
     "sem_preco": [],
-    "lido_em": "2026-12-16T13:06:32.787305"
+    "lido_em": "2026-12-16T13:13:13.159519"
   },
   "diagnostico_anp": {
     "ed50": "download falhou (sintese-precos-n50.pdf): HTTP Error 404: Not Found",
