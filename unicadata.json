@@ -228,5 +228,22 @@
       "paridade": 73.5,
       "paridade_anterior": 72.7
     }
+  ],
+  "noticias": [
+    {
+      "titulo": "Etanol brasileiro obtém reconhecimento da IMO para abastecer navios",
+      "url": "https://unica.com.br/noticias/etanol-brasileiro-obtem-reconhecimento-da-imo-para-abastecer-navios/",
+      "data": "2026-12-04"
+    },
+    {
+      "titulo": "Renata Camargo recebe Prêmio CanaSauro 2026",
+      "url": "https://unica.com.br/noticias/renata-camargo-recebe-premio-canasauro-2026/",
+      "data": "2026-12-03"
+    },
+    {
+      "titulo": "E32 deu certo. É hora de renovar.",
+      "url": "https://unica.com.br/noticias/e32-deu-certo-e-hora-de-renovar/",
+      "data": "2026-11-27"
+    }
   ]
 }

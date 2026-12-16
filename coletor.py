@@ -619,6 +619,19 @@ def get_noticias(existing):
                 "data": data_pub.strftime("%d/%m/%Y")
             })
 
+    # UNICA também chega pelo unicadata.json (o site da UNICA recusa o robô do GitHub; a leitura
+    # semanal pelo Chrome grava as notícias lá)
+    try:
+        with open(UNICA_FILE, encoding='utf-8') as f:
+            for n in json.load(f).get('noticias', []):
+                dt = datetime.strptime(n['data'], '%Y-%m-%d')
+                if dt >= agora - timedelta(days=JANELA_UNICA):
+                    novas.append({"titulo": n['titulo'][:120], "fonte": "UNICA", "url": n.get('url') or '#',
+                                  "tag": "Etanol" if 'etanol' in n['titulo'].lower() else "Produção",
+                                  "data": dt.strftime("%d/%m/%Y")})
+    except Exception as e:
+        print(f"[NOTICIAS] UNICA via unicadata.json indisponível: {e}")
+
     if not novas:
         print("[NOTICIAS] RSS falhou ou nada relevante nesta rodada — mantendo janela de 7 dias já existente")
     print(f"[NOTICIAS] {descartadas} descartadas por não serem relevantes ao segmento")
