@@ -1,0 +1,232 @@
+{
+  "fonte": "UNICAdata (base ANP)",
+  "url": "https://unicadata.com.br/listagem.php?idMn=7",
+  "relatorio": "Relatório semanal de preços e paridades · Estados",
+  "semana_inicio": "2026-12-06",
+  "semana_fim": "2026-12-12",
+  "lido_em": "2026-12-16T10:04:45",
+  "nacional": {
+    "paridade": 67.6,
+    "gasolina": 6.46,
+    "etanol": 4.37,
+    "paridade_anterior": 67.2
+  },
+  "estados": [
+    {
+      "uf": "AC",
+      "nome": "Acre",
+      "gasolina": 7.36,
+      "etanol": 4.87,
+      "paridade": 66.2,
+      "paridade_anterior": 66.9
+    },
+    {
+      "uf": "AL",
+      "nome": "Alagoas",
+      "gasolina": 6.47,
+      "etanol": 4.86,
+      "paridade": 75.1,
+      "paridade_anterior": 75.2
+    },
+    {
+      "uf": "AM",
+      "nome": "Amazonas",
+      "gasolina": 6.97,
+      "etanol": 4.95,
+      "paridade": 71.0,
+      "paridade_anterior": 70.8
+    },
+    {
+      "uf": "AP",
+      "nome": "Amapá",
+      "gasolina": 6.35,
+      "etanol": 5.76,
+      "paridade": 90.7,
+      "paridade_anterior": 89.7
+    },
+    {
+      "uf": "BA",
+      "nome": "Bahia",
+      "gasolina": 6.54,
+      "etanol": 4.73,
+      "paridade": 72.3,
+      "paridade_anterior": 69.7
+    },
+    {
+      "uf": "CE",
+      "nome": "Ceará",
+      "gasolina": 6.78,
+      "etanol": 4.87,
+      "paridade": 71.8,
+      "paridade_anterior": 71.6
+    },
+    {
+      "uf": "DF",
+      "nome": "Distrito Federal",
+      "gasolina": 6.22,
+      "etanol": 4.29,
+      "paridade": 69.0,
+      "paridade_anterior": 67.8
+    },
+    {
+      "uf": "ES",
+      "nome": "Espírito Santo",
+      "gasolina": 6.48,
+      "etanol": 4.98,
+      "paridade": 76.9,
+      "paridade_anterior": 76.6
+    },
+    {
+      "uf": "GO",
+      "nome": "Goiás",
+      "gasolina": 6.45,
+      "etanol": 4.41,
+      "paridade": 68.4,
+      "paridade_anterior": 67.0
+    },
+    {
+      "uf": "MA",
+      "nome": "Maranhão",
+      "gasolina": 6.23,
+      "etanol": 4.86,
+      "paridade": 78.0,
+      "paridade_anterior": 78.4
+    },
+    {
+      "uf": "MG",
+      "nome": "Minas Gerais",
+      "gasolina": 6.38,
+      "etanol": 4.42,
+      "paridade": 69.3,
+      "paridade_anterior": 69.4
+    },
+    {
+      "uf": "MS",
+      "nome": "Mato Grosso do Sul",
+      "gasolina": 6.43,
+      "etanol": 4.18,
+      "paridade": 65.0,
+      "paridade_anterior": 64.7
+    },
+    {
+      "uf": "MT",
+      "nome": "Mato Grosso",
+      "gasolina": 6.7,
+      "etanol": 4.24,
+      "paridade": 63.3,
+      "paridade_anterior": 62.9
+    },
+    {
+      "uf": "PA",
+      "nome": "Pará",
+      "gasolina": 6.36,
+      "etanol": 4.57,
+      "paridade": 71.9,
+      "paridade_anterior": 71.4
+    },
+    {
+      "uf": "PB",
+      "nome": "Paraíba",
+      "gasolina": 6.24,
+      "etanol": 4.44,
+      "paridade": 71.2,
+      "paridade_anterior": 70.9
+    },
+    {
+      "uf": "PE",
+      "nome": "Pernambuco",
+      "gasolina": 6.59,
+      "etanol": 4.65,
+      "paridade": 70.6,
+      "paridade_anterior": 69.7
+    },
+    {
+      "uf": "PI",
+      "nome": "Piauí",
+      "gasolina": 6.46,
+      "etanol": 4.68,
+      "paridade": 72.4,
+      "paridade_anterior": 72.7
+    },
+    {
+      "uf": "PR",
+      "nome": "Paraná",
+      "gasolina": 6.66,
+      "etanol": 4.49,
+      "paridade": 67.4,
+      "paridade_anterior": 67.3
+    },
+    {
+      "uf": "RJ",
+      "nome": "Rio de Janeiro",
+      "gasolina": 6.6,
+      "etanol": 4.96,
+      "paridade": 75.2,
+      "paridade_anterior": 74.6
+    },
+    {
+      "uf": "RN",
+      "nome": "Rio Grande do Norte",
+      "gasolina": 6.03,
+      "etanol": 4.6,
+      "paridade": 76.3,
+      "paridade_anterior": 75.1
+    },
+    {
+      "uf": "RO",
+      "nome": "Rondônia",
+      "gasolina": 7.41,
+      "etanol": 5.12,
+      "paridade": 69.1,
+      "paridade_anterior": 69.5
+    },
+    {
+      "uf": "RR",
+      "nome": "Roraima",
+      "gasolina": 7.57,
+      "etanol": 5.37,
+      "paridade": 70.9,
+      "paridade_anterior": 70.9
+    },
+    {
+      "uf": "RS",
+      "nome": "Rio Grande do Sul",
+      "gasolina": 6.29,
+      "etanol": 4.79,
+      "paridade": 76.2,
+      "paridade_anterior": 76.3
+    },
+    {
+      "uf": "SC",
+      "nome": "Santa Catarina",
+      "gasolina": 6.34,
+      "etanol": 4.64,
+      "paridade": 73.2,
+      "paridade_anterior": 73.7
+    },
+    {
+      "uf": "SE",
+      "nome": "Sergipe",
+      "gasolina": 6.83,
+      "etanol": 5.12,
+      "paridade": 75.0,
+      "paridade_anterior": 75.0
+    },
+    {
+      "uf": "SP",
+      "nome": "São Paulo",
+      "gasolina": 6.37,
+      "etanol": 4.23,
+      "paridade": 66.4,
+      "paridade_anterior": 65.9
+    },
+    {
+      "uf": "TO",
+      "nome": "Tocantins",
+      "gasolina": 6.79,
+      "etanol": 4.99,
+      "paridade": 73.5,
+      "paridade_anterior": 72.7
+    }
+  ]
+}

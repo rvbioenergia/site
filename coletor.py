@@ -302,6 +302,46 @@ def _coleta_numerando(slug):
     except Exception:
         return None
 
+UNICA_FILE = 'unicadata.json'
+UNICA_MAX_DIAS = 16   # semana da UNICAdata aceita até 16 dias após o fim (publicação semanal + folga)
+
+def get_paridade_unicadata():
+    """Paridade por estado da UNICAdata (Observatório da Cana, base ANP), semana fechada.
+    O arquivo unicadata.json é atualizado toda semana pela RV (leitura do painel Power BI da
+    UNICAdata). Se estiver ausente, incompleto ou velho, devolve None e o robô usa as capitais."""
+    try:
+        with open(UNICA_FILE, encoding='utf-8') as f:
+            u = json.load(f)
+        fim = datetime.strptime(u['semana_fim'], '%Y-%m-%d').date()
+        ini = datetime.strptime(u['semana_inicio'], '%Y-%m-%d').date()
+        idade = (datetime.now().date() - fim).days
+        est = [e for e in u.get('estados', []) if e.get('etanol') and e.get('gasolina')]
+        if idade > UNICA_MAX_DIAS or len(est) < 20:
+            print(f"[PARIDADE UNICA] Arquivo com {len(est)} estados e semana de {idade} dias — usando capitais")
+            return None
+        n = u['nacional']
+        periodo = f"{ini:%d/%m} a {fim:%d/%m/%Y}"
+        nacional = {
+            "paridade": n['paridade'],
+            "etanol_medio": n['etanol'],
+            "gasolina_media": n['gasolina'],
+            "municipios_vantajosos": sum(1 for e in est if (e.get('paridade') or e['etanol'] / e['gasolina'] * 100) <= 70),
+            "municipios_pesquisados": len(est),
+            "base": "estados",
+            "fonte": f"UNICAdata (base ANP) · média semanal por estado · {periodo}",
+            "fonte_en": f"UNICAdata (ANP data) · weekly state average · {ini:%m/%d} to {fim:%m/%d/%Y}",
+            "semana_ref": periodo,
+        }
+        estados = [{"uf": e['uf'], "nome": e['nome'], "etanol": e['etanol'], "gasolina": e['gasolina'],
+                    "paridade": e.get('paridade')} for e in est]
+        print(f"[PARIDADE UNICA] {len(estados)} estados, semana {periodo} | Paridade nacional: {n['paridade']}%")
+        return nacional, estados
+    except FileNotFoundError:
+        print("[PARIDADE UNICA] unicadata.json não encontrado — usando capitais")
+    except Exception as e:
+        print(f"[PARIDADE UNICA] Erro ao ler unicadata.json: {e} — usando capitais")
+    return None
+
 def get_paridade_capitais(existing):
     """Busca preço de etanol/gasolina e paridade nas 27 capitais das UFs.
     Fonte: CombustívelBR (combustivelbr.com.br), que processa e publica os dados
@@ -357,7 +397,10 @@ def get_paridade_capitais(existing):
         "etanol_medio": etanol_medio,
         "gasolina_media": gasolina_media,
         "municipios_vantajosos": vantajosos,
-        "municipios_pesquisados": len(estados)
+        "municipios_pesquisados": len(estados),
+        "base": "capitais",
+        "fonte": "ANP · preços médios semanais nas capitais",
+        "fonte_en": "ANP · weekly average prices in state capitals",
     }
     print(f"[PARIDADE CAPITAIS] {len(estados)}/27 capitais coletadas ({falhas} falhas) | Paridade nacional: {paridade}%")
     return nacional, estados
@@ -655,9 +698,16 @@ def main():
     # Etanol CEPEA/ESALQ: automático via espelho Notícias Agrícolas
     etanol, hist_eth = get_etanol_cepea(existing)
 
-    # Paridade e preços por estado: automático via capitais das UFs (ANP/CombustívelBR)
+    # Paridade e preços por estado: UNICAdata (estados) com reserva nas capitais (ANP/CombustívelBR)
     pln_diario = get_pln_diario(existing)
-    nacional, estados = get_paridade_capitais(existing)
+    # Desde 16/12/2026 a referência é a UNICAdata (média semanal por estado, base ANP);
+    # as capitais (CombustívelBR) ficam como reserva se o arquivo da UNICAdata estiver velho.
+    _u = get_paridade_unicadata()
+    if _u:
+        nacional, estados = _u
+        get_capitais_sem_preco_anp(existing)   # mantém anp_ultima/diagnóstico da Síntese da ANP
+    else:
+        nacional, estados = get_paridade_capitais(existing)
 
     # Notícias: RSS automático com fallback
     noticias = get_noticias(existing)

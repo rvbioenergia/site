@@ -373,7 +373,7 @@ footer{background:#EAF3E2;border-top:1px solid var(--linha2);padding:3.5rem 3rem
         <path class="hst" id="hs-RS" d="M245,415 L318,410 L322,445 L300,470 L265,475 L240,455 L238,430 Z"/><text class="hstl" x="280" y="445">RS</text>
         <!-- tooltip -->
       </svg>
-      <div class="hc-verdict" style="text-align:center" data-pt="Fonte: ANP · preços médios semanais nas capitais" data-en="Source: ANP · weekly average prices in state capitals">Fonte: ANP · preços médios semanais nas capitais</div>
+      <div class="hc-verdict" id="h-par-fonte" style="text-align:center" data-pt="Fonte: UNICAdata (base ANP) · média semanal por estado" data-en="Source: UNICAdata (ANP data) · weekly state average">Fonte: UNICAdata (base ANP) · média semanal por estado</div>
     </div>
     <div class="hc-parity">
       <div class="hc-prow">
@@ -438,7 +438,7 @@ footer{background:#EAF3E2;border-top:1px solid var(--linha2);padding:3.5rem 3rem
         <h2 data-pt="Empresa especializada<br>no mercado <em>energético</em>" data-en="Specialized company<br>in the <em>energy</em> market">Empresa especializada<br>no mercado <em>energético</em></h2>
         <div class="sobre-stats">
           <div class="stat"><div class="stat-num" style="font-size:1.85rem;padding-top:.35rem" data-pt="Biocombustível" data-en="Biofuels">Biocombustível</div><div class="stat-lbl" data-pt="Etanol Hidratado e Anidro / B100" data-en="Hydrous and Anhydrous Ethanol / B100">Etanol Hidratado e Anidro / B100</div></div>
-          <div class="stat"><div class="stat-num">27</div><div class="stat-lbl" data-pt="Capitais com paridade etanol × gasolina monitorada" data-en="State capitals with ethanol × gasoline parity monitored">Capitais com paridade etanol × gasolina monitorada</div></div>
+          <div class="stat"><div class="stat-num">27</div><div class="stat-lbl" data-pt="Estados com paridade etanol × gasolina monitorada" data-en="States with ethanol × gasoline parity monitored">Estados com paridade etanol × gasolina monitorada</div></div>
           <div class="stat"><div class="stat-num">Diário</div><div class="stat-lbl" data-pt="Cotações CEPEA/ESALQ e Brent no painel de mercado" data-en="CEPEA/ESALQ prices and Brent on the market dashboard">Cotações CEPEA/ESALQ e Brent no painel de mercado</div></div>
           <div class="stat"><div class="stat-num">Brasil</div><div class="stat-lbl" data-pt="Usinas e distribuidoras de todas as regiões" data-en="Mills and distributors from every region">Usinas e distribuidoras de todas as regiões</div></div>
         </div>
@@ -499,7 +499,7 @@ footer{background:#EAF3E2;border-top:1px solid var(--linha2);padding:3.5rem 3rem
       <div class="atua-card">
         <h3 data-pt="Informação de mercado" data-en="Market information">Informação de mercado</h3>
         <div class="atua-for" data-pt="Para decidir melhor" data-en="To decide better">Para decidir melhor</div>
-        <ul><li data-pt="Etanol hidratado CEPEA/ESALQ (PLN diário) e anidro semanal" data-en="CEPEA/ESALQ hydrous ethanol (daily PLN) and weekly anhydrous">Etanol hidratado CEPEA/ESALQ (PLN diário) e anidro semanal</li><li data-pt="Brent e paridade etanol × gasolina nas 27 capitais" data-en="Brent and ethanol × gasoline parity in the 27 state capitals">Brent e paridade etanol × gasolina nas 27 capitais</li><li data-pt="Atualização em todo dia útil, com a fonte de cada dado" data-en="Updated every business day, with the source of each data point">Atualização em todo dia útil, com a fonte de cada dado</li><li data-pt="Painel aberto, sem cadastro" data-en="Open dashboard, no sign-up">Painel aberto, sem cadastro</li></ul>
+        <ul><li data-pt="Etanol hidratado CEPEA/ESALQ (PLN diário) e anidro semanal" data-en="CEPEA/ESALQ hydrous ethanol (daily PLN) and weekly anhydrous">Etanol hidratado CEPEA/ESALQ (PLN diário) e anidro semanal</li><li data-pt="Brent e paridade etanol × gasolina nos 27 estados" data-en="Brent and ethanol × gasoline parity in all 27 states">Brent e paridade etanol × gasolina nos 27 estados</li><li data-pt="Atualização em todo dia útil, com a fonte de cada dado" data-en="Updated every business day, with the source of each data point">Atualização em todo dia útil, com a fonte de cada dado</li><li data-pt="Painel aberto, sem cadastro" data-en="Open dashboard, no sign-up">Painel aberto, sem cadastro</li></ul>
         <a href="mercado.html" class="btn-s"><span data-pt="Abrir o painel de mercado" data-en="Open market dashboard">Abrir o painel de mercado</span></a>
       </div>
     </div>
@@ -527,7 +527,7 @@ footer{background:#EAF3E2;border-top:1px solid var(--linha2);padding:3.5rem 3rem
           <div class="mp-metric"><div class="mp-mval" id="mp-eth">R$ —</div><div class="mp-mlbl">Etanol Hid. SP</div></div>
           <div class="mp-metric"><div class="mp-mval" id="mp-brent">USD —</div><div class="mp-mlbl">Brent USD/bbl</div></div>
           <div class="mp-metric"><div class="mp-mval" id="mp-parity">—%</div><div class="mp-mlbl">Paridade Nacional</div></div>
-          <div class="mp-metric"><div class="mp-mval" id="mp-states">—</div><div class="mp-mlbl">Capitais vantajosas</div></div>
+          <div class="mp-metric"><div class="mp-mval" id="mp-states">—</div><div class="mp-mlbl" id="mp-states-lbl">Estados vantajosos</div></div>
         </div>
         <div class="mp-hint" data-pt="Mapa interativo de paridade por estado disponível no painel" data-en="Interactive parity map by state available on the dashboard">Mapa interativo de paridade por estado disponível no painel</div>
       </div>
@@ -715,7 +715,7 @@ async function loadDados(){
     document.getElementById('mp-brent').textContent='USD '+brent.toFixed(2);
     (d.estados||[]).forEach(function(e){
       var el=document.getElementById('hs-'+e.uf); if(!el||!e.etanol||!e.gasolina) return;
-      var pp=e.etanol/e.gasolina*100;
+      var pp=e.paridade||e.etanol/e.gasolina*100;
       el.style.fill=pp<65?'#1A3D1F':pp<=70?'#5CB800':pp<=73?'#EF9F27':'#E24B4A';
       var t=document.createElementNS('http://www.w3.org/2000/svg','title');
       t.textContent=e.nome+' · '+pp.toFixed(1)+'% · Etanol R$ '+e.etanol.toFixed(2)+' · Gasolina R$ '+e.gasolina.toFixed(2);
@@ -730,8 +730,13 @@ async function loadDados(){
     bar.style.width=Math.min(p,100)+'%';
     bar.style.background=p<=70?'#5CB800':'#E05555';
     document.getElementById('h-verdict').textContent=p<=70?'✓ Etanol compensa na média nacional':'✗ Gasolina mais vantajosa na média';
-    const stOk=d.estados.filter(e=>e.etanol&&e.gasolina&&(e.etanol/e.gasolina*100)<=70).length;
+    const stOk=d.estados.filter(e=>e.etanol&&e.gasolina&&(e.paridade||e.etanol/e.gasolina*100)<=70).length;
     document.getElementById('mp-states').textContent=stOk;
+    (function(){var n=d.nacional||{},est=n.base==='estados',lg=(typeof currentLang!=='undefined'?currentLang:'pt');
+      var fe=document.getElementById('h-par-fonte');
+      if(fe&&n.fonte){fe.setAttribute('data-pt','Fonte: '+n.fonte);fe.setAttribute('data-en','Source: '+(n.fonte_en||n.fonte));fe.textContent=fe.getAttribute('data-'+lg);}
+      else if(fe&&!est){fe.setAttribute('data-pt','Fonte: ANP · preços médios semanais nas capitais');fe.setAttribute('data-en','Source: ANP · weekly average prices in state capitals');fe.textContent=fe.getAttribute('data-'+lg);}
+      var sl=document.getElementById('mp-states-lbl'); if(sl) sl.textContent=est?'Estados vantajosos':'Capitais vantajosas';})();
     renderNewsHighlight(d.noticias);
   }catch(e){}
 }

@@ -46,9 +46,14 @@ if nots:
     mais_nova = min((idade(x.get('data')) for x in nots if idade(x.get('data')) is not None), default=None)
     if mais_nova is None or mais_nova > 5: problemas.append("Notícias sem nenhuma publicação nos últimos 5 dias.")
 
-# 3) ANP (plano B via data da última coleta por capital): aviso, não derruba o site
+# 3) Paridade: referência UNICAdata (estados); se caiu na reserva das capitais, avisa
+if n.get('base') != 'estados':
+    avisos.append("Paridade: UNICAdata (unicadata.json) velha ou ausente — site usando a reserva das capitais. Atualizar a leitura semanal da UNICAdata.")
+# ANP (plano B via data da última coleta por capital): só quando a reserva das capitais está em uso
 cc = (d.get('diagnostico_anp') or {}).get('coleta_capitais') or {}
-if not cc:
+if n.get('base') == 'estados':
+    pass
+elif not cc:
     avisos.append("ANP: verificação de data de coleta por capital não rodou.")
 else:
     nd = [u for u, v in cc.items() if v == 'n/d']

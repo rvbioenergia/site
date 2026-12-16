@@ -186,8 +186,8 @@ tbody td{padding:6px 8px;font-size:14px}
     <div class="metric-card">
       <div class="mc-label" data-pt="Gasolina Comum SP" data-en="Regular Gasoline SP">Gasolina Comum SP</div>
       <div class="mc-value" id="m-gas">—</div>
-      <div class="mc-sub"><span class="nt-txt" data-pt="Referência semanal · Capital SP" data-en="Weekly reference · SP capital">Referência semanal · Capital SP</span></div>
-      <div class="mc-source" data-pt="R$/litro · ANP" data-en="R$/liter · ANP">R$/litro · ANP</div>
+      <div class="mc-sub"><span class="nt-txt" id="m-gas-sub" data-pt="Referência semanal · SP" data-en="Weekly reference · SP">Referência semanal · SP</span></div>
+      <div class="mc-source" id="m-gas-src" data-pt="R$/litro · ANP" data-en="R$/liter · ANP">R$/litro · ANP</div>
     </div>
   </div>
 
@@ -206,8 +206,8 @@ tbody td{padding:6px 8px;font-size:14px}
       </div>
     </div>
     <div class="np-stats">
-      <div class="np-stat"><div class="np-stat-val" id="np-muni">—</div><div class="np-stat-lbl" data-pt="Capitais vantajosas" data-en="Favorable capitals">Capitais vantajosas</div></div>
-      <div class="np-stat"><div class="np-stat-val" id="np-total">—</div><div class="np-stat-lbl" data-pt="Capitais pesquisadas" data-en="Capitals surveyed">Capitais pesquisadas</div></div>
+      <div class="np-stat"><div class="np-stat-val" id="np-muni">—</div><div class="np-stat-lbl" id="np-muni-lbl" data-pt="Estados vantajosos" data-en="Favorable states">Estados vantajosos</div></div>
+      <div class="np-stat"><div class="np-stat-val" id="np-total">—</div><div class="np-stat-lbl" id="np-total-lbl" data-pt="Estados pesquisados" data-en="States surveyed">Estados pesquisados</div></div>
     </div>
   </div>
 
@@ -263,6 +263,7 @@ tbody td{padding:6px 8px;font-size:14px}
         <text id="tip-eth" fill="#C0DD97" font-size="8" font-family="Barlow,sans-serif" opacity="0" pointer-events="none"/>
         <text id="tip-verd" fill="#fff" font-size="8" font-family="Barlow,sans-serif" opacity="0" pointer-events="none"/>
       </svg>
+      <div id="par-fonte" style="font-size:12px;color:var(--ct);text-align:center;margin-top:6px"></div>
     </div>
 
     <div class="table-card">
@@ -389,18 +390,28 @@ function render(){
   else{verd.textContent=currentLang==='pt'?'Gasolina mais vantajosa na média':'Gasoline more advantageous on average';verd.className='np-verdict np-bad';}
   document.getElementById('np-muni').textContent=d.nacional.municipios_vantajosos;
   document.getElementById('np-total').textContent=d.nacional.municipios_pesquisados;
+  (function(){
+    const est=d.nacional.base==='estados';
+    const L=(pt,en)=>currentLang==='pt'?pt:en;
+    document.getElementById('np-muni-lbl').textContent=est?L('Estados vantajosos','Favorable states'):L('Capitais vantajosas','Favorable capitals');
+    document.getElementById('np-total-lbl').textContent=est?L('Estados pesquisados','States surveyed'):L('Capitais pesquisadas','Capitals surveyed');
+    document.getElementById('m-gas-sub').textContent=est?L('Média semanal · estado de SP','Weekly average · SP state'):L('Referência semanal · Capital SP','Weekly reference · SP capital');
+    document.getElementById('m-gas-src').textContent=est?L('R$/litro · UNICAdata (base ANP)','R$/liter · UNICAdata (ANP data)'):L('R$/litro · ANP','R$/liter · ANP');
+    const fs=document.getElementById('par-fonte');
+    if(fs) fs.textContent=(currentLang==='pt'?d.nacional.fonte:d.nacional.fonte_en)||L('Fonte: ANP','Source: ANP');
+  })();
 
   // map colors
   d.estados.forEach(e=>{
     const el=document.getElementById('s-'+e.uf);
-    if(el) el.style.fill=colorPar(par(e.etanol,e.gasolina));
+    if(el) el.style.fill=colorPar((e.paridade||par(e.etanol,e.gasolina)));
   });
 
   // map tooltips
   d.estados.forEach(e=>{
     const el=document.getElementById('s-'+e.uf);
     if(!el) return;
-    const p2=par(e.etanol,e.gasolina);
+    const p2=(e.paridade||par(e.etanol,e.gasolina));
     el.addEventListener('mouseenter',()=>{
       const box=el.getBBox();
       const tx=Math.min(box.x+box.width/2-60,375);
@@ -446,7 +457,7 @@ function filterStates(f,btn){
 
 function buildTable(f){
   if(!DADOS) return;
-  let rows=DADOS.estados.map(e=>({...e,p:par(e.etanol,e.gasolina)}));
+  let rows=DADOS.estados.map(e=>({...e,p:(e.paridade||par(e.etanol,e.gasolina))}));
   if(f==='good') rows=rows.filter(r=>r.p&&r.p<=70);
   if(f==='bad') rows=rows.filter(r=>!r.p||r.p>70);
   rows.sort((a,b)=>(a.p||99)-(b.p||99));
