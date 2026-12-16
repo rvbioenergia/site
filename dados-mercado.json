@@ -1,17 +1,21 @@
 {
-  "atualizado": "2026-12-16T04:56:41.859771",
+  "atualizado": "2026-12-16T13:07:01.169142",
   "semana": "14/12 – 20/12/2026",
   "nacional": {
-    "paridade": 71.9,
-    "etanol_medio": 4.75,
-    "gasolina_media": 6.61,
-    "municipios_vantajosos": 10,
-    "municipios_pesquisados": 27
+    "paridade": 67.6,
+    "etanol_medio": 4.37,
+    "gasolina_media": 6.46,
+    "municipios_vantajosos": 9,
+    "municipios_pesquisados": 27,
+    "base": "estados",
+    "fonte": "UNICAdata (base ANP) · média semanal por estado · 06/12 a 12/12/2026",
+    "fonte_en": "UNICAdata (ANP data) · weekly state average · 12/06 to 12/12/2026",
+    "semana_ref": "06/12 a 12/12/2026"
   },
   "brent": {
-    "valor": 82.43,
-    "variacao": -0.89,
-    "data": "15/12/2026",
+    "valor": 83.34,
+    "variacao": 0.2,
+    "data": "16/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -73,172 +77,199 @@
       "valor": 89.7
     },
     {
-      "data": "15/12",
-      "valor": 82.43
+      "data": "16/12",
+      "valor": 83.34
     }
   ],
   "estados": [
     {
       "uf": "AC",
       "nome": "Acre",
-      "etanol": 4.78,
-      "gasolina": 7.18
+      "etanol": 4.87,
+      "gasolina": 7.36,
+      "paridade": 66.2
     },
     {
       "uf": "AL",
       "nome": "Alagoas",
-      "etanol": 4.85,
-      "gasolina": 6.46
-    },
-    {
-      "uf": "AP",
-      "nome": "Amapá",
-      "etanol": 5.76,
-      "gasolina": 6.34
+      "etanol": 4.86,
+      "gasolina": 6.47,
+      "paridade": 75.1
     },
     {
       "uf": "AM",
       "nome": "Amazonas",
       "etanol": 4.95,
-      "gasolina": 6.96
+      "gasolina": 6.97,
+      "paridade": 71.0
+    },
+    {
+      "uf": "AP",
+      "nome": "Amapá",
+      "etanol": 5.76,
+      "gasolina": 6.35,
+      "paridade": 90.7
     },
     {
       "uf": "BA",
       "nome": "Bahia",
-      "etanol": 4.82,
-      "gasolina": 6.4
+      "etanol": 4.73,
+      "gasolina": 6.54,
+      "paridade": 72.3
     },
     {
       "uf": "CE",
       "nome": "Ceará",
-      "etanol": 4.83,
-      "gasolina": 6.86
+      "etanol": 4.87,
+      "gasolina": 6.78,
+      "paridade": 71.8
     },
     {
       "uf": "DF",
       "nome": "Distrito Federal",
       "etanol": 4.29,
-      "gasolina": 6.22
+      "gasolina": 6.22,
+      "paridade": 69.0
     },
     {
       "uf": "ES",
       "nome": "Espírito Santo",
-      "etanol": 4.85,
-      "gasolina": 6.36
+      "etanol": 4.98,
+      "gasolina": 6.48,
+      "paridade": 76.9
     },
     {
       "uf": "GO",
       "nome": "Goiás",
-      "etanol": 4.51,
-      "gasolina": 6.65
+      "etanol": 4.41,
+      "gasolina": 6.45,
+      "paridade": 68.4
     },
     {
       "uf": "MA",
       "nome": "Maranhão",
-      "etanol": 4.73,
-      "gasolina": 6.06
-    },
-    {
-      "uf": "MT",
-      "nome": "Mato Grosso",
-      "etanol": 4.37,
-      "gasolina": 6.97
-    },
-    {
-      "uf": "MS",
-      "nome": "Mato Grosso do Sul",
-      "etanol": 4.13,
-      "gasolina": 6.3
+      "etanol": 4.86,
+      "gasolina": 6.23,
+      "paridade": 78.0
     },
     {
       "uf": "MG",
       "nome": "Minas Gerais",
-      "etanol": 4.49,
-      "gasolina": 6.48
+      "etanol": 4.42,
+      "gasolina": 6.38,
+      "paridade": 69.3
+    },
+    {
+      "uf": "MS",
+      "nome": "Mato Grosso do Sul",
+      "etanol": 4.18,
+      "gasolina": 6.43,
+      "paridade": 65.0
+    },
+    {
+      "uf": "MT",
+      "nome": "Mato Grosso",
+      "etanol": 4.24,
+      "gasolina": 6.7,
+      "paridade": 63.3
     },
     {
       "uf": "PA",
       "nome": "Pará",
-      "etanol": 4.44,
-      "gasolina": 6.25
+      "etanol": 4.57,
+      "gasolina": 6.36,
+      "paridade": 71.9
     },
     {
       "uf": "PB",
       "nome": "Paraíba",
-      "etanol": 4.32,
-      "gasolina": 6.2
-    },
-    {
-      "uf": "PR",
-      "nome": "Paraná",
-      "etanol": 4.92,
-      "gasolina": 6.93
+      "etanol": 4.44,
+      "gasolina": 6.24,
+      "paridade": 71.2
     },
     {
       "uf": "PE",
       "nome": "Pernambuco",
-      "etanol": 4.55,
-      "gasolina": 6.64
+      "etanol": 4.65,
+      "gasolina": 6.59,
+      "paridade": 70.6
     },
     {
       "uf": "PI",
       "nome": "Piauí",
       "etanol": 4.68,
-      "gasolina": 6.55
+      "gasolina": 6.46,
+      "paridade": 72.4
+    },
+    {
+      "uf": "PR",
+      "nome": "Paraná",
+      "etanol": 4.49,
+      "gasolina": 6.66,
+      "paridade": 67.4
     },
     {
       "uf": "RJ",
       "nome": "Rio de Janeiro",
-      "etanol": 4.95,
-      "gasolina": 6.52
+      "etanol": 4.96,
+      "gasolina": 6.6,
+      "paridade": 75.2
     },
     {
       "uf": "RN",
       "nome": "Rio Grande do Norte",
-      "etanol": 4.63,
-      "gasolina": 6.02
-    },
-    {
-      "uf": "RS",
-      "nome": "Rio Grande do Sul",
-      "etanol": 4.79,
-      "gasolina": 6.23
+      "etanol": 4.6,
+      "gasolina": 6.03,
+      "paridade": 76.3
     },
     {
       "uf": "RO",
       "nome": "Rondônia",
-      "etanol": 5.09,
-      "gasolina": 7.47
+      "etanol": 5.12,
+      "gasolina": 7.41,
+      "paridade": 69.1
     },
     {
       "uf": "RR",
       "nome": "Roraima",
       "etanol": 5.37,
-      "gasolina": 7.57
+      "gasolina": 7.57,
+      "paridade": 70.9
+    },
+    {
+      "uf": "RS",
+      "nome": "Rio Grande do Sul",
+      "etanol": 4.79,
+      "gasolina": 6.29,
+      "paridade": 76.2
     },
     {
       "uf": "SC",
       "nome": "Santa Catarina",
-      "etanol": 4.78,
-      "gasolina": 6.5
-    },
-    {
-      "uf": "SP",
-      "nome": "São Paulo",
-      "etanol": 4.28,
-      "gasolina": 6.37
+      "etanol": 4.64,
+      "gasolina": 6.34,
+      "paridade": 73.2
     },
     {
       "uf": "SE",
       "nome": "Sergipe",
-      "etanol": 5.11,
-      "gasolina": 6.84
+      "etanol": 5.12,
+      "gasolina": 6.83,
+      "paridade": 75.0
+    },
+    {
+      "uf": "SP",
+      "nome": "São Paulo",
+      "etanol": 4.23,
+      "gasolina": 6.37,
+      "paridade": 66.4
     },
     {
       "uf": "TO",
       "nome": "Tocantins",
-      "etanol": 5.1,
-      "gasolina": 7.05
+      "etanol": 4.99,
+      "gasolina": 6.79,
+      "paridade": 73.5
     }
   ],
   "pln_diario": {
@@ -295,7 +326,7 @@
     "edicao": 49,
     "periodo": "29/11/2026 a 05/12/2026",
     "sem_preco": [],
-    "lido_em": "2026-12-16T04:55:22.494491"
+    "lido_em": "2026-12-16T13:06:32.787305"
   },
   "diagnostico_anp": {
     "ed50": "download falhou (sintese-precos-n50.pdf): HTTP Error 404: Not Found",
@@ -361,36 +392,7 @@
       "Recife 4,60",
       "Recife 6,87",
       "Recife | R$ 6,87"
-    ],
-    "coleta_capitais": {
-      "AC": "n/d",
-      "AL": "n/d",
-      "AP": "n/d",
-      "AM": "n/d",
-      "BA": "n/d",
-      "CE": "n/d",
-      "DF": "n/d",
-      "ES": "n/d",
-      "GO": "n/d",
-      "MA": "n/d",
-      "MT": "n/d",
-      "MS": "n/d",
-      "MG": "n/d",
-      "PA": "n/d",
-      "PB": "n/d",
-      "PR": "n/d",
-      "PE": "n/d",
-      "PI": "n/d",
-      "RJ": "n/d",
-      "RN": "n/d",
-      "RS": "n/d",
-      "RO": "n/d",
-      "RR": "n/d",
-      "SC": "n/d",
-      "SP": "n/d",
-      "SE": "n/d",
-      "TO": "n/d"
-    }
+    ]
   },
   "diagnostico_pln": {
     "status": "ok"
@@ -405,28 +407,60 @@
       "titulo_en": "G20 statement supports oil and omits renewables; Brazil does not sign"
     },
     {
-      "titulo": "Estoques de etanol do Centro-Sul eram de 7,76 bi L em 1º de dezembro, com quedas anual e quinzenal",
+      "titulo": "ANP autoriza operação da primeira usina de etanol de milho e sorgo do Piauí",
       "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/estoques-de-etanol-do-centro-sul-somam-7-76-bi-l-em-1-de-dezembro-com-quedas-anual-e-quinzenal",
+      "url": "https://www.novacana.com/noticias/anp-autoriza-operacao-da-primeira-usina-de-etanol-de-milho-e-sorgo-do-piaui",
       "tag": "Etanol",
-      "data": "15/12/2026",
-      "titulo_en": "Ethanol stocks in the Center-South region stood at 7.76 billion liters on December 1, with year-on-year and biweekly declines"
+      "data": "16/12/2026",
+      "titulo_en": "ANP authorizes operation of Piauí's first corn and sorghum ethanol plant"
     },
     {
-      "titulo": "Projeto de e-metanol no Maranhão avança para fase de licenciamento ambiental",
+      "titulo": "Houthis dizem ter atacado refinaria de petróleo saudita e alvos em Riad",
       "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/usinas/insumo/projeto-de-e-metanol-no-maranhao-avanca-para-fase-de-licenciamento-ambiental",
-      "tag": "Etanol",
-      "data": "15/12/2026",
-      "titulo_en": "E-methanol project in Maranhão moves to environmental licensing phase"
+      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/houthis-dizem-ter-atacado-refinaria-de-petroleo-saudita-e-alvos-em-riad",
+      "tag": "Brent",
+      "data": "16/12/2026",
+      "titulo_en": "Houthis claim to have attacked a Saudi oil refinery and targets in Riyadh"
     },
     {
-      "titulo": "O potencial invisível dos canaviais: o que a Gênica está descobrindo por meio da ciência",
+      "titulo": "Etanol de milho deve crescer 16% em Mato Grosso mesmo com previsão de queda na safra do cereal",
       "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/conteudo-de-marca/o-potencial-invisivel-dos-canaviais-o-que-a-genica-esta-descobrindo-por-meio-da-ciencia/",
+      "url": "https://jornalcana.com.br/mercado/etanol-de-milho-deve-crescer-16-em-mato-grosso-mesmo-com-previsao-de-queda-na-safra-do-cereal/",
+      "tag": "Etanol",
+      "data": "16/12/2026",
+      "titulo_en": "Corn ethanol expected to grow by 16% in Mato Grosso, despite forecast of a decline in the corn harvest"
+    },
+    {
+      "titulo": "Reunião Extraordinária de diretoria da ANP – nº 73",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/petroleo-e-gas/reuniao-extraordinaria-de-diretoria-da-anp-no-73/",
+      "tag": "ANP",
+      "data": "16/12/2026",
+      "titulo_en": "ANP Extraordinary Board Meeting – No. 73"
+    },
+    {
+      "titulo": "Mato Grosso deve produzir 16% mais etanol mesmo com safra menor de milho, prevê setor",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/mato-grosso-deve-produzir-16-mais-etanol-mesmo-com-safra-menor-de-milho-preve-setor",
+      "tag": "Etanol",
+      "data": "16/12/2026",
+      "titulo_en": "Mato Grosso expected to produce 16% more ethanol despite smaller corn crop, according to industry forecasts"
+    },
+    {
+      "titulo": "Petróleo cai ao menor nível em quatro meses com temor sobre demanda superando ameaças ao transporte",
+      "fonte": "BiodieselBR",
+      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/petroleo-cai-ao-menor-nivel-em-quatro-meses-com-temor-sobre-demanda-superando-ameacas-ao-transporte",
+      "tag": "Brent",
+      "data": "16/12/2026",
+      "titulo_en": "Oil drops to lowest level in four months as fears about demand outweigh threats to transportation"
+    },
+    {
+      "titulo": "Uisa registra recorde com moagem de 8 milhões de toneladas",
+      "fonte": "JornalCana",
+      "url": "https://jornalcana.com.br/mercado/uisa-registra-recorde-com-moagem-de-8-milhoes-de-toneladas/",
       "tag": "Produção",
-      "data": "15/12/2026",
-      "titulo_en": "The invisible potential of sugarcane fields: What Gênica is discovering through science"
+      "data": "16/12/2026",
+      "titulo_en": "UISA sets a record with 8 million tons milled"
     },
     {
       "titulo": "Campo de Búzios Supera Produção Média Diária de 1,3 Milhão de Barris de Petróleo",
@@ -435,38 +469,6 @@
       "tag": "Brent",
       "data": "15/12/2026",
       "titulo_en": "Búzios Field Exceeds Average Daily Production of 1.3 Million Barrels of Oil"
-    },
-    {
-      "titulo": "Etanol brasileiro pode abastecer mercado de SAF — falta ganhar escala",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/newsletters/dialogos-da-transicao/etanol-brasileiro-pode-abastecer-mercado-de-saf-falta-ganhar-escala/",
-      "tag": "Etanol",
-      "data": "15/12/2026",
-      "titulo_en": "Brazilian ethanol could supply the SAF market — but it needs to scale up"
-    },
-    {
-      "titulo": "Das dez cidades que mais produziram cana em 2025, quatro são paulistas",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/das-dez-cidades-que-mais-produziram-cana-em-2025-quatro-sao-paulistas",
-      "tag": "Etanol",
-      "data": "15/12/2026",
-      "titulo_en": "Four of the ten cities that produced the most sugarcane in 2025 are in São Paulo"
-    },
-    {
-      "titulo": "Iniciativa vai trazer metilato da Argentina usando 100% biocombustível",
-      "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/qualidade/motor/iniciativa-vai-trazer-metilato-da-argentina-usando-100-biocombustivel",
-      "tag": "Biocombustíveis",
-      "data": "15/12/2026",
-      "titulo_en": "Initiative will bring methanol from Argentina using 100% biofuel"
-    },
-    {
-      "titulo": "Plataforma vai indicar potencial das usinas para produzir biocombustíveis",
-      "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/mercado/usinas/plataforma-vai-indicar-potencial-das-usinas-para-produzir-biocombustiveis/",
-      "tag": "Produção",
-      "data": "15/12/2026",
-      "titulo_en": "Platform to indicate mills' potential to produce biofuels"
     },
     {
       "titulo": "Governo prorroga desoneração da gasolina e do etanol até 31 de dezembro",
