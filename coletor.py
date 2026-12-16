@@ -547,6 +547,8 @@ def _traduzir_en(texto):
     except Exception:
         return texto
 
+JANELA_UNICA = 21
+
 def get_noticias(existing):
     """Busca notícias do setor via RSS público e mantém uma janela rolante de 7 dias:
     notícias novas são adicionadas às existentes (sem apagar o que ainda é válido),
@@ -560,7 +562,11 @@ def get_noticias(existing):
     import html as _html, email.utils as _eu
     # Fontes que respondem no servidor do GitHub (testadas em 23/11/2026). Notícias Agrícolas (404) e
     # UDOP (feed sem itens) foram removidas; NovaCana sozinha tomava todas as 10 vagas.
+    # 16/12/2026 (regra do Ricardo): a UNICA é a referência principal de notícias e decisões do setor;
+    # as demais fontes são secundárias. A UNICA publica pouco (≈1/semana), por isso fica 21 dias no painel
+    # e sempre à frente das demais.
     feeds = [
+        ("https://unica.com.br/noticias/feed/", "UNICA", "Etanol"),
         ("https://www.novacana.com/feed", "NovaCana", "Etanol"),
         ("https://www.biodieselbr.com/rss.xml", "BiodieselBR", "Biocombustíveis"),
         ("https://eixos.com.br/feed/", "Eixos", "Energia"),
@@ -586,7 +592,7 @@ def get_noticias(existing):
                 title = ' '.join(w.lower() if (i and w.lower() in peq) else w.capitalize() for i, w in enumerate(title.split()))
             if len(title) < 10:
                 continue
-            if not _relevante(title):
+            if fonte != "UNICA" and not _relevante(title):
                 descartadas += 1
                 continue
             # Data real de publicação (pubDate); sem ela, usa hoje
@@ -597,7 +603,7 @@ def get_noticias(existing):
                     data_pub = _eu.parsedate_to_datetime(mp.group(1).strip()).replace(tzinfo=None)
                 except Exception:
                     pass
-            if data_pub < agora - timedelta(days=7):
+            if data_pub < agora - timedelta(days=JANELA_UNICA if fonte == "UNICA" else 7):
                 continue
             tag = "Etanol" if "etanol" in title.lower() else \
                   "Brent" if any(w in title.lower() for w in ["brent","petróleo","petroleo","crude"]) else \
@@ -620,7 +626,7 @@ def get_noticias(existing):
     # Junta existentes + novas, deduplicando por URL (fallback: título) e mantendo a data mais antiga
     # de cada notícia (para a janela de 7 dias contar a partir da primeira vez que ela apareceu).
     combinadas = {}
-    for n in [x for x in existing.get('noticias', []) if _relevante(x.get('titulo',''))] + novas:
+    for n in [x for x in existing.get('noticias', []) if x.get('fonte') == 'UNICA' or _relevante(x.get('titulo',''))] + novas:
         chave = n.get('url') if n.get('url') and n['url'] != '#' else n.get('titulo', '').lower()
         if not chave:
             continue
@@ -638,7 +644,8 @@ def get_noticias(existing):
     validas = []
     for n in combinadas.values():
         dt = _parse_data_br(n['data'])
-        if dt is None or dt >= limite:
+        lim = datetime.now() - timedelta(days=JANELA_UNICA) if n.get('fonte') == 'UNICA' else limite
+        if dt is None or dt >= lim:
             validas.append(n)
 
     # Traduz para inglês só as notícias que ainda não têm tradução salva
@@ -658,12 +665,12 @@ def get_noticias(existing):
     por_fonte = {}
     for n in validas:
         por_fonte.setdefault(n.get('fonte', '?'), []).append(n)
-    resultado = []
+    resultado = por_fonte.pop('UNICA', [])[:3]   # UNICA primeiro (referência principal), até 3
     while len(resultado) < 10 and any(por_fonte.values()):
         for f in list(por_fonte):
             if por_fonte[f] and len(resultado) < 10:
                 resultado.append(por_fonte[f].pop(0))
-    resultado.sort(key=lambda n: _parse_data_br(n['data']) or datetime.min, reverse=True)
+    resultado.sort(key=lambda n: (n.get('fonte') == 'UNICA', _parse_data_br(n['data']) or datetime.min), reverse=True)
 
     print(f"[NOTICIAS] {len(novas)} relevantes coletadas | {len(resultado)} válidas na janela de 7 dias")
     return resultado
