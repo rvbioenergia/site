@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-16T20:08:14.718898",
+  "atualizado": "2026-12-17T17:02:54.992581",
   "semana": "14/12 – 20/12/2026",
   "nacional": {
     "paridade": 67.6,
@@ -13,9 +13,9 @@
     "semana_ref": "06/12 a 12/12/2026"
   },
   "brent": {
-    "valor": 84.84,
-    "variacao": 2.01,
-    "data": "16/12/2026",
+    "valor": 87.58,
+    "variacao": 1.62,
+    "data": "17/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -49,36 +49,36 @@
   ],
   "historico_brent": [
     {
-      "data": "26/10",
-      "valor": 113.88
+      "data": "27/10",
+      "valor": 115.32
     },
     {
-      "data": "03/11",
-      "valor": 103.6
+      "data": "04/11",
+      "valor": 94.62
     },
     {
-      "data": "10/11",
-      "valor": 91.49
+      "data": "11/11",
+      "valor": 92.76
     },
     {
-      "data": "17/11",
-      "valor": 93.14
+      "data": "18/11",
+      "valor": 91.95
     },
     {
-      "data": "24/11",
-      "valor": 91.4
+      "data": "25/11",
+      "valor": 94.61
     },
     {
-      "data": "02/12",
-      "valor": 95.33
+      "data": "03/12",
+      "valor": 92.94
     },
     {
-      "data": "09/12",
-      "valor": 89.7
+      "data": "10/12",
+      "valor": 90.18
     },
     {
-      "data": "16/12",
-      "valor": 84.84
+      "data": "17/12",
+      "valor": 87.58
     }
   ],
   "estados": [
@@ -273,16 +273,12 @@
     }
   ],
   "pln_diario": {
-    "data": "15/12/2026",
-    "valor_m3": 3180.5,
-    "valor_litro": 3.1805,
-    "anterior_litro": 3.1475,
-    "variacao_dia": 1.05,
+    "data": "16/12/2026",
+    "valor_m3": 3183.0,
+    "valor_litro": 3.183,
+    "anterior_litro": 3.1805,
+    "variacao_dia": 0.08,
     "historico": [
-      {
-        "data": "02/12/2026",
-        "valor_litro": 3.066
-      },
       {
         "data": "03/12/2026",
         "valor_litro": 3.071
@@ -318,6 +314,10 @@
       {
         "data": "15/12/2026",
         "valor_litro": 3.1805
+      },
+      {
+        "data": "16/12/2026",
+        "valor_litro": 3.183
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -326,7 +326,7 @@
     "edicao": 49,
     "periodo": "29/11/2026 a 05/12/2026",
     "sem_preco": [],
-    "lido_em": "2026-12-16T20:07:41.158753"
+    "lido_em": "2026-12-17T17:02:11.266018"
   },
   "diagnostico_anp": {
     "ed50": "download falhou (sintese-precos-n50.pdf): HTTP Error 404: Not Found",
@@ -423,60 +423,60 @@
       "titulo_en": "E32 worked. It's time to renew."
     },
     {
-      "titulo": "Declaração do G20 defende petróleo e omite renováveis; Brasil não assina",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/internacional/declaracao-do-g20-defende-petroleo-e-omite-renovaveis-brasil-nao-assina/",
-      "tag": "Brent",
-      "data": "16/12/2026",
-      "titulo_en": "G20 statement supports oil and omits renewables; Brazil does not sign"
-    },
-    {
-      "titulo": "ANP autoriza operação da primeira usina de etanol de milho e sorgo do Piauí",
+      "titulo": "Da cana-de-açúcar ao pó de rocha: como o Brasil pode liderar a remoção de carbono",
       "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/anp-autoriza-operacao-da-primeira-usina-de-etanol-de-milho-e-sorgo-do-piaui",
-      "tag": "Etanol",
-      "data": "16/12/2026",
-      "titulo_en": "ANP authorizes operation of Piauí's first corn and sorghum ethanol plant"
+      "url": "https://www.novacana.com/noticias/da-cana-de-acucar-ao-po-de-rocha-como-o-brasil-pode-liderar-a-remocao-de-carbono",
+      "tag": "RenovaBio",
+      "data": "17/12/2026",
+      "titulo_en": "From sugarcane to rock dust: How Brazil can lead the way in carbon removal"
     },
     {
-      "titulo": "Houthis dizem ter atacado refinaria de petróleo saudita e alvos em Riad",
+      "titulo": "Barril do petróleo deve seguir caro em 2027, alerta consultoria Gavekal",
       "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/houthis-dizem-ter-atacado-refinaria-de-petroleo-saudita-e-alvos-em-riad",
+      "url": "https://www.biodieselbr.com/barril-do-petroleo-deve-seguir-caro-em-2027-alerta-consultoria-gavekal",
       "tag": "Brent",
-      "data": "16/12/2026",
-      "titulo_en": "Houthis claim to have attacked a Saudi oil refinery and targets in Riyadh"
+      "data": "17/12/2026",
+      "titulo_en": "Oil barrel prices expected to remain high in 2027, warns Gavekal consultancy"
     },
     {
-      "titulo": "Etanol de milho deve crescer 16% em Mato Grosso mesmo com previsão de queda na safra do cereal",
-      "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/mercado/etanol-de-milho-deve-crescer-16-em-mato-grosso-mesmo-com-previsao-de-queda-na-safra-do-cereal/",
-      "tag": "Etanol",
-      "data": "16/12/2026",
-      "titulo_en": "Corn ethanol expected to grow by 16% in Mato Grosso, despite forecast of a decline in the corn harvest"
-    },
-    {
-      "titulo": "A Anp Aprovou Hoje as Regras para a Certificação do Combustível Sustentável de Aviação (saf) no Brasil",
-      "fonte": "Petronotícias",
-      "url": "https://petronoticias.com.br/a-anp-aprovou-hoje-as-regras-para-a-certificacao-do-combustivel-sustentavel-de-aviacao-saf-no-brasil/",
-      "tag": "ANP",
-      "data": "16/12/2026",
-      "titulo_en": "The ANP Approved the Rules for the Certification of Sustainable Aviation Fuel (SAF) in Brazil Today"
-    },
-    {
-      "titulo": "ANP aprova regras para certificação do combustível sustentável de aviação",
-      "fonte": "Canal Rural",
-      "url": "https://www.canalrural.com.br/politica/anp-aprova-regras-para-certificacao-do-combustivel-sustentavel-de-aviacao/",
-      "tag": "ANP",
-      "data": "16/12/2026",
-      "titulo_en": "ANP approves rules for certifying sustainable aviation fuel"
-    },
-    {
-      "titulo": "Reunião Extraordinária de diretoria da ANP – nº 73",
+      "titulo": "Aneel atende pedido de J&F e suspende prazos para aporte relacionado à usina Araucária II",
       "fonte": "Eixos",
-      "url": "https://eixos.com.br/petroleo-e-gas/reuniao-extraordinaria-de-diretoria-da-anp-no-73/",
-      "tag": "ANP",
-      "data": "16/12/2026",
-      "titulo_en": "ANP Extraordinary Board Meeting – No. 73"
+      "url": "https://eixos.com.br/gas-natural/mercado-de-gas/aneel-atende-pedido-de-jf-e-suspende-prazos-para-aporte-relacionado-a-usina-araucaria-ii/",
+      "tag": "Produção",
+      "data": "17/12/2026",
+      "titulo_en": "Aneel grants J&F's request and suspends deadlines for the capital injection related to the Araucária II power plant"
+    },
+    {
+      "titulo": "Usinas São Domingos, Bandeirantes e Companhia Müller apostam na automação do campo",
+      "fonte": "JornalCana",
+      "url": "https://jornalcana.com.br/eventos/fenasucro-360/usinas-sao-domingos-bandeirantes-e-companhia-muller-apostam-na-automacao-do-campo/",
+      "tag": "Produção",
+      "data": "17/12/2026",
+      "titulo_en": "Usinas São Domingos, Bandeirantes and Companhia Müller are investing in field automation"
+    },
+    {
+      "titulo": "A Diferença de Atuações e Preços do Etanol de Milho e de Cana nos Semestres Marcou o Mercado de Biocombustíveis no Brasi",
+      "fonte": "Petronotícias",
+      "url": "https://petronoticias.com.br/a-diferenca-de-atuacoes-e-precos-do-etanol-de-milho-e-de-cana-nos-semestres-marcou-o-mercado-de-biocombustiveis-no-brasil/",
+      "tag": "Etanol",
+      "data": "17/12/2026",
+      "titulo_en": "The Difference in Performance and Prices of Corn and Sugarcane Ethanol in the Semesters Shaped the Biofuels Market in Brazil"
+    },
+    {
+      "titulo": "Produção de biodiesel cresce em 2026, mas margens das usinas seguem pressionadas",
+      "fonte": "Canal Rural",
+      "url": "https://www.canalrural.com.br/economia/producao-de-biodiesel-cresce-em-2026-mas-margens-das-usinas-seguem-pressionadas/",
+      "tag": "Produção",
+      "data": "17/12/2026",
+      "titulo_en": "Biodiesel production to grow in 2026, but plant margins remain under pressure"
+    },
+    {
+      "titulo": "Déficit global de açúcar aumenta e etanol ganha força na entressafra",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/deficit-global-de-acucar-aumenta-e-etanol-ganha-forca-na-entressafra",
+      "tag": "Etanol",
+      "data": "17/12/2026",
+      "titulo_en": "Global sugar deficit widens, and ethanol gains momentum in the off-season"
     }
   ]
 }
