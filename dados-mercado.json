@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-17T17:02:54.992581",
+  "atualizado": "2026-12-18T16:48:21.531783",
   "semana": "14/12 – 20/12/2026",
   "nacional": {
     "paridade": 67.6,
@@ -13,9 +13,9 @@
     "semana_ref": "06/12 a 12/12/2026"
   },
   "brent": {
-    "valor": 87.58,
-    "variacao": 1.62,
-    "data": "17/12/2026",
+    "valor": 87.85,
+    "variacao": -2.02,
+    "data": "18/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -49,36 +49,36 @@
   ],
   "historico_brent": [
     {
-      "data": "27/10",
-      "valor": 115.32
+      "data": "28/10",
+      "valor": 114.88
     },
     {
-      "data": "04/11",
-      "valor": 94.62
+      "data": "05/11",
+      "valor": 98.29
     },
     {
-      "data": "11/11",
-      "valor": 92.76
+      "data": "12/11",
+      "valor": 95.82
     },
     {
-      "data": "18/11",
-      "valor": 91.95
+      "data": "19/11",
+      "valor": 91.98
     },
     {
-      "data": "25/11",
-      "valor": 94.61
+      "data": "27/11",
+      "valor": 95.44
     },
     {
-      "data": "03/12",
-      "valor": 92.94
+      "data": "04/12",
+      "valor": 91.63
     },
     {
-      "data": "10/12",
-      "valor": 90.18
+      "data": "11/12",
+      "valor": 84.77
     },
     {
-      "data": "17/12",
-      "valor": 87.58
+      "data": "18/12",
+      "valor": 87.85
     }
   ],
   "estados": [
@@ -273,16 +273,12 @@
     }
   ],
   "pln_diario": {
-    "data": "16/12/2026",
-    "valor_m3": 3183.0,
-    "valor_litro": 3.183,
-    "anterior_litro": 3.1805,
-    "variacao_dia": 0.08,
+    "data": "17/12/2026",
+    "valor_m3": 3182.0,
+    "valor_litro": 3.182,
+    "anterior_litro": 3.183,
+    "variacao_dia": -0.03,
     "historico": [
-      {
-        "data": "03/12/2026",
-        "valor_litro": 3.071
-      },
       {
         "data": "04/12/2026",
         "valor_litro": 3.08
@@ -318,6 +314,10 @@
       {
         "data": "16/12/2026",
         "valor_litro": 3.183
+      },
+      {
+        "data": "17/12/2026",
+        "valor_litro": 3.182
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -329,70 +329,12 @@
     "lido_em": "2026-12-17T17:02:11.266018"
   },
   "diagnostico_anp": {
-    "ed50": "download falhou (sintese-precos-n50.pdf): HTTP Error 404: Not Found",
-    "ed49": "ok, 18473 chars; sem preço: []; trecho Macapá: Macapá 6,29 | Macapá 5,67 | Macapá | Macapá 7,25 | Macapá 126,45 | Macapá | R$ 126,45",
-    "ed49_arquivo": "sintese-precos-49.pdf",
-    "periodo": "29/11/2026 a 05/12/2026",
-    "linhas_São Paulo": [
-      "São Paulo 6,38",
-      "São Paulo 4,25",
-      "São Paulo 7,22",
-      "São Paulo 121,56"
-    ],
-    "linhas_Belo Horizonte": [
-      "Belo Horizonte 6,51",
-      "Belo Horizonte 4,55",
-      "Belo Horizonte 6,91",
-      "Belo Horizonte | R$ 6,91"
-    ],
-    "linhas_Rio de Janeiro": [
-      "Rio de Janeiro 6,49",
-      "Rio de Janeiro 4,89",
-      "Rio de Janeiro 7,04",
-      "Rio de Janeiro 99,08"
-    ],
-    "linhas_Curitiba": [
-      "Curitiba 6,93",
-      "Curitiba | R$ 6,93",
-      "Curitiba 4,93",
-      "Curitiba | R$ 4,93"
-    ],
-    "linhas_Porto Alegre": [
-      "Porto Alegre 6,14",
-      "Porto Alegre | R$ 6,14",
-      "Porto Alegre 4,68",
-      "Porto Alegre"
-    ],
-    "linhas_Salvador": [
-      "Salvador 6,32",
-      "Salvador 4,60",
-      "Salvador 7,47",
-      "Salvador 126,11"
-    ],
-    "linhas_Goiânia": [
-      "Goiânia 6,68",
-      "Goiânia 4,42",
-      "Goiânia",
-      "Goiânia 6,92"
-    ],
-    "linhas_Brasília": [
-      "Brasília 6,40",
-      "Brasília 4,34",
-      "Brasília | R$ 4,34",
-      "Brasília 7,27"
-    ],
-    "linhas_Florianópolis": [
-      "Florianópolis 6,43",
-      "Florianópolis | R$ 6,43",
-      "Florianópolis 4,72",
-      "Florianópolis 7,39"
-    ],
-    "linhas_Recife": [
-      "Recife 6,70",
-      "Recife 4,60",
-      "Recife 6,87",
-      "Recife | R$ 6,87"
-    ]
+    "ed50": "download falhou (sintese-precos-n50.pdf): <urlopen error [Errno 101] Network is unreachable>",
+    "ed49": "download falhou (sintese-precos-n49.pdf): <urlopen error [Errno 101] Network is unreachable>",
+    "ed48": "download falhou (sintese-precos-n48.pdf): <urlopen error [Errno 101] Network is unreachable>",
+    "ed47": "download falhou (sintese-precos-n47.pdf): <urlopen error [Errno 101] Network is unreachable>",
+    "aviso": "nenhuma das edições 50..47 pôde ser lida",
+    "plano_b": "reaproveitado resultado da edição 49 (29/11/2026 a 05/12/2026)"
   },
   "diagnostico_pln": {
     "status": "ok"
@@ -415,44 +357,44 @@
       "titulo_en": "Renata Camargo Receives the 2026 CanaSauro Award"
     },
     {
-      "titulo": "E32 deu certo. É hora de renovar.",
-      "fonte": "UNICA",
-      "url": "https://unica.com.br/noticias/e32-deu-certo-e-hora-de-renovar/",
-      "tag": "Produção",
-      "data": "27/11/2026",
-      "titulo_en": "E32 worked. It's time to renew."
-    },
-    {
-      "titulo": "Da cana-de-açúcar ao pó de rocha: como o Brasil pode liderar a remoção de carbono",
+      "titulo": "Unidade Paulicéia encerra safra 2026/27 com moagem superior a 2,1 milhões de toneladas",
       "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/da-cana-de-acucar-ao-po-de-rocha-como-o-brasil-pode-liderar-a-remocao-de-carbono",
-      "tag": "RenovaBio",
-      "data": "17/12/2026",
-      "titulo_en": "From sugarcane to rock dust: How Brazil can lead the way in carbon removal"
+      "url": "https://www.novacana.com/noticias/unidade-pauliceia-encerra-safra-2026-27-com-moagem-superior-a-2-1-milhoes-de-toneladas",
+      "tag": "Produção",
+      "data": "18/12/2026",
+      "titulo_en": "Paulicéia unit ends the 2026/27 harvest with crushing exceeding 2.1 million tons"
     },
     {
-      "titulo": "Barril do petróleo deve seguir caro em 2027, alerta consultoria Gavekal",
+      "titulo": "Mesmo em queda nesta sexta, petróleo caminha para alta semanal de 5%",
       "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/barril-do-petroleo-deve-seguir-caro-em-2027-alerta-consultoria-gavekal",
+      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/mesmo-em-queda-nesta-sexta-petroleo-caminha-para-alta-semanal-de-5",
       "tag": "Brent",
-      "data": "17/12/2026",
-      "titulo_en": "Oil barrel prices expected to remain high in 2027, warns Gavekal consultancy"
+      "data": "18/12/2026",
+      "titulo_en": "Despite falling on Friday, oil is on track for a 5% weekly rise"
     },
     {
-      "titulo": "Aneel atende pedido de J&F e suspende prazos para aporte relacionado à usina Araucária II",
+      "titulo": "Mesmo com safra recorde, Brasil recorre a etanol importado para complementar oferta na entressafra",
       "fonte": "Eixos",
-      "url": "https://eixos.com.br/gas-natural/mercado-de-gas/aneel-atende-pedido-de-jf-e-suspende-prazos-para-aporte-relacionado-a-usina-araucaria-ii/",
-      "tag": "Produção",
-      "data": "17/12/2026",
-      "titulo_en": "Aneel grants J&F's request and suspends deadlines for the capital injection related to the Araucária II power plant"
+      "url": "https://eixos.com.br/combustiveis-e-bioenergia/mesmo-com-safra-recorde-brasil-recorre-a-etanol-importado-para-complementar-oferta-na-entressafra/",
+      "tag": "Etanol",
+      "data": "18/12/2026",
+      "titulo_en": "Despite a record harvest, Brazil turns to imported ethanol to supplement off-season supply"
     },
     {
-      "titulo": "Usinas São Domingos, Bandeirantes e Companhia Müller apostam na automação do campo",
+      "titulo": "Cláudia Tonielo toma posse no CEISE Br e coloca a aproximação entre indústrias e usinas na agenda.",
       "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/eventos/fenasucro-360/usinas-sao-domingos-bandeirantes-e-companhia-muller-apostam-na-automacao-do-campo/",
+      "url": "https://jornalcana.com.br/mercado/gente/claudia-tonielo-toma-posse-no-ceise-br-e-coloca-a-aproximacao-entre-industrias-e-usinas-na-agenda/",
       "tag": "Produção",
-      "data": "17/12/2026",
-      "titulo_en": "Usinas São Domingos, Bandeirantes and Companhia Müller are investing in field automation"
+      "data": "18/12/2026",
+      "titulo_en": "Cláudia Tonielo takes office at CEISE Br and puts the collaboration between industries and mills on the agenda."
+    },
+    {
+      "titulo": "[Retrospectiva 2026] As reportagens que marcaram o setor sucroenergético neste ano",
+      "fonte": "NovaCana",
+      "url": "https://www.novacana.com/noticias/retrospectiva-2026-as-reportagens-que-marcaram-o-setor-sucroenergetico-neste-ano",
+      "tag": "Etanol",
+      "data": "18/12/2026",
+      "titulo_en": "[2026 Retrospective] The stories that made headlines in the sugar-energy sector this year"
     },
     {
       "titulo": "A Diferença de Atuações e Preços do Etanol de Milho e de Cana nos Semestres Marcou o Mercado de Biocombustíveis no Brasi",
@@ -471,12 +413,12 @@
       "titulo_en": "Biodiesel production to grow in 2026, but plant margins remain under pressure"
     },
     {
-      "titulo": "Déficit global de açúcar aumenta e etanol ganha força na entressafra",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/deficit-global-de-acucar-aumenta-e-etanol-ganha-forca-na-entressafra",
-      "tag": "Etanol",
+      "titulo": "Barril do petróleo deve seguir caro em 2027, alerta consultoria Gavekal",
+      "fonte": "BiodieselBR",
+      "url": "https://www.biodieselbr.com/barril-do-petroleo-deve-seguir-caro-em-2027-alerta-consultoria-gavekal",
+      "tag": "Brent",
       "data": "17/12/2026",
-      "titulo_en": "Global sugar deficit widens, and ethanol gains momentum in the off-season"
+      "titulo_en": "Oil barrel prices expected to remain high in 2027, warns Gavekal consultancy"
     }
   ]
 }
