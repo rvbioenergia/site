@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-21T17:18:45.358269",
+  "atualizado": "2026-12-21T20:13:51.459468",
   "semana": "21/12 – 27/12/2026",
   "nacional": {
     "paridade": 67.6,
@@ -13,8 +13,8 @@
     "semana_ref": "06/12 a 12/12/2026"
   },
   "brent": {
-    "valor": 88.02,
-    "variacao": -2.22,
+    "valor": 88.58,
+    "variacao": -1.6,
     "data": "21/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
@@ -78,7 +78,7 @@
     },
     {
       "data": "21/12",
-      "valor": 88.02
+      "valor": 88.58
     }
   ],
   "estados": [
@@ -331,69 +331,12 @@
     "lido_em": "2026-12-21T17:18:11.118088"
   },
   "diagnostico_anp": {
-    "ed51": "ok, 18286 chars; sem preço: ['AP']; trecho Macapá: Macapá - | Macapá - | Macapá - | Macapá -",
-    "ed51_arquivo": "sintese-precos-51.pdf",
-    "periodo": "13/12/2026 a 19/12/2026",
-    "linhas_São Paulo": [
-      "São Paulo 6,38",
-      "São Paulo 4,29",
-      "São Paulo 7,13",
-      "São Paulo 121,13"
-    ],
-    "linhas_Belo Horizonte": [
-      "Belo Horizonte 6,49",
-      "Belo Horizonte 4,48",
-      "Belo Horizonte 6,87",
-      "Belo Horizonte 113,55"
-    ],
-    "linhas_Rio de Janeiro": [
-      "Rio de Janeiro 6,52",
-      "Rio de Janeiro 4,94",
-      "Rio de Janeiro 7,10",
-      "Rio de Janeiro 100,28"
-    ],
-    "linhas_Curitiba": [
-      "Curitiba 6,93",
-      "Curitiba 4,92",
-      "Curitiba 7,15",
-      "Curitiba 111,87"
-    ],
-    "linhas_Porto Alegre": [
-      "Porto Alegre 6,24",
-      "Porto Alegre 4,82",
-      "Porto Alegre",
-      "Porto Alegre 6,83"
-    ],
-    "linhas_Salvador": [
-      "Salvador 6,34",
-      "Salvador 4,76",
-      "Salvador | R$ 4,76",
-      "Salvador 6,89"
-    ],
-    "linhas_Goiânia": [
-      "Goiânia 6,58",
-      "Goiânia | R$ 6,58",
-      "Goiânia 4,47",
-      "Goiânia 6,79"
-    ],
-    "linhas_Brasília": [
-      "Brasília 6,50",
-      "Brasília | R$ 6,50",
-      "Brasília 4,46",
-      "Brasília | R$ 4,46"
-    ],
-    "linhas_Florianópolis": [
-      "Florianópolis 6,51",
-      "Florianópolis 4,81",
-      "Florianópolis 7,35",
-      "Florianópolis | R$ 7,35"
-    ],
-    "linhas_Recife": [
-      "Recife 6,73",
-      "Recife | R$ 6,73",
-      "Recife 4,91",
-      "Recife | R$ 4,91"
-    ]
+    "ed51": "download falhou (sintese-precos-n51.pdf): <urlopen error [Errno 101] Network is unreachable>",
+    "ed50": "download falhou (sintese-precos-n50.pdf): <urlopen error [Errno 101] Network is unreachable>",
+    "ed49": "download falhou (sintese-precos-n49.pdf): <urlopen error [Errno 101] Network is unreachable>",
+    "ed48": "download falhou (sintese-precos-n48.pdf): <urlopen error [Errno 101] Network is unreachable>",
+    "aviso": "nenhuma das edições 51..48 pôde ser lida",
+    "plano_b": "reaproveitado resultado da edição 51 (13/12/2026 a 19/12/2026)"
   },
   "diagnostico_pln": {
     "status": "ok"
