@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-22T17:50:03.833994",
+  "atualizado": "2026-12-23T17:42:43.097366",
   "semana": "21/12 – 27/12/2026",
   "nacional": {
     "paridade": 67.6,
@@ -13,9 +13,9 @@
     "semana_ref": "06/12 a 12/12/2026"
   },
   "brent": {
-    "valor": 91.23,
-    "variacao": 0.68,
-    "data": "22/12/2026",
+    "valor": 88.66,
+    "variacao": -5.58,
+    "data": "23/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -49,36 +49,36 @@
   ],
   "historico_brent": [
     {
-      "data": "02/11",
-      "valor": 104.77
+      "data": "03/11",
+      "valor": 103.6
     },
     {
-      "data": "09/11",
-      "valor": 92.57
+      "data": "10/11",
+      "valor": 91.49
     },
     {
-      "data": "16/11",
-      "valor": 92.44
+      "data": "17/11",
+      "valor": 93.14
     },
     {
-      "data": "23/11",
-      "valor": 89.37
+      "data": "24/11",
+      "valor": 91.4
     },
     {
-      "data": "01/12",
-      "valor": 94.79
+      "data": "02/12",
+      "valor": 95.33
     },
     {
-      "data": "08/12",
-      "valor": 90.75
+      "data": "09/12",
+      "valor": 89.7
     },
     {
-      "data": "15/12",
-      "valor": 83.17
+      "data": "16/12",
+      "valor": 86.18
     },
     {
-      "data": "22/12",
-      "valor": 91.23
+      "data": "23/12",
+      "valor": 88.66
     }
   ],
   "estados": [
@@ -273,16 +273,12 @@
     }
   ],
   "pln_diario": {
-    "data": "21/12/2026",
-    "valor_m3": 3219.5,
-    "valor_litro": 3.2195,
-    "anterior_litro": 3.187,
-    "variacao_dia": 1.02,
+    "data": "22/12/2026",
+    "valor_m3": 3223.5,
+    "valor_litro": 3.2235,
+    "anterior_litro": 3.2195,
+    "variacao_dia": 0.12,
     "historico": [
-      {
-        "data": "08/12/2026",
-        "valor_litro": 3.073
-      },
       {
         "data": "09/12/2026",
         "valor_litro": 3.0705
@@ -318,6 +314,10 @@
       {
         "data": "21/12/2026",
         "valor_litro": 3.2195
+      },
+      {
+        "data": "22/12/2026",
+        "valor_litro": 3.2235
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -328,7 +328,7 @@
     "sem_preco": [
       "AP"
     ],
-    "lido_em": "2026-12-22T17:49:31.637540"
+    "lido_em": "2026-12-23T17:42:14.683549"
   },
   "diagnostico_anp": {
     "ed51": "ok, 18286 chars; sem preço: ['AP']; trecho Macapá: Macapá - | Macapá - | Macapá - | Macapá -",
@@ -416,52 +416,52 @@
       "titulo_en": "Renata Camargo Receives the 2026 CanaSauro Award"
     },
     {
-      "titulo": "CZPE aprova projeto de amônia renovável de R$ 5,5 bi e autoriza data center no Ceará, além de e-metanol no Maranhão",
+      "titulo": "Distribuidoras aposentaram 97% da meta de CBIOs para 2026",
       "fonte": "Eixos",
-      "url": "https://eixos.com.br/transicao-energetica/czpe-aprova-projeto-de-amonia-renovavel-de-r-55-bi-e-autoriza-data-center-no-ceara-alem-de-e-metanol-no-maranhao/",
-      "tag": "Etanol",
-      "data": "22/12/2026",
-      "titulo_en": "CZPE approves R$ 5.5 billion renewable ammonia project and authorizes a data center in Ceará, as well as e-methanol in Maranhão"
+      "url": "https://eixos.com.br/combustiveis-e-bioenergia/biocombustiveis/distribuidoras-aposentaram-97-da-meta-de-cbios-para-2026/",
+      "tag": "RenovaBio",
+      "data": "23/12/2026",
+      "titulo_en": "Distributors have retired 97% of the 2026 CBIO target"
     },
     {
-      "titulo": "JornalCana lança série de documentários sobre a história do setor",
+      "titulo": "Pesquisa identifica estratégias para tornar o etanol de cana menos intensivo em carbono",
       "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/mercado/usinas/jornalcana-lanca-serie-de-documentarios-sobre-a-historia-do-setor/",
-      "tag": "Produção",
-      "data": "22/12/2026",
-      "titulo_en": "JornalCana launches a series of documentaries on the history of the industry"
+      "url": "https://jornalcana.com.br/mercado/pesquisa-identifica-estrategias-para-tornar-o-etanol-de-cana-menos-intensivo-em-carbono/",
+      "tag": "Etanol",
+      "data": "23/12/2026",
+      "titulo_en": "Research identifies strategies to make sugarcane ethanol less carbon-intensive"
     },
     {
-      "titulo": "Abegás Comemora Crescimento de 3,6% na Rede de Gás Canalizado no Brasil em 2026 e Prevê que Expansão Continuará nos Próx",
+      "titulo": "Anp Divulga Plano de Gestão com Metas e Compromissos para 2027",
       "fonte": "Petronotícias",
-      "url": "https://petronoticias.com.br/abegas-comemora-crescimento-de-36-na-rede-de-gas-canalizado-no-brasil-em-2026-e-preve-que-expansao-continuara-nos-proximos-anos/",
-      "tag": "Brent",
-      "data": "22/12/2026",
-      "titulo_en": "Abegás Celebrates 3.6% Growth in Brazil's Piped Gas Network in 2026 and Predicts Continued Expansion in the Coming Years"
-    },
-    {
-      "titulo": "ANP publica plano de gestão para 2027 com metas para combustíveis e transição energética",
-      "fonte": "Canal Rural",
-      "url": "https://www.canalrural.com.br/politica/anp-publica-plano-de-gestao-para-2027-com-metas-para-combustiveis-e-transicao-energetica/",
+      "url": "https://petronoticias.com.br/anp-divulga-plano-de-gestao-com-metas-e-compromissos-para-2027/",
       "tag": "ANP",
-      "data": "22/12/2026",
-      "titulo_en": "ANP publishes management plan for 2027 with targets for fuels and energy transition"
+      "data": "23/12/2026",
+      "titulo_en": "ANP Releases Management Plan with Targets and Commitments for 2027"
     },
     {
-      "titulo": "Usina Lins: Workshop de Planejamento e Custos amplia alinhamento das lideranças sobre gestão e resultados",
-      "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/mercado/empresas/usina-lins-workshop-de-planejamento-e-custos-amplia-alinhamento-das-liderancas-sobre-gestao-e-resultados/",
-      "tag": "Produção",
-      "data": "22/12/2026",
-      "titulo_en": "Lins Mill: Planning and Cost Workshop enhances alignment among leaders on management and results"
-    },
-    {
-      "titulo": "ANP propõe regulamentação para etanol marítimo",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/combustiveis-e-bioenergia/biocombustiveis/anp-propoe-regulamentacao-para-etanol-maritimo/",
+      "titulo": "Inpasa inicia operação de biorrefinaria de etanol de milho e sorgo em Goiás",
+      "fonte": "Canal Rural",
+      "url": "https://www.canalrural.com.br/economia/inpasa-inicia-operacao-de-biorrefinaria-de-etanol-de-milho-e-sorgo-em-goias/",
       "tag": "Etanol",
-      "data": "21/12/2026",
-      "titulo_en": "ANP proposes regulations for marine ethanol"
+      "data": "23/12/2026",
+      "titulo_en": "Inpasa launches corn and sorghum ethanol biorefinery operation in Goiás"
+    },
+    {
+      "titulo": "O petróleo é do Brasil. E o Brasil precisa ser pensado por inteiro",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/petroleo-e-gas/o-petroleo-e-do-brasil-e-o-brasil-precisa-ser-pensado-por-inteiro/",
+      "tag": "Brent",
+      "data": "23/12/2026",
+      "titulo_en": "The oil belongs to Brazil. And Brazil needs to be considered as a whole."
+    },
+    {
+      "titulo": "Safra açucareira chega ao fim na Argentina, mas produção de destilarias de etanol continua",
+      "fonte": "JornalCana",
+      "url": "https://jornalcana.com.br/mercado/safra-acucareira-chega-ao-fim-na-argentina-mas-producao-de-destilarias-de-etanol-continua/",
+      "tag": "Etanol",
+      "data": "23/12/2026",
+      "titulo_en": "The sugar harvest comes to an end in Argentina, but ethanol distillery production continues"
     },
     {
       "titulo": "Unidade Paulicéia encerra safra 2026/27 com moagem superior a 2,1 milhões de toneladas",
