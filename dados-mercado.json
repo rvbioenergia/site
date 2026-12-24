@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-23T17:42:43.097366",
+  "atualizado": "2026-12-24T17:30:59.400851",
   "semana": "21/12 – 27/12/2026",
   "nacional": {
     "paridade": 67.6,
@@ -13,23 +13,19 @@
     "semana_ref": "06/12 a 12/12/2026"
   },
   "brent": {
-    "valor": 88.66,
-    "variacao": -5.58,
-    "data": "23/12/2026",
+    "valor": 88.27,
+    "variacao": -2.63,
+    "data": "24/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
-    "hidratado": 3.0622,
-    "hidratado_anterior": 2.9873,
-    "anidro": 3.5904,
-    "anidro_anterior": 3.5068,
-    "semana_fim": "18/12/2026"
+    "hidratado": 3.1175,
+    "hidratado_anterior": 3.0622,
+    "anidro": 3.5685,
+    "anidro_anterior": 3.5904,
+    "semana_fim": "23/12/2026"
   },
   "historico_hidratado": [
-    {
-      "data": "19/11",
-      "valor": 2.9806
-    },
     {
       "data": "27/11",
       "valor": 2.9742
@@ -45,40 +41,44 @@
     {
       "data": "18/12",
       "valor": 3.0622
+    },
+    {
+      "data": "23/12",
+      "valor": 3.1175
     }
   ],
   "historico_brent": [
     {
-      "data": "03/11",
-      "valor": 103.6
+      "data": "04/11",
+      "valor": 94.62
     },
     {
-      "data": "10/11",
-      "valor": 91.49
+      "data": "11/11",
+      "valor": 92.76
     },
     {
-      "data": "17/11",
-      "valor": 93.14
+      "data": "18/11",
+      "valor": 91.95
     },
     {
-      "data": "24/11",
-      "valor": 91.4
+      "data": "25/11",
+      "valor": 94.61
     },
     {
-      "data": "02/12",
-      "valor": 95.33
+      "data": "03/12",
+      "valor": 92.94
     },
     {
-      "data": "09/12",
-      "valor": 89.7
+      "data": "10/12",
+      "valor": 90.18
     },
     {
-      "data": "16/12",
-      "valor": 86.18
+      "data": "17/12",
+      "valor": 89.66
     },
     {
-      "data": "23/12",
-      "valor": 88.66
+      "data": "24/12",
+      "valor": 88.27
     }
   ],
   "estados": [
@@ -273,16 +273,12 @@
     }
   ],
   "pln_diario": {
-    "data": "22/12/2026",
-    "valor_m3": 3223.5,
-    "valor_litro": 3.2235,
-    "anterior_litro": 3.2195,
-    "variacao_dia": 0.12,
+    "data": "23/12/2026",
+    "valor_m3": 3244.0,
+    "valor_litro": 3.244,
+    "anterior_litro": 3.2235,
+    "variacao_dia": 0.64,
     "historico": [
-      {
-        "data": "09/12/2026",
-        "valor_litro": 3.0705
-      },
       {
         "data": "10/12/2026",
         "valor_litro": 3.107
@@ -318,6 +314,10 @@
       {
         "data": "22/12/2026",
         "valor_litro": 3.2235
+      },
+      {
+        "data": "23/12/2026",
+        "valor_litro": 3.244
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -328,7 +328,7 @@
     "sem_preco": [
       "AP"
     ],
-    "lido_em": "2026-12-23T17:42:14.683549"
+    "lido_em": "2026-12-24T17:30:33.875795"
   },
   "diagnostico_anp": {
     "ed51": "ok, 18286 chars; sem preço: ['AP']; trecho Macapá: Macapá - | Macapá - | Macapá - | Macapá -",
@@ -408,12 +408,12 @@
       "titulo_en": "Brazilian ethanol gains IMO recognition for fueling ships"
     },
     {
-      "titulo": "Renata Camargo recebe Prêmio CanaSauro 2026",
-      "fonte": "UNICA",
-      "url": "https://unica.com.br/noticias/renata-camargo-recebe-premio-canasauro-2026/",
-      "tag": "Produção",
-      "data": "03/12/2026",
-      "titulo_en": "Renata Camargo Receives the 2026 CanaSauro Award"
+      "titulo": "Anp Delimita Áreas de Interesse Exploratório da União em Nove Bacias Sedimentares",
+      "fonte": "Petronotícias",
+      "url": "https://petronoticias.com.br/anp-delimita-areas-de-interesse-exploratorio-da-uniao-em-nove-bacias-sedimentares/",
+      "tag": "ANP",
+      "data": "24/12/2026",
+      "titulo_en": "ANP Delineates Federal Areas of Exploratory Interest in Nine Sedimentary Basins"
     },
     {
       "titulo": "Distribuidoras aposentaram 97% da meta de CBIOs para 2026",
@@ -432,20 +432,20 @@
       "titulo_en": "Research identifies strategies to make sugarcane ethanol less carbon-intensive"
     },
     {
-      "titulo": "Anp Divulga Plano de Gestão com Metas e Compromissos para 2027",
-      "fonte": "Petronotícias",
-      "url": "https://petronoticias.com.br/anp-divulga-plano-de-gestao-com-metas-e-compromissos-para-2027/",
-      "tag": "ANP",
-      "data": "23/12/2026",
-      "titulo_en": "ANP Releases Management Plan with Targets and Commitments for 2027"
-    },
-    {
       "titulo": "Inpasa inicia operação de biorrefinaria de etanol de milho e sorgo em Goiás",
       "fonte": "Canal Rural",
       "url": "https://www.canalrural.com.br/economia/inpasa-inicia-operacao-de-biorrefinaria-de-etanol-de-milho-e-sorgo-em-goias/",
       "tag": "Etanol",
       "data": "23/12/2026",
       "titulo_en": "Inpasa launches corn and sorghum ethanol biorefinery operation in Goiás"
+    },
+    {
+      "titulo": "Anp Divulga Plano de Gestão com Metas e Compromissos para 2027",
+      "fonte": "Petronotícias",
+      "url": "https://petronoticias.com.br/anp-divulga-plano-de-gestao-com-metas-e-compromissos-para-2027/",
+      "tag": "ANP",
+      "data": "23/12/2026",
+      "titulo_en": "ANP Releases Management Plan with Targets and Commitments for 2027"
     },
     {
       "titulo": "O petróleo é do Brasil. E o Brasil precisa ser pensado por inteiro",
