@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-24T17:30:59.400851",
+  "atualizado": "2026-12-25T17:28:42.322797",
   "semana": "21/12 – 27/12/2026",
   "nacional": {
     "paridade": 67.6,
@@ -13,8 +13,8 @@
     "semana_ref": "06/12 a 12/12/2026"
   },
   "brent": {
-    "valor": 88.27,
-    "variacao": -2.63,
+    "valor": 90.8,
+    "variacao": 0.17,
     "data": "24/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
@@ -78,7 +78,7 @@
     },
     {
       "data": "24/12",
-      "valor": 88.27
+      "valor": 90.8
     }
   ],
   "estados": [
@@ -328,7 +328,7 @@
     "sem_preco": [
       "AP"
     ],
-    "lido_em": "2026-12-24T17:30:33.875795"
+    "lido_em": "2026-12-25T17:28:25.351115"
   },
   "diagnostico_anp": {
     "ed51": "ok, 18286 chars; sem preço: ['AP']; trecho Macapá: Macapá - | Macapá - | Macapá - | Macapá -",
@@ -400,12 +400,12 @@
   },
   "noticias": [
     {
-      "titulo": "Etanol brasileiro obtém reconhecimento da IMO para abastecer navios",
-      "fonte": "UNICA",
-      "url": "https://unica.com.br/noticias/etanol-brasileiro-obtem-reconhecimento-da-imo-para-abastecer-navios/",
-      "tag": "Etanol",
-      "data": "04/12/2026",
-      "titulo_en": "Brazilian ethanol gains IMO recognition for fueling ships"
+      "titulo": "MT fecha 2026 com recordes na produção de soja e salto na demanda da indústria de biodiesel",
+      "fonte": "Canal Rural",
+      "url": "https://www.canalrural.com.br/agricultura/soja/mt-fecha-2026-com-recordes-na-producao-de-soja-e-salto-na-demanda-da-industria-de-biodiesel/",
+      "tag": "Produção",
+      "data": "25/12/2026",
+      "titulo_en": "Mato Grosso ends 2026 with record soybean production and a surge in demand from the biodiesel industry"
     },
     {
       "titulo": "Anp Delimita Áreas de Interesse Exploratório da União em Nove Bacias Sedimentares",
@@ -464,20 +464,20 @@
       "titulo_en": "The sugar harvest comes to an end in Argentina, but ethanol distillery production continues"
     },
     {
-      "titulo": "Unidade Paulicéia encerra safra 2026/27 com moagem superior a 2,1 milhões de toneladas",
-      "fonte": "NovaCana",
-      "url": "https://www.novacana.com/noticias/unidade-pauliceia-encerra-safra-2026-27-com-moagem-superior-a-2-1-milhoes-de-toneladas",
-      "tag": "Produção",
-      "data": "18/12/2026",
-      "titulo_en": "Paulicéia unit ends the 2026/27 harvest with crushing exceeding 2.1 million tons"
+      "titulo": "A Inpasa Inaugurou Hoje a Sua Nona Biorrefinaria de Etanol de Grãos da Companhia no Brasil, na Cidade de Rio Verde, em G",
+      "fonte": "Petronotícias",
+      "url": "https://petronoticias.com.br/a-inpasa-inaugurou-hoje-a-sua-nona-biorrefinaria-de-etanol-de-graos-da-companhia-no-brasil-na-cidade-de-rio-verde-em-goias/",
+      "tag": "Etanol",
+      "data": "23/12/2026",
+      "titulo_en": "Inpasa Today Inaugurated Its Ninth Grain Ethanol Biorefinery in Brazil, in the City of Rio Verde, in Goiás"
     },
     {
-      "titulo": "Mesmo em queda nesta sexta, petróleo caminha para alta semanal de 5%",
-      "fonte": "BiodieselBR",
-      "url": "https://www.biodieselbr.com/noticias/biocombustivel/negocio/mesmo-em-queda-nesta-sexta-petroleo-caminha-para-alta-semanal-de-5",
+      "titulo": "Petróleo recua em sessão de ajuste e após alinhamento em reunião entre EUA e Israel",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/petroleo-e-gas/petroleo-recua-em-sessao-de-ajuste-e-apos-alinhamento-em-reuniao-entre-eua-e-israel/",
       "tag": "Brent",
-      "data": "18/12/2026",
-      "titulo_en": "Despite falling on Friday, oil is on track for a 5% weekly rise"
+      "data": "23/12/2026",
+      "titulo_en": "Oil prices fall in a session of adjustment and following alignment at a meeting between the U.S. and Israel"
     }
   ]
 }
