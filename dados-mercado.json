@@ -1,6 +1,6 @@
 {
-  "atualizado": "2026-12-25T17:28:42.322797",
-  "semana": "21/12 – 27/12/2026",
+  "atualizado": "2026-12-28T17:19:44.967841",
+  "semana": "28/12 – 03/01/2027",
   "nacional": {
     "paridade": 67.6,
     "etanol_medio": 4.37,
@@ -13,9 +13,9 @@
     "semana_ref": "06/12 a 12/12/2026"
   },
   "brent": {
-    "valor": 90.8,
-    "variacao": 0.17,
-    "data": "24/12/2026",
+    "valor": 87.54,
+    "variacao": -3.59,
+    "data": "28/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
   "etanol_paulinia": {
@@ -49,36 +49,36 @@
   ],
   "historico_brent": [
     {
-      "data": "04/11",
-      "valor": 94.62
+      "data": "05/11",
+      "valor": 98.29
     },
     {
-      "data": "11/11",
-      "valor": 92.76
+      "data": "12/11",
+      "valor": 95.82
     },
     {
-      "data": "18/11",
-      "valor": 91.95
+      "data": "19/11",
+      "valor": 91.98
     },
     {
-      "data": "25/11",
-      "valor": 94.61
+      "data": "27/11",
+      "valor": 95.44
     },
     {
-      "data": "03/12",
-      "valor": 92.94
+      "data": "04/12",
+      "valor": 91.63
     },
     {
-      "data": "10/12",
-      "valor": 90.18
+      "data": "11/12",
+      "valor": 84.77
     },
     {
-      "data": "17/12",
-      "valor": 89.66
+      "data": "18/12",
+      "valor": 90.02
     },
     {
-      "data": "24/12",
-      "valor": 90.8
+      "data": "28/12",
+      "valor": 87.54
     }
   ],
   "estados": [
@@ -328,9 +328,10 @@
     "sem_preco": [
       "AP"
     ],
-    "lido_em": "2026-12-25T17:28:25.351115"
+    "lido_em": "2026-12-28T17:19:30.998628"
   },
   "diagnostico_anp": {
+    "ed52": "download falhou (sintese-precos-n52.pdf): HTTP Error 404: Not Found",
     "ed51": "ok, 18286 chars; sem preço: ['AP']; trecho Macapá: Macapá - | Macapá - | Macapá - | Macapá -",
     "ed51_arquivo": "sintese-precos-51.pdf",
     "periodo": "13/12/2026 a 19/12/2026",
@@ -400,6 +401,14 @@
   },
   "noticias": [
     {
+      "titulo": "ANP reduz ações de campo em E&P e amplia fiscalizações remotas para 2027",
+      "fonte": "Canal Rural",
+      "url": "https://www.canalrural.com.br/politica/anp-reduz-acoes-de-campo-em-ep-e-amplia-fiscalizacoes-remotas-para-2027/",
+      "tag": "ANP",
+      "data": "28/12/2026",
+      "titulo_en": "ANP reduces field operations in E&P and expands remote inspections through 2027"
+    },
+    {
       "titulo": "MT fecha 2026 com recordes na produção de soja e salto na demanda da indústria de biodiesel",
       "fonte": "Canal Rural",
       "url": "https://www.canalrural.com.br/agricultura/soja/mt-fecha-2026-com-recordes-na-producao-de-soja-e-salto-na-demanda-da-industria-de-biodiesel/",
@@ -432,14 +441,6 @@
       "titulo_en": "Research identifies strategies to make sugarcane ethanol less carbon-intensive"
     },
     {
-      "titulo": "Inpasa inicia operação de biorrefinaria de etanol de milho e sorgo em Goiás",
-      "fonte": "Canal Rural",
-      "url": "https://www.canalrural.com.br/economia/inpasa-inicia-operacao-de-biorrefinaria-de-etanol-de-milho-e-sorgo-em-goias/",
-      "tag": "Etanol",
-      "data": "23/12/2026",
-      "titulo_en": "Inpasa launches corn and sorghum ethanol biorefinery operation in Goiás"
-    },
-    {
       "titulo": "Anp Divulga Plano de Gestão com Metas e Compromissos para 2027",
       "fonte": "Petronotícias",
       "url": "https://petronoticias.com.br/anp-divulga-plano-de-gestao-com-metas-e-compromissos-para-2027/",
@@ -464,20 +465,20 @@
       "titulo_en": "The sugar harvest comes to an end in Argentina, but ethanol distillery production continues"
     },
     {
+      "titulo": "Inpasa inicia operação de biorrefinaria de etanol de milho e sorgo em Goiás",
+      "fonte": "Canal Rural",
+      "url": "https://www.canalrural.com.br/economia/inpasa-inicia-operacao-de-biorrefinaria-de-etanol-de-milho-e-sorgo-em-goias/",
+      "tag": "Etanol",
+      "data": "23/12/2026",
+      "titulo_en": "Inpasa launches corn and sorghum ethanol biorefinery operation in Goiás"
+    },
+    {
       "titulo": "A Inpasa Inaugurou Hoje a Sua Nona Biorrefinaria de Etanol de Grãos da Companhia no Brasil, na Cidade de Rio Verde, em G",
       "fonte": "Petronotícias",
       "url": "https://petronoticias.com.br/a-inpasa-inaugurou-hoje-a-sua-nona-biorrefinaria-de-etanol-de-graos-da-companhia-no-brasil-na-cidade-de-rio-verde-em-goias/",
       "tag": "Etanol",
       "data": "23/12/2026",
       "titulo_en": "Inpasa Today Inaugurated Its Ninth Grain Ethanol Biorefinery in Brazil, in the City of Rio Verde, in Goiás"
-    },
-    {
-      "titulo": "Petróleo recua em sessão de ajuste e após alinhamento em reunião entre EUA e Israel",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/petroleo-e-gas/petroleo-recua-em-sessao-de-ajuste-e-apos-alinhamento-em-reuniao-entre-eua-e-israel/",
-      "tag": "Brent",
-      "data": "23/12/2026",
-      "titulo_en": "Oil prices fall in a session of adjustment and following alignment at a meeting between the U.S. and Israel"
     }
   ]
 }
