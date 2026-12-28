@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-28T17:19:44.967841",
+  "atualizado": "2026-12-28T21:19:28.933804",
   "semana": "28/12 – 03/01/2027",
   "nacional": {
     "paridade": 67.6,
@@ -13,8 +13,8 @@
     "semana_ref": "06/12 a 12/12/2026"
   },
   "brent": {
-    "valor": 87.54,
-    "variacao": -3.59,
+    "valor": 88.15,
+    "variacao": -2.92,
     "data": "28/12/2026",
     "fonte": "Yahoo Finance (ICE Brent)"
   },
@@ -78,7 +78,7 @@
     },
     {
       "data": "28/12",
-      "valor": 87.54
+      "valor": 88.15
     }
   ],
   "estados": [
@@ -328,7 +328,7 @@
     "sem_preco": [
       "AP"
     ],
-    "lido_em": "2026-12-28T17:19:30.998628"
+    "lido_em": "2026-12-28T21:19:12.587530"
   },
   "diagnostico_anp": {
     "ed52": "download falhou (sintese-precos-n52.pdf): HTTP Error 404: Not Found",
@@ -409,6 +409,22 @@
       "titulo_en": "ANP reduces field operations in E&P and expands remote inspections through 2027"
     },
     {
+      "titulo": "ANP planeja aumentar fiscalização do abastecimento em 2027",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/combustiveis-e-bioenergia/anp-planeja-aumentar-fiscalizacao-do-abastecimento-em-2027/",
+      "tag": "ANP",
+      "data": "28/12/2026",
+      "titulo_en": "ANP plans to increase oversight of fuel supply in 2027"
+    },
+    {
+      "titulo": "Petróleo fecha em queda com foco em estoques e baixa liquidez",
+      "fonte": "Canal Rural",
+      "url": "https://www.canalrural.com.br/economia/petroleo-fecha-em-queda-com-foco-em-estoques-e-baixa-liquidez/",
+      "tag": "Brent",
+      "data": "28/12/2026",
+      "titulo_en": "Oil closes down amid focus on inventories and low liquidity"
+    },
+    {
       "titulo": "MT fecha 2026 com recordes na produção de soja e salto na demanda da indústria de biodiesel",
       "fonte": "Canal Rural",
       "url": "https://www.canalrural.com.br/agricultura/soja/mt-fecha-2026-com-recordes-na-producao-de-soja-e-salto-na-demanda-da-industria-de-biodiesel/",
@@ -425,20 +441,20 @@
       "titulo_en": "ANP Delineates Federal Areas of Exploratory Interest in Nine Sedimentary Basins"
     },
     {
-      "titulo": "Distribuidoras aposentaram 97% da meta de CBIOs para 2026",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/combustiveis-e-bioenergia/biocombustiveis/distribuidoras-aposentaram-97-da-meta-de-cbios-para-2026/",
-      "tag": "RenovaBio",
-      "data": "23/12/2026",
-      "titulo_en": "Distributors have retired 97% of the 2026 CBIO target"
-    },
-    {
       "titulo": "Pesquisa identifica estratégias para tornar o etanol de cana menos intensivo em carbono",
       "fonte": "JornalCana",
       "url": "https://jornalcana.com.br/mercado/pesquisa-identifica-estrategias-para-tornar-o-etanol-de-cana-menos-intensivo-em-carbono/",
       "tag": "Etanol",
       "data": "23/12/2026",
       "titulo_en": "Research identifies strategies to make sugarcane ethanol less carbon-intensive"
+    },
+    {
+      "titulo": "Distribuidoras aposentaram 97% da meta de CBIOs para 2026",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/combustiveis-e-bioenergia/biocombustiveis/distribuidoras-aposentaram-97-da-meta-de-cbios-para-2026/",
+      "tag": "RenovaBio",
+      "data": "23/12/2026",
+      "titulo_en": "Distributors have retired 97% of the 2026 CBIO target"
     },
     {
       "titulo": "Anp Divulga Plano de Gestão com Metas e Compromissos para 2027",
@@ -449,14 +465,6 @@
       "titulo_en": "ANP Releases Management Plan with Targets and Commitments for 2027"
     },
     {
-      "titulo": "O petróleo é do Brasil. E o Brasil precisa ser pensado por inteiro",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/petroleo-e-gas/o-petroleo-e-do-brasil-e-o-brasil-precisa-ser-pensado-por-inteiro/",
-      "tag": "Brent",
-      "data": "23/12/2026",
-      "titulo_en": "The oil belongs to Brazil. And Brazil needs to be considered as a whole."
-    },
-    {
       "titulo": "Safra açucareira chega ao fim na Argentina, mas produção de destilarias de etanol continua",
       "fonte": "JornalCana",
       "url": "https://jornalcana.com.br/mercado/safra-acucareira-chega-ao-fim-na-argentina-mas-producao-de-destilarias-de-etanol-continua/",
@@ -465,20 +473,12 @@
       "titulo_en": "The sugar harvest comes to an end in Argentina, but ethanol distillery production continues"
     },
     {
-      "titulo": "Inpasa inicia operação de biorrefinaria de etanol de milho e sorgo em Goiás",
-      "fonte": "Canal Rural",
-      "url": "https://www.canalrural.com.br/economia/inpasa-inicia-operacao-de-biorrefinaria-de-etanol-de-milho-e-sorgo-em-goias/",
-      "tag": "Etanol",
+      "titulo": "O petróleo é do Brasil. E o Brasil precisa ser pensado por inteiro",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/petroleo-e-gas/o-petroleo-e-do-brasil-e-o-brasil-precisa-ser-pensado-por-inteiro/",
+      "tag": "Brent",
       "data": "23/12/2026",
-      "titulo_en": "Inpasa launches corn and sorghum ethanol biorefinery operation in Goiás"
-    },
-    {
-      "titulo": "A Inpasa Inaugurou Hoje a Sua Nona Biorrefinaria de Etanol de Grãos da Companhia no Brasil, na Cidade de Rio Verde, em G",
-      "fonte": "Petronotícias",
-      "url": "https://petronoticias.com.br/a-inpasa-inaugurou-hoje-a-sua-nona-biorrefinaria-de-etanol-de-graos-da-companhia-no-brasil-na-cidade-de-rio-verde-em-goias/",
-      "tag": "Etanol",
-      "data": "23/12/2026",
-      "titulo_en": "Inpasa Today Inaugurated Its Ninth Grain Ethanol Biorefinery in Brazil, in the City of Rio Verde, in Goiás"
+      "titulo_en": "The oil belongs to Brazil. And Brazil needs to be considered as a whole."
     }
   ]
 }
