@@ -1,12 +1,12 @@
 {
-  "atualizado": "2026-12-29T18:29:40.280135",
+  "atualizado": "2026-12-30T18:14:19.863961",
   "semana": "28/12 – 03/01/2027",
   "nacional": {
-    "paridade": 71.7,
-    "etanol_medio": 4.73,
-    "gasolina_media": 6.6,
+    "paridade": 72.2,
+    "etanol_medio": 4.76,
+    "gasolina_media": 6.59,
     "municipios_vantajosos": 9,
-    "municipios_pesquisados": 26,
+    "municipios_pesquisados": 27,
     "base": "capitais",
     "fonte": "ANP · preços médios semanais nas capitais",
     "fonte_en": "ANP · weekly average prices in state capitals"
@@ -48,36 +48,36 @@
   ],
   "historico_brent": [
     {
-      "data": "06/11",
-      "valor": 98.32
-    },
-    {
-      "data": "13/11",
-      "valor": 95.84
-    },
-    {
-      "data": "20/11",
+      "data": "09/11",
       "valor": 92.57
     },
     {
-      "data": "30/11",
-      "valor": 95.66
+      "data": "16/11",
+      "valor": 92.44
     },
     {
-      "data": "07/12",
-      "valor": 89.89
+      "data": "23/11",
+      "valor": 89.37
     },
     {
-      "data": "14/12",
-      "valor": 84.78
+      "data": "01/12",
+      "valor": 94.79
     },
     {
-      "data": "21/12",
-      "valor": 90.61
+      "data": "08/12",
+      "valor": 90.75
     },
     {
-      "data": "29/12",
-      "valor": 87.45
+      "data": "15/12",
+      "valor": 83.17
+    },
+    {
+      "data": "22/12",
+      "valor": 93.9
+    },
+    {
+      "data": "30/12",
+      "valor": 84.94
     }
   ],
   "estados": [
@@ -92,6 +92,12 @@
       "nome": "Alagoas",
       "etanol": 4.84,
       "gasolina": 6.45
+    },
+    {
+      "uf": "AP",
+      "nome": "Amapá",
+      "etanol": 5.76,
+      "gasolina": 6.34
     },
     {
       "uf": "AM",
@@ -239,16 +245,12 @@
     }
   ],
   "pln_diario": {
-    "data": "28/12/2026",
-    "valor_m3": 3249.0,
-    "valor_litro": 3.249,
-    "anterior_litro": 3.244,
-    "variacao_dia": 0.15,
+    "data": "29/12/2026",
+    "valor_m3": 3274.5,
+    "valor_litro": 3.2745,
+    "anterior_litro": 3.249,
+    "variacao_dia": 0.78,
     "historico": [
-      {
-        "data": "11/12/2026",
-        "valor_litro": 3.135
-      },
       {
         "data": "14/12/2026",
         "valor_litro": 3.1475
@@ -284,86 +286,88 @@
       {
         "data": "28/12/2026",
         "valor_litro": 3.249
+      },
+      {
+        "data": "29/12/2026",
+        "valor_litro": 3.2745
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
   },
   "anp_ultima": {
-    "edicao": 51,
-    "periodo": "13/12/2026 a 19/12/2026",
-    "sem_preco": [
-      "AP"
-    ],
-    "lido_em": "2026-12-29T18:28:51.488012"
+    "edicao": 52,
+    "periodo": "20/12/2026 a 26/12/2026",
+    "sem_preco": [],
+    "lido_em": "2026-12-30T18:13:34.549548"
   },
   "diagnostico_anp": {
-    "ed52": "download falhou (sintese-precos-n52.pdf): HTTP Error 404: Not Found",
-    "ed51": "ok, 18286 chars; sem preço: ['AP']; trecho Macapá: Macapá - | Macapá - | Macapá - | Macapá -",
-    "ed51_arquivo": "sintese-precos-51.pdf",
-    "periodo": "13/12/2026 a 19/12/2026",
+    "ed52": "ok, 18482 chars; sem preço: []; trecho Macapá: Macapá 6,21 | Macapá 5,76 | Macapá | Macapá 7,38 | Macapá 133,66",
+    "ed52_arquivo": "sintese-precos-52.pdf",
+    "periodo": "20/12/2026 a 26/12/2026",
     "linhas_São Paulo": [
-      "São Paulo 6,38",
-      "São Paulo 4,29",
-      "São Paulo 7,13",
-      "São Paulo 121,13"
+      "São Paulo 6,37",
+      "São Paulo 4,31",
+      "São Paulo 7,08",
+      "São Paulo 120,94"
     ],
     "linhas_Belo Horizonte": [
-      "Belo Horizonte 6,49",
+      "Belo Horizonte 6,48",
       "Belo Horizonte 4,48",
-      "Belo Horizonte 6,87",
-      "Belo Horizonte 113,55"
+      "Belo Horizonte 6,86",
+      "Belo Horizonte 112,82"
     ],
     "linhas_Rio de Janeiro": [
       "Rio de Janeiro 6,52",
-      "Rio de Janeiro 4,94",
-      "Rio de Janeiro 7,10",
-      "Rio de Janeiro 100,28"
+      "Rio de Janeiro 4,93",
+      "Rio de Janeiro 7,09",
+      "Rio de Janeiro 99,36"
     ],
     "linhas_Curitiba": [
-      "Curitiba 6,93",
-      "Curitiba 4,92",
-      "Curitiba 7,15",
-      "Curitiba 111,87"
+      "Curitiba 6,94",
+      "Curitiba 4,94",
+      "Curitiba 7,11",
+      "Curitiba 111,77"
     ],
     "linhas_Porto Alegre": [
-      "Porto Alegre 6,24",
-      "Porto Alegre 4,82",
-      "Porto Alegre",
-      "Porto Alegre 6,83"
+      "Porto Alegre 6,36",
+      "Porto Alegre | R$ 6,36",
+      "Porto Alegre 4,81",
+      "Porto Alegre 6,84"
     ],
     "linhas_Salvador": [
-      "Salvador 6,34",
-      "Salvador 4,76",
-      "Salvador | R$ 4,76",
-      "Salvador 6,89"
+      "Salvador 6,18",
+      "Salvador | R$ 6,18",
+      "Salvador 4,73",
+      "Salvador 6,80"
     ],
     "linhas_Goiânia": [
-      "Goiânia 6,58",
-      "Goiânia | R$ 6,58",
-      "Goiânia 4,47",
-      "Goiânia 6,79"
+      "Goiânia 6,31",
+      "Goiânia 4,08",
+      "Goiânia",
+      "Goiânia | R$ 4,08"
     ],
     "linhas_Brasília": [
-      "Brasília 6,50",
-      "Brasília | R$ 6,50",
-      "Brasília 4,46",
-      "Brasília | R$ 4,46"
+      "Brasília 6,46",
+      "Brasília 4,47",
+      "Brasília 7,19",
+      "Brasília 108,77"
     ],
     "linhas_Florianópolis": [
-      "Florianópolis 6,51",
-      "Florianópolis 4,81",
+      "Florianópolis 6,39",
+      "Florianópolis 4,73",
       "Florianópolis 7,35",
-      "Florianópolis | R$ 7,35"
+      "Florianópolis 124,74"
     ],
     "linhas_Recife": [
-      "Recife 6,73",
-      "Recife | R$ 6,73",
-      "Recife 4,91",
-      "Recife | R$ 4,91"
+      "Recife 6,72",
+      "Recife 4,95",
+      "Recife 6,59",
+      "Recife -"
     ],
     "coleta_capitais": {
       "AC": "n/d",
       "AL": "n/d",
+      "AP": "n/d",
       "AM": "n/d",
       "BA": "n/d",
       "CE": "n/d",
@@ -395,12 +399,60 @@
   },
   "noticias": [
     {
+      "titulo": "Akkuyu, Primeira Usina Nuclear da Turquia, Construída Pela Osatom, Vai Começar as Suas Operações em Abril de 2027",
+      "fonte": "Petronotícias",
+      "url": "https://petronoticias.com.br/akkuyu-primeira-usina-nuclear-da-turquia-construida-pela-osatom-vai-comecar-as-suas-operacoes-em-abril-de-2027/",
+      "tag": "Produção",
+      "data": "30/12/2026",
+      "titulo_en": "Akkuyu, Turkey's First Nuclear Power Plant, Built by Rosatom, Will Begin Operations in April 2027"
+    },
+    {
+      "titulo": "Estoques de petróleo nos EUA sobem 5 milhões de barris, informa DoE",
+      "fonte": "Canal Rural",
+      "url": "https://www.canalrural.com.br/economia/estoques-de-petroleo-nos-eua-sobem-5-milhoes-de-barris-informa-doe-2/",
+      "tag": "Brent",
+      "data": "30/12/2026",
+      "titulo_en": "U.S. oil inventories rise by 5 million barrels, DoE reports"
+    },
+    {
+      "titulo": "BNDES aprova R$ 100 milhões para a Binatural no RenovaBio",
+      "fonte": "Canal Rural",
+      "url": "https://www.canalrural.com.br/economia/bndes-aprova-r-100-milhoes-para-a-binatural-no-renovabio/",
+      "tag": "RenovaBio",
+      "data": "30/12/2026",
+      "titulo_en": "BNDES approves R$100 million for Binatural in RenovaBio"
+    },
+    {
+      "titulo": "Estoques de petróleo nos EUA sobem 5 milhões de barris, informa DoE",
+      "fonte": "Canal Rural",
+      "url": "https://www.canalrural.com.br/diversos/estoques-de-petroleo-nos-eua-sobem-5-milhoes-de-barris-informa-doe/",
+      "tag": "Brent",
+      "data": "30/12/2026",
+      "titulo_en": "U.S. oil inventories rise by 5 million barrels, DoE reports"
+    },
+    {
       "titulo": "Raúl Castro Quer que Seu Neto o Mate Caso Seja Capturado Pelas Tropas Americanas em Cuba",
       "fonte": "Petronotícias",
       "url": "https://petronoticias.com.br/raul-castro-quer-que-seu-neto-o-mate-caso-seja-capturado-pelas-tropas-americanas-em-cuba/",
       "tag": "Brent",
       "data": "29/12/2026",
       "titulo_en": "Raúl Castro Wants His Grandson to Kill Him If He Is Captured by American Troops in Cuba"
+    },
+    {
+      "titulo": "A Petrobrás Comemora a Chegada a Marca de 800 Mil Barris de Petróleo por Dia Apenas no Campo de Mero",
+      "fonte": "Petronotícias",
+      "url": "https://petronoticias.com.br/a-petrobras-comemora-a-chegada-a-marca-de-800-mil-barris-de-petroleo-por-dia-apenas-no-campo-de-mero/",
+      "tag": "Brent",
+      "data": "29/12/2026",
+      "titulo_en": "Petrobras Celebrates Reaching the Milestone of 800,000 Barrels of Oil per Day from the Mero Field Alone"
+    },
+    {
+      "titulo": "A Incorporação da Atmosmarine Pela Oceanpact Vai Ampliar os Negócios da Companhia Atuando em Setores Estratégicos Offsho",
+      "fonte": "Petronotícias",
+      "url": "https://petronoticias.com.br/a-incorporacao-da-atmosmarine-pela-oceanpact-vai-ampliar-os-negocios-da-companhia-atuando-em-setores-estrategicos-offshore/",
+      "tag": "ANP",
+      "data": "29/12/2026",
+      "titulo_en": "Oceanpact's Acquisition of Atmosmarine Will Expand the Company's Business by Operating in Strategic Offshore Sectors"
     },
     {
       "titulo": "ANP destaca avanços em biocombustíveis, gás natural e abastecimento em 2026",
@@ -419,60 +471,12 @@
       "titulo_en": "ANP plans to increase oversight of fuel supply in 2027"
     },
     {
-      "titulo": "ANP reduz ações de campo em E&P e amplia fiscalizações remotas para 2027",
-      "fonte": "Canal Rural",
-      "url": "https://www.canalrural.com.br/politica/anp-reduz-acoes-de-campo-em-ep-e-amplia-fiscalizacoes-remotas-para-2027/",
-      "tag": "ANP",
-      "data": "28/12/2026",
-      "titulo_en": "ANP reduces field operations in E&P and expands remote inspections through 2027"
-    },
-    {
       "titulo": "ANP aprova metas individuais de CGOBs: 29 empresas terão que cumprir mandato do biometano",
       "fonte": "Eixos",
       "url": "https://eixos.com.br/politica/anp-aprova-metas-individuais-de-cgobs-29-empresas-terao-que-cumprir-mandato-do-biometano/",
       "tag": "ANP",
       "data": "28/12/2026",
       "titulo_en": "ANP approves individual CGOB targets: 29 companies will have to comply with the biomethane mandate"
-    },
-    {
-      "titulo": "Petróleo fecha em queda com foco em estoques e baixa liquidez",
-      "fonte": "Canal Rural",
-      "url": "https://www.canalrural.com.br/economia/petroleo-fecha-em-queda-com-foco-em-estoques-e-baixa-liquidez/",
-      "tag": "Brent",
-      "data": "28/12/2026",
-      "titulo_en": "Oil closes down amid focus on inventories and low liquidity"
-    },
-    {
-      "titulo": "Anp Delimita Áreas de Interesse Exploratório da União em Nove Bacias Sedimentares",
-      "fonte": "Petronotícias",
-      "url": "https://petronoticias.com.br/anp-delimita-areas-de-interesse-exploratorio-da-uniao-em-nove-bacias-sedimentares/",
-      "tag": "ANP",
-      "data": "24/12/2026",
-      "titulo_en": "ANP Delineates Federal Areas of Exploratory Interest in Nine Sedimentary Basins"
-    },
-    {
-      "titulo": "Pesquisa identifica estratégias para tornar o etanol de cana menos intensivo em carbono",
-      "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/mercado/pesquisa-identifica-estrategias-para-tornar-o-etanol-de-cana-menos-intensivo-em-carbono/",
-      "tag": "Etanol",
-      "data": "23/12/2026",
-      "titulo_en": "Research identifies strategies to make sugarcane ethanol less carbon-intensive"
-    },
-    {
-      "titulo": "Safra açucareira chega ao fim na Argentina, mas produção de destilarias de etanol continua",
-      "fonte": "JornalCana",
-      "url": "https://jornalcana.com.br/mercado/safra-acucareira-chega-ao-fim-na-argentina-mas-producao-de-destilarias-de-etanol-continua/",
-      "tag": "Etanol",
-      "data": "23/12/2026",
-      "titulo_en": "The sugar harvest comes to an end in Argentina, but ethanol distillery production continues"
-    },
-    {
-      "titulo": "Anp Divulga Plano de Gestão com Metas e Compromissos para 2027",
-      "fonte": "Petronotícias",
-      "url": "https://petronoticias.com.br/anp-divulga-plano-de-gestao-com-metas-e-compromissos-para-2027/",
-      "tag": "ANP",
-      "data": "23/12/2026",
-      "titulo_en": "ANP Releases Management Plan with Targets and Commitments for 2027"
     }
   ]
 }
