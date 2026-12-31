@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-30T18:14:19.863961",
+  "atualizado": "2026-12-31T18:22:39.172176",
   "semana": "28/12 – 03/01/2027",
   "nacional": {
     "paridade": 72.2,
@@ -12,23 +12,19 @@
     "fonte_en": "ANP · weekly average prices in state capitals"
   },
   "brent": {
-    "valor": 87.45,
-    "variacao": -3.0,
+    "valor": 88.09,
+    "variacao": -2.24,
     "data": "29/12/2026",
-    "fonte": "Yahoo Finance (ICE Brent)"
+    "fonte": "GitHub Datasets"
   },
   "etanol_paulinia": {
-    "hidratado": 3.1175,
-    "hidratado_anterior": 3.0622,
-    "anidro": 3.5685,
-    "anidro_anterior": 3.5904,
-    "semana_fim": "23/12/2026"
+    "hidratado": 3.1393,
+    "hidratado_anterior": 3.1175,
+    "anidro": 3.6801,
+    "anidro_anterior": 3.5685,
+    "semana_fim": "30/12/2026"
   },
   "historico_hidratado": [
-    {
-      "data": "27/11",
-      "valor": 2.9742
-    },
     {
       "data": "04/12",
       "valor": 2.9703
@@ -44,40 +40,44 @@
     {
       "data": "23/12",
       "valor": 3.1175
+    },
+    {
+      "data": "30/12",
+      "valor": 3.1393
     }
   ],
   "historico_brent": [
     {
-      "data": "09/11",
-      "valor": 92.57
+      "data": "10/11",
+      "valor": 91.49
     },
     {
-      "data": "16/11",
-      "valor": 92.44
+      "data": "17/11",
+      "valor": 93.14
     },
     {
-      "data": "23/11",
-      "valor": 89.37
+      "data": "24/11",
+      "valor": 91.4
     },
     {
-      "data": "01/12",
-      "valor": 94.79
+      "data": "02/12",
+      "valor": 95.33
     },
     {
-      "data": "08/12",
-      "valor": 90.75
+      "data": "09/12",
+      "valor": 89.7
     },
     {
-      "data": "15/12",
-      "valor": 83.17
+      "data": "16/12",
+      "valor": 86.18
     },
     {
-      "data": "22/12",
-      "valor": 93.9
+      "data": "23/12",
+      "valor": 90.65
     },
     {
-      "data": "30/12",
-      "valor": 84.94
+      "data": "31/12",
+      "valor": 89.49
     }
   ],
   "estados": [
@@ -245,16 +245,12 @@
     }
   ],
   "pln_diario": {
-    "data": "29/12/2026",
-    "valor_m3": 3274.5,
-    "valor_litro": 3.2745,
-    "anterior_litro": 3.249,
-    "variacao_dia": 0.78,
+    "data": "30/12/2026",
+    "valor_m3": 3288.5,
+    "valor_litro": 3.2885,
+    "anterior_litro": 3.2745,
+    "variacao_dia": 0.43,
     "historico": [
-      {
-        "data": "14/12/2026",
-        "valor_litro": 3.1475
-      },
       {
         "data": "15/12/2026",
         "valor_litro": 3.1805
@@ -290,6 +286,10 @@
       {
         "data": "29/12/2026",
         "valor_litro": 3.2745
+      },
+      {
+        "data": "30/12/2026",
+        "valor_litro": 3.2885
       }
     ],
     "fonte": "CEPEA/ESALQ/B3 — Indicador diário do etanol hidratado, posto Paulínia (SP)"
@@ -298,7 +298,7 @@
     "edicao": 52,
     "periodo": "20/12/2026 a 26/12/2026",
     "sem_preco": [],
-    "lido_em": "2026-12-30T18:13:34.549548"
+    "lido_em": "2026-12-31T18:21:36.764631"
   },
   "diagnostico_anp": {
     "ed52": "ok, 18482 chars; sem preço: []; trecho Macapá: Macapá 6,21 | Macapá 5,76 | Macapá | Macapá 7,38 | Macapá 133,66",
@@ -399,6 +399,38 @@
   },
   "noticias": [
     {
+      "titulo": "RenovaBio: ANP divulga metas individuais preliminares para 2027",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/combustiveis-e-bioenergia/biocombustiveis/renovabio-anp-divulga-metas-individuais-preliminares-para-2027/",
+      "tag": "ANP",
+      "data": "31/12/2026",
+      "titulo_en": "RenovaBio: ANP announces preliminary individual targets for 2027"
+    },
+    {
+      "titulo": "MP define apuração e rateio de subvenção a produtores de etanol",
+      "fonte": "Canal Rural",
+      "url": "https://www.canalrural.com.br/politica/mp-define-apuracao-e-rateio-de-subvencao-a-produtores-de-etanol/",
+      "tag": "Etanol",
+      "data": "31/12/2026",
+      "titulo_en": "Provisional Presidential Decree defines calculation and apportionment of subsidies for ethanol producers"
+    },
+    {
+      "titulo": "Petrobras recebe mais R$ 14,8 bilhões em subsídios ao diesel",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/combustiveis-e-bioenergia/petrobras-recebe-mais-r-148-bilhoes-em-subsidios-ao-diesel/",
+      "tag": "Energia",
+      "data": "31/12/2026",
+      "titulo_en": "Petrobras receives an additional R$14.8 billion in diesel subsidies"
+    },
+    {
+      "titulo": "Governo prorroga desoneração sobre gasolina e etanol até o fim de janeiro",
+      "fonte": "Eixos",
+      "url": "https://eixos.com.br/combustiveis-e-bioenergia/governo-prorroga-desoneracao-sobre-gasolina-e-etanol-ate-o-fim-de-janeiro/",
+      "tag": "Etanol",
+      "data": "31/12/2026",
+      "titulo_en": "Government extends tax exemption on gasoline and ethanol until the end of January"
+    },
+    {
       "titulo": "Akkuyu, Primeira Usina Nuclear da Turquia, Construída Pela Osatom, Vai Começar as Suas Operações em Abril de 2027",
       "fonte": "Petronotícias",
       "url": "https://petronoticias.com.br/akkuyu-primeira-usina-nuclear-da-turquia-construida-pela-osatom-vai-comecar-as-suas-operacoes-em-abril-de-2027/",
@@ -415,6 +447,14 @@
       "titulo_en": "U.S. oil inventories rise by 5 million barrels, DoE reports"
     },
     {
+      "titulo": "Anp Autoriza Petrobrás a Comercializar Bunker com Até 30% de Biodiesel",
+      "fonte": "Petronotícias",
+      "url": "https://petronoticias.com.br/anp-autoriza-petrobras-a-comercializar-bunker-com-ate-30-de-biodiesel/",
+      "tag": "ANP",
+      "data": "30/12/2026",
+      "titulo_en": "ANP Authorizes Petrobras to Sell Bunker Fuel Containing Up to 30% Biodiesel"
+    },
+    {
       "titulo": "BNDES aprova R$ 100 milhões para a Binatural no RenovaBio",
       "fonte": "Canal Rural",
       "url": "https://www.canalrural.com.br/economia/bndes-aprova-r-100-milhoes-para-a-binatural-no-renovabio/",
@@ -423,60 +463,20 @@
       "titulo_en": "BNDES approves R$100 million for Binatural in RenovaBio"
     },
     {
-      "titulo": "Estoques de petróleo nos EUA sobem 5 milhões de barris, informa DoE",
-      "fonte": "Canal Rural",
-      "url": "https://www.canalrural.com.br/diversos/estoques-de-petroleo-nos-eua-sobem-5-milhoes-de-barris-informa-doe/",
-      "tag": "Brent",
+      "titulo": "A Inpasa Investe R$ 800 Milhões para Duplicar o Processamento de Grãos e Produzir 940 Milhões de Litros de Etanol por An",
+      "fonte": "Petronotícias",
+      "url": "https://petronoticias.com.br/a-inpasa-investe-r-800-milhoes-para-duplicar-o-processamento-de-graos-e-produzir-940-milhoes-de-litros-de-etanol-por-ano/",
+      "tag": "Etanol",
       "data": "30/12/2026",
-      "titulo_en": "U.S. oil inventories rise by 5 million barrels, DoE reports"
+      "titulo_en": "Inpasa Invests R$800 Million to Double Grain Processing and Produce 940 Million Liters of Ethanol per Year"
     },
     {
-      "titulo": "Raúl Castro Quer que Seu Neto o Mate Caso Seja Capturado Pelas Tropas Americanas em Cuba",
-      "fonte": "Petronotícias",
-      "url": "https://petronoticias.com.br/raul-castro-quer-que-seu-neto-o-mate-caso-seja-capturado-pelas-tropas-americanas-em-cuba/",
-      "tag": "Brent",
-      "data": "29/12/2026",
-      "titulo_en": "Raúl Castro Wants His Grandson to Kill Him If He Is Captured by American Troops in Cuba"
-    },
-    {
-      "titulo": "A Petrobrás Comemora a Chegada a Marca de 800 Mil Barris de Petróleo por Dia Apenas no Campo de Mero",
-      "fonte": "Petronotícias",
-      "url": "https://petronoticias.com.br/a-petrobras-comemora-a-chegada-a-marca-de-800-mil-barris-de-petroleo-por-dia-apenas-no-campo-de-mero/",
-      "tag": "Brent",
-      "data": "29/12/2026",
-      "titulo_en": "Petrobras Celebrates Reaching the Milestone of 800,000 Barrels of Oil per Day from the Mero Field Alone"
-    },
-    {
-      "titulo": "A Incorporação da Atmosmarine Pela Oceanpact Vai Ampliar os Negócios da Companhia Atuando em Setores Estratégicos Offsho",
-      "fonte": "Petronotícias",
-      "url": "https://petronoticias.com.br/a-incorporacao-da-atmosmarine-pela-oceanpact-vai-ampliar-os-negocios-da-companhia-atuando-em-setores-estrategicos-offshore/",
-      "tag": "ANP",
-      "data": "29/12/2026",
-      "titulo_en": "Oceanpact's Acquisition of Atmosmarine Will Expand the Company's Business by Operating in Strategic Offshore Sectors"
-    },
-    {
-      "titulo": "ANP destaca avanços em biocombustíveis, gás natural e abastecimento em 2026",
-      "fonte": "Canal Rural",
-      "url": "https://www.canalrural.com.br/politica/anp-destaca-avancos-em-biocombustiveis-gas-natural-e-abastecimento-em-2026/",
-      "tag": "ANP",
-      "data": "29/12/2026",
-      "titulo_en": "ANP highlights progress in biofuels, natural gas and supply in 2026"
-    },
-    {
-      "titulo": "ANP planeja aumentar fiscalização do abastecimento em 2027",
+      "titulo": "ANP autoriza Petrobras a vender bunker com até 30% de biodiesel",
       "fonte": "Eixos",
-      "url": "https://eixos.com.br/combustiveis-e-bioenergia/anp-planeja-aumentar-fiscalizacao-do-abastecimento-em-2027/",
+      "url": "https://eixos.com.br/combustiveis-e-bioenergia/biocombustiveis/anp-autoriza-petrobras-a-vender-bunker-com-ate-30-de-biodiesel/",
       "tag": "ANP",
-      "data": "28/12/2026",
-      "titulo_en": "ANP plans to increase oversight of fuel supply in 2027"
-    },
-    {
-      "titulo": "ANP aprova metas individuais de CGOBs: 29 empresas terão que cumprir mandato do biometano",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/politica/anp-aprova-metas-individuais-de-cgobs-29-empresas-terao-que-cumprir-mandato-do-biometano/",
-      "tag": "ANP",
-      "data": "28/12/2026",
-      "titulo_en": "ANP approves individual CGOB targets: 29 companies will have to comply with the biomethane mandate"
+      "data": "30/12/2026",
+      "titulo_en": "ANP authorizes Petrobras to sell bunker fuel containing up to 30% biodiesel"
     }
   ]
 }
