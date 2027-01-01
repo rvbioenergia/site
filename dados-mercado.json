@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-31T18:22:39.172176",
+  "atualizado": "2027-01-01T18:42:05.917953",
   "semana": "28/12 – 03/01/2027",
   "nacional": {
     "paridade": 72.2,
@@ -77,7 +77,7 @@
     },
     {
       "data": "31/12",
-      "valor": 89.49
+      "valor": 90.33
     }
   ],
   "estados": [
@@ -298,7 +298,7 @@
     "edicao": 52,
     "periodo": "20/12/2026 a 26/12/2026",
     "sem_preco": [],
-    "lido_em": "2026-12-31T18:21:36.764631"
+    "lido_em": "2027-01-01T18:41:18.039310"
   },
   "diagnostico_anp": {
     "ed52": "ok, 18482 chars; sem preço: []; trecho Macapá: Macapá 6,21 | Macapá 5,76 | Macapá | Macapá 7,38 | Macapá 133,66",
@@ -399,6 +399,14 @@
   },
   "noticias": [
     {
+      "titulo": "Estudo projeta maior demanda de biocombustíveis para 2027",
+      "fonte": "Canal Rural",
+      "url": "https://www.canalrural.com.br/diversos/estudo-projeta-maior-demanda-de-biocombustiveis-para-2027/",
+      "tag": "Etanol",
+      "data": "01/01/2027",
+      "titulo_en": "Study projects higher demand for biofuels by 2027"
+    },
+    {
       "titulo": "RenovaBio: ANP divulga metas individuais preliminares para 2027",
       "fonte": "Eixos",
       "url": "https://eixos.com.br/combustiveis-e-bioenergia/biocombustiveis/renovabio-anp-divulga-metas-individuais-preliminares-para-2027/",
@@ -439,14 +447,6 @@
       "titulo_en": "Akkuyu, Turkey's First Nuclear Power Plant, Built by Rosatom, Will Begin Operations in April 2027"
     },
     {
-      "titulo": "Estoques de petróleo nos EUA sobem 5 milhões de barris, informa DoE",
-      "fonte": "Canal Rural",
-      "url": "https://www.canalrural.com.br/economia/estoques-de-petroleo-nos-eua-sobem-5-milhoes-de-barris-informa-doe-2/",
-      "tag": "Brent",
-      "data": "30/12/2026",
-      "titulo_en": "U.S. oil inventories rise by 5 million barrels, DoE reports"
-    },
-    {
       "titulo": "Anp Autoriza Petrobrás a Comercializar Bunker com Até 30% de Biodiesel",
       "fonte": "Petronotícias",
       "url": "https://petronoticias.com.br/anp-autoriza-petrobras-a-comercializar-bunker-com-ate-30-de-biodiesel/",
@@ -455,12 +455,12 @@
       "titulo_en": "ANP Authorizes Petrobras to Sell Bunker Fuel Containing Up to 30% Biodiesel"
     },
     {
-      "titulo": "BNDES aprova R$ 100 milhões para a Binatural no RenovaBio",
+      "titulo": "Estoques de petróleo nos EUA sobem 5 milhões de barris, informa DoE",
       "fonte": "Canal Rural",
-      "url": "https://www.canalrural.com.br/economia/bndes-aprova-r-100-milhoes-para-a-binatural-no-renovabio/",
-      "tag": "RenovaBio",
+      "url": "https://www.canalrural.com.br/economia/estoques-de-petroleo-nos-eua-sobem-5-milhoes-de-barris-informa-doe-2/",
+      "tag": "Brent",
       "data": "30/12/2026",
-      "titulo_en": "BNDES approves R$100 million for Binatural in RenovaBio"
+      "titulo_en": "U.S. oil inventories rise by 5 million barrels, DoE reports"
     },
     {
       "titulo": "A Inpasa Investe R$ 800 Milhões para Duplicar o Processamento de Grãos e Produzir 940 Milhões de Litros de Etanol por An",
@@ -471,12 +471,12 @@
       "titulo_en": "Inpasa Invests R$800 Million to Double Grain Processing and Produce 940 Million Liters of Ethanol per Year"
     },
     {
-      "titulo": "ANP autoriza Petrobras a vender bunker com até 30% de biodiesel",
-      "fonte": "Eixos",
-      "url": "https://eixos.com.br/combustiveis-e-bioenergia/biocombustiveis/anp-autoriza-petrobras-a-vender-bunker-com-ate-30-de-biodiesel/",
-      "tag": "ANP",
+      "titulo": "BNDES aprova R$ 100 milhões para a Binatural no RenovaBio",
+      "fonte": "Canal Rural",
+      "url": "https://www.canalrural.com.br/economia/bndes-aprova-r-100-milhoes-para-a-binatural-no-renovabio/",
+      "tag": "RenovaBio",
       "data": "30/12/2026",
-      "titulo_en": "ANP authorizes Petrobras to sell bunker fuel containing up to 30% biodiesel"
+      "titulo_en": "BNDES approves R$100 million for Binatural in RenovaBio"
     }
   ]
 }
